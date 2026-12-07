@@ -1,0 +1,26 @@
+# 08_standoff_plate.forma — PCB Mounting Standoff Plate
+# Defect: floating unjoined standoff bosses (6 mm midair gap!) + thin base plate (0.65 mm)
+units("mm")
+
+plate_w = 58.0   # @pin  mounting plate width (mm)
+plate_d = 42.0   # @pin  mounting plate depth (mm)
+stand_dx = 38.0  # @pin  PCB standoff X spacing (mm)
+stand_dy = 24.0  # @pin  PCB standoff Y spacing (mm)
+
+plate_t = 0.35   # @range(0.35, 5.5)  base plate thickness (mm)
+boss_gap = 6.0   # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)
+boss_r = 4.2     # @range(2.5, 6.5)   standoff outer radius (mm)
+boss_h = 10.0    # @range(4.0, 15.0)  standoff boss height (mm)
+
+_z_boss = 0.5 * plate_t + boss_gap
+_pts = [
+  (-0.5 * stand_dx, -0.5 * stand_dy, 0.0),
+  ( 0.5 * stand_dx, -0.5 * stand_dy, 0.0),
+  (-0.5 * stand_dx,  0.5 * stand_dy, 0.0),
+  ( 0.5 * stand_dx,  0.5 * stand_dy, 0.0)
+]
+
+standoff_plate = box(plate_w, plate_d, plate_t, z0=0.0)
+  | add(cyl(boss_r, boss_h, segs=28, z0=_z_boss), at=_pts)
+  | align_z0(0.0)
+  | mat("pcb_olive", color=(0.34, 0.58, 0.42), roughness=0.48)

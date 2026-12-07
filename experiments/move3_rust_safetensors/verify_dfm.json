@@ -1,0 +1,267 @@
+{
+  "model_name": "Forma-DFM-Tiny-v2",
+  "num_samples": 8,
+  "views_per_sample": 4,
+  "total_frames": 32,
+  "model_load_ms": 36.835,
+  "cls_max_abs_err": 4.887580871582031e-6,
+  "cls_min_cos_sim": 0.9999999999992526,
+  "pmm_max_abs_err": 8.344650268554688e-6,
+  "pmm_min_cos_sim": 0.9999999999996366,
+  "prob_max_abs_err": 3.3974647521972656e-6,
+  "prob_mean_abs_err": 3.910398259643344e-7,
+  "verdict_agreement_pct": 100.0,
+  "rust_cpu_median_ms": 122.209,
+  "pytorch_cpu_steady_median_ms": 38.607,
+  "parity_passed": true,
+  "samples": [
+    {
+      "id": "01_steel_flange.glb",
+      "rust_cpu_ms": 266.163,
+      "pytorch_cpu_ms": 60.874,
+      "cls_max_abs_err": 2.86102294921875e-6,
+      "cls_cos_sim": 0.9999999999996952,
+      "pmm_max_abs_err": 5.4836273193359375e-6,
+      "pmm_cos_sim": 0.9999999999997846,
+      "prob_max_abs_err": 2.980232238769531e-7,
+      "rust_probs": {
+        "bed_adhesion": 0.00018552128,
+        "bridges": 0.9936062,
+        "floating_islands": 0.00036468374,
+        "overhangs": 0.00049727556,
+        "printable": 0.108196154,
+        "thin_wall": 0.00012553211
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.00018552128,
+        "bridges": 0.9936062,
+        "floating_islands": 0.00036468756,
+        "overhangs": 0.0004972739,
+        "printable": 0.108195856,
+        "thin_wall": 0.00012553392
+      },
+      "rust_verdict": "FAIL",
+      "pytorch_verdict": "FAIL",
+      "verdict_match": true,
+      "exact_printable": true,
+      "exact_audit_ms": 4.6
+    },
+    {
+      "id": "02_titanium_bolt.glb",
+      "rust_cpu_ms": 170.73,
+      "pytorch_cpu_ms": 39.694,
+      "cls_max_abs_err": 4.798173904418945e-6,
+      "cls_cos_sim": 0.9999999999993745,
+      "pmm_max_abs_err": 6.9141387939453125e-6,
+      "pmm_cos_sim": 0.9999999999997207,
+      "prob_max_abs_err": 1.7881393432617188e-7,
+      "rust_probs": {
+        "bed_adhesion": 0.001252517,
+        "bridges": 0.99559635,
+        "floating_islands": 0.8567663,
+        "overhangs": 0.000624692,
+        "printable": 0.063004114,
+        "thin_wall": 1.2769569e-8
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.001252511,
+        "bridges": 0.99559635,
+        "floating_islands": 0.85676646,
+        "overhangs": 0.00062469114,
+        "printable": 0.06300402,
+        "thin_wall": 1.2769667e-8
+      },
+      "rust_verdict": "FAIL",
+      "pytorch_verdict": "FAIL",
+      "verdict_match": true,
+      "exact_printable": true,
+      "exact_audit_ms": 61.35
+    },
+    {
+      "id": "03_copper_loft_duct.glb",
+      "rust_cpu_ms": 155.576,
+      "pytorch_cpu_ms": 50.819,
+      "cls_max_abs_err": 2.682209014892578e-6,
+      "cls_cos_sim": 0.9999999999996795,
+      "pmm_max_abs_err": 5.602836608886719e-6,
+      "pmm_cos_sim": 0.9999999999998119,
+      "prob_max_abs_err": 1.5497207641601562e-6,
+      "rust_probs": {
+        "bed_adhesion": 0.0405019,
+        "bridges": 0.00006573796,
+        "floating_islands": 0.0021487204,
+        "overhangs": 0.0074231112,
+        "printable": 0.7006776,
+        "thin_wall": 0.00040852517
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.040502112,
+        "bridges": 0.000065738204,
+        "floating_islands": 0.0021487172,
+        "overhangs": 0.0074230838,
+        "printable": 0.7006791,
+        "thin_wall": 0.00040853414
+      },
+      "rust_verdict": "PASS",
+      "pytorch_verdict": "PASS",
+      "verdict_match": true,
+      "exact_printable": false,
+      "exact_audit_ms": 10.08
+    },
+    {
+      "id": "04_terracotta_mug.glb",
+      "rust_cpu_ms": 124.686,
+      "pytorch_cpu_ms": 101.734,
+      "cls_max_abs_err": 2.4884939193725586e-6,
+      "cls_cos_sim": 0.9999999999997466,
+      "pmm_max_abs_err": 7.3909759521484375e-6,
+      "pmm_cos_sim": 0.9999999999997874,
+      "prob_max_abs_err": 7.712515071034431e-10,
+      "rust_probs": {
+        "bed_adhesion": 0.00006806975,
+        "bridges": 0.0009944385,
+        "floating_islands": 0.000053883035,
+        "overhangs": 0.000006518071,
+        "printable": 0.9999957,
+        "thin_wall": 0.00008499596
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.00006806975,
+        "bridges": 0.0009944385,
+        "floating_islands": 0.000053883807,
+        "overhangs": 0.000006518071,
+        "printable": 0.9999957,
+        "thin_wall": 0.000084995554
+      },
+      "rust_verdict": "PASS",
+      "pytorch_verdict": "PASS",
+      "verdict_match": true,
+      "exact_printable": false,
+      "exact_audit_ms": 8.77
+    },
+    {
+      "id": "arched_bridge.glb",
+      "rust_cpu_ms": 114.915,
+      "pytorch_cpu_ms": 129.998,
+      "cls_max_abs_err": 3.4570693969726562e-6,
+      "cls_cos_sim": 0.9999999999995886,
+      "pmm_max_abs_err": 6.9141387939453125e-6,
+      "pmm_cos_sim": 0.9999999999997625,
+      "prob_max_abs_err": 1.6689300537109375e-6,
+      "rust_probs": {
+        "bed_adhesion": 0.000043770255,
+        "bridges": 0.1810804,
+        "floating_islands": 0.0006206858,
+        "overhangs": 0.00011408104,
+        "printable": 0.9987129,
+        "thin_wall": 0.0008154771
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.000043770084,
+        "bridges": 0.18108207,
+        "floating_islands": 0.0006206879,
+        "overhangs": 0.00011408028,
+        "printable": 0.9987129,
+        "thin_wall": 0.0008154915
+      },
+      "rust_verdict": "PASS",
+      "pytorch_verdict": "PASS",
+      "verdict_match": true,
+      "exact_printable": false,
+      "exact_audit_ms": 4.46
+    },
+    {
+      "id": "cube_40mm.stl",
+      "rust_cpu_ms": 119.732,
+      "pytorch_cpu_ms": 240.289,
+      "cls_max_abs_err": 1.9073486328125e-6,
+      "cls_cos_sim": 0.9999999999998704,
+      "pmm_max_abs_err": 5.185604095458984e-6,
+      "pmm_cos_sim": 0.9999999999998435,
+      "prob_max_abs_err": 2.2649765014648438e-6,
+      "rust_probs": {
+        "bed_adhesion": 0.000607547,
+        "bridges": 0.1256247,
+        "floating_islands": 0.009433906,
+        "overhangs": 0.000026083635,
+        "printable": 0.644549,
+        "thin_wall": 0.041576948
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.00060754904,
+        "bridges": 0.12562576,
+        "floating_islands": 0.009433803,
+        "overhangs": 0.000026083486,
+        "printable": 0.64454675,
+        "thin_wall": 0.04157711
+      },
+      "rust_verdict": "PASS",
+      "pytorch_verdict": "PASS",
+      "verdict_match": true,
+      "exact_printable": true,
+      "exact_audit_ms": 0.55
+    },
+    {
+      "id": "l_bracket.glb",
+      "rust_cpu_ms": 117.664,
+      "pytorch_cpu_ms": 55.105,
+      "cls_max_abs_err": 3.129243850708008e-6,
+      "cls_cos_sim": 0.9999999999997298,
+      "pmm_max_abs_err": 5.9604644775390625e-6,
+      "pmm_cos_sim": 0.9999999999998127,
+      "prob_max_abs_err": 1.8477439880371094e-6,
+      "rust_probs": {
+        "bed_adhesion": 0.0005106041,
+        "bridges": 0.26887164,
+        "floating_islands": 0.006859368,
+        "overhangs": 0.11299057,
+        "printable": 0.95883656,
+        "thin_wall": 0.0854453
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.0005106068,
+        "bridges": 0.2688698,
+        "floating_islands": 0.006859284,
+        "overhangs": 0.11299086,
+        "printable": 0.9588371,
+        "thin_wall": 0.085444555
+      },
+      "rust_verdict": "PASS",
+      "pytorch_verdict": "PASS",
+      "verdict_match": true,
+      "exact_printable": false,
+      "exact_audit_ms": 2.53
+    },
+    {
+      "id": "pipe_tee.glb",
+      "rust_cpu_ms": 104.867,
+      "pytorch_cpu_ms": 37.979,
+      "cls_max_abs_err": 4.887580871582031e-6,
+      "cls_cos_sim": 0.9999999999992526,
+      "pmm_max_abs_err": 8.344650268554688e-6,
+      "pmm_cos_sim": 0.9999999999996366,
+      "prob_max_abs_err": 3.3974647521972656e-6,
+      "rust_probs": {
+        "bed_adhesion": 0.7479108,
+        "bridges": 0.9974935,
+        "floating_islands": 0.01672431,
+        "overhangs": 0.4552797,
+        "printable": 0.00020484863,
+        "thin_wall": 0.29558632
+      },
+      "pytorch_probs": {
+        "bed_adhesion": 0.74790996,
+        "bridges": 0.9974935,
+        "floating_islands": 0.016724052,
+        "overhangs": 0.4552763,
+        "printable": 0.00020485643,
+        "thin_wall": 0.29558942
+      },
+      "rust_verdict": "FAIL",
+      "pytorch_verdict": "FAIL",
+      "verdict_match": true,
+      "exact_printable": false,
+      "exact_audit_ms": 7.49
+    }
+  ]
+}

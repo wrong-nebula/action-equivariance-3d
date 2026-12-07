@@ -1,0 +1,161 @@
+{
+  "methods": {
+    "random_mutation": {
+      "reachable": {
+        "before": 16,
+        "after": 16,
+        "gained": [],
+        "lost": []
+      },
+      "selected": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "forma_dfm_tiny": {
+      "reachable": {
+        "before": 20,
+        "after": 20,
+        "gained": [],
+        "lost": []
+      },
+      "selected": {
+        "before": 16,
+        "after": 16,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "dinov2_forma_jepa": {
+      "reachable": {
+        "before": 18,
+        "after": 19,
+        "gained": [
+          21
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 11,
+        "after": 12,
+        "gained": [
+          21
+        ],
+        "lost": []
+      }
+    },
+    "either_learned_critic": {
+      "reachable": {
+        "before": 21,
+        "after": 22,
+        "gained": [
+          21
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 17,
+        "after": 18,
+        "gained": [
+          21
+        ],
+        "lost": []
+      }
+    }
+  },
+  "targets": {
+    "2": {
+      "requests_clearance_checked": 130,
+      "original_outer_span_mm": 46.439084067545004,
+      "edge_arches": 97,
+      "passing_edge_arches": 0,
+      "edge_arches_passing_bridge_check": 5,
+      "edge_arch_failure_checks": {
+        "bridges": 92,
+        "overhangs": 97
+      },
+      "front_and_back_run_range_mm": [
+        8.82342597283354,
+        17.46381693972328
+      ]
+    },
+    "9": {
+      "requests_clearance_checked": 131,
+      "original_outer_span_mm": 33.5356591430366,
+      "edge_arches": 129,
+      "passing_edge_arches": 0,
+      "edge_arches_passing_bridge_check": 22,
+      "edge_arch_failure_checks": {
+        "bridges": 107,
+        "overhangs": 114
+      },
+      "front_and_back_run_range_mm": [
+        6.3717752371769425,
+        12.686969110247775
+      ]
+    },
+    "16": {
+      "requests_clearance_checked": 119,
+      "original_outer_span_mm": 36.53790348891179,
+      "edge_arches": 112,
+      "passing_edge_arches": 0,
+      "edge_arches_passing_bridge_check": 3,
+      "edge_arch_failure_checks": {
+        "bridges": 109,
+        "overhangs": 106
+      },
+      "front_and_back_run_range_mm": [
+        6.9422016628932255,
+        13.497576541549373
+      ]
+    },
+    "17": {
+      "requests_clearance_checked": 108,
+      "original_outer_span_mm": 39.83063999999999,
+      "edge_arches": 80,
+      "passing_edge_arches": 0,
+      "edge_arches_passing_bridge_check": 0,
+      "edge_arch_failure_checks": {
+        "bridges": 80,
+        "wall_thickness": 80
+      },
+      "front_and_back_run_range_mm": [
+        7.5678215999984175,
+        14.02632004536
+      ]
+    },
+    "21": {
+      "requests_clearance_checked": 120,
+      "original_outer_span_mm": 43.287469220863265,
+      "edge_arches": 111,
+      "passing_edge_arches": 3,
+      "edge_arches_passing_bridge_check": 38,
+      "edge_arch_failure_checks": {
+        "bridges": 73,
+        "overhangs": 104
+      },
+      "front_and_back_run_range_mm": [
+        8.224619151964005,
+        17.15334362078076
+      ]
+    },
+    "26": {
+      "requests_clearance_checked": 129,
+      "original_outer_span_mm": 33.07457240844384,
+      "edge_arches": 73,
+      "passing_edge_arches": 0,
+      "edge_arches_passing_bridge_check": 33,
+      "edge_arch_failure_checks": {
+        "bridges": 40,
+        "overhangs": 71
+      },
+      "front_and_back_run_range_mm": [
+        6.284168757604311,
+        10.163955014318908
+      ]
+    }
+  },
+  "matched_control_rows": 5307
+}

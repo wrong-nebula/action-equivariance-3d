@@ -1,0 +1,22 @@
+# 07_tipped_pipe_collar.forma — Flanged Pipe Clamp Collar
+# Defect: thin pipe wall (0.65 mm) + bad horizontal print orientation (orient_rx = 90 deg)
+units("mm")
+
+pipe_r = 15.0    # @pin  inner pipe mating radius (mm)
+collar_len = 56.0 # @pin  overall collar axial length (mm)
+
+wall_t = 4.0     # @range(0.35, 5.0)  pipe collar wall thickness (mm)
+flange_w = 4.57  # @range(1.5, 10.0)  radial flange lip width (mm)
+flange_t = 4.95  # @range(2.0, 9.0)   base flange thickness (mm)
+orient_rx = 0.0  # @orient            build-plate X rotation (deg: 0, 90, 180, 270)
+orient_ry = 0.0  # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)
+
+_tube = cyl(pipe_r + wall_t, collar_len, segs=44, z0=0.0)
+_flange = cyl(pipe_r + wall_t + flange_w, flange_t, segs=44, z0=0.0)
+
+collar = _tube
+  | add(_flange)
+  | cut(cyl(pipe_r, collar_len + 6.0, segs=44, z0=-3.0))
+  | rot(orient_rx, orient_ry, 0.0)
+  | align_z0(0.0)
+  | mat("collar_steel", color=(0.50, 0.56, 0.64), metallic=0.25, roughness=0.45)

@@ -1,0 +1,269 @@
+{
+  "arms": {
+    "trained": {
+      "bore_iou": 0.5954703339667676,
+      "correct_topology": 0.5078125,
+      "solid_iou": 0.9800868645527763,
+      "center_error": 0.021647934000503927,
+      "radius_error": 0.011076704575212227,
+      "depth_error": 0.19326177258766397,
+      "topology_count": 65,
+      "by_topology": {
+        "blind": {
+          "bore_iou": 0.6038721944205097,
+          "correct_topology": 0.71875,
+          "solid_iou": 0.983585103570744,
+          "center_error": 0.022936379589388597,
+          "radius_error": 0.009826855093336233,
+          "depth_error": 0.1713220454021712
+        },
+        "through": {
+          "bore_iou": 0.587068473513026,
+          "correct_topology": 0.296875,
+          "solid_iou": 0.976588625534809,
+          "center_error": 0.02035948841161928,
+          "radius_error": 0.012326554057088237,
+          "depth_error": 0.21520149977315675
+        }
+      },
+      "blind_count": 46,
+      "through_count": 19
+    },
+    "random": {
+      "bore_iou": 0.6426063435333262,
+      "correct_topology": 0.5,
+      "solid_iou": 0.9811616597544061,
+      "center_error": 0.02516795431143136,
+      "radius_error": 0.014882115286235639,
+      "depth_error": 0.16126954749805586,
+      "topology_count": 64,
+      "by_topology": {
+        "blind": {
+          "bore_iou": 0.5702743330610783,
+          "correct_topology": 0.359375,
+          "solid_iou": 0.9790623966032552,
+          "center_error": 0.025883824406958633,
+          "radius_error": 0.01500935992237578,
+          "depth_error": 0.2073603013699147
+        },
+        "through": {
+          "bore_iou": 0.7149383540055746,
+          "correct_topology": 0.640625,
+          "solid_iou": 0.9832609229055576,
+          "center_error": 0.024452084215904047,
+          "radius_error": 0.014754870650095498,
+          "depth_error": 0.11517879362619696
+        }
+      },
+      "blind_count": 23,
+      "through_count": 41
+    },
+    "upper_free": {
+      "bore_iou": 0.5781105086448547,
+      "correct_topology": 0.5,
+      "solid_iou": 0.9798280377400275,
+      "center_error": 0.01852521070140825,
+      "radius_error": 0.00644240101619533,
+      "depth_error": 0.21510116325290676,
+      "topology_count": 64,
+      "by_topology": {
+        "blind": {
+          "bore_iou": 0.6538356383101344,
+          "correct_topology": 0.96875,
+          "solid_iou": 0.9872591068123658,
+          "center_error": 0.01895321748795456,
+          "radius_error": 0.006316553965920846,
+          "depth_error": 0.13218566964015357
+        },
+        "through": {
+          "bore_iou": 0.502385378979575,
+          "correct_topology": 0.03125,
+          "solid_iou": 0.9723969686676895,
+          "center_error": 0.01809720391486197,
+          "radius_error": 0.006568248066469813,
+          "depth_error": 0.2980166568656599
+        }
+      },
+      "blind_count": 62,
+      "through_count": 2
+    }
+  },
+  "differences": {
+    "trained minus random": {
+      "bore_iou": [
+        -0.04713600956655849,
+        -0.09776518634850698,
+        0.005088356853697005
+      ],
+      "correct_topology": [
+        0.0078125,
+        0.0,
+        0.0234375
+      ],
+      "solid_iou": [
+        -0.0010747952016298586,
+        -0.0036028037002424915,
+        0.001598037794603335
+      ],
+      "center_error": [
+        -0.0035200203109274158,
+        -0.00858107995658907,
+        0.0012637079934050268
+      ],
+      "radius_error": [
+        -0.0038054107110234063,
+        -0.010277214710369376,
+        0.0011351783351835009
+      ],
+      "depth_error": [
+        0.03199222508960811,
+        0.0004218124959827431,
+        0.06423103551832246
+      ]
+    },
+    "trained minus upper_free": {
+      "bore_iou": [
+        0.01735982532191303,
+        -0.009040705722236458,
+        0.0468968485014085
+      ],
+      "correct_topology": [
+        0.0078125,
+        0.0,
+        0.0234375
+      ],
+      "solid_iou": [
+        0.0002588268127488788,
+        -0.0011617416259645395,
+        0.001785943293955366
+      ],
+      "center_error": [
+        0.0031227232990956705,
+        -0.0012629868445584835,
+        0.008534964554668985
+      ],
+      "radius_error": [
+        0.004634303559016903,
+        0.001607178384776684,
+        0.00846672109119319
+      ],
+      "depth_error": [
+        -0.02183939066524279,
+        -0.040954013017367695,
+        -0.00631792651371332
+      ]
+    },
+    "random minus upper_free": {
+      "bore_iou": [
+        0.06449583488847152,
+        0.01416760347561899,
+        0.11338164656047735
+      ],
+      "correct_topology": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solid_iou": [
+        0.0013336220143787374,
+        -0.0014368560889815364,
+        0.0038716207098940486
+      ],
+      "center_error": [
+        0.006642743610023085,
+        0.0015833794204734802,
+        0.012626322685046213
+      ],
+      "radius_error": [
+        0.00843971427004031,
+        0.0031100646075249237,
+        0.015291054949353636
+      ],
+      "depth_error": [
+        -0.0538316157548509,
+        -0.08260119369187105,
+        -0.026415547495686666
+      ]
+    }
+  },
+  "trained_random_decision_agreement": 49,
+  "posthoc_true_topology_mean_iou": 0.7356325765931933,
+  "fixed_branch_iou": {
+    "blind": 0.5758115712097713,
+    "through": 0.6593012256164843
+  },
+  "by_paired_blind_depth": {
+    "shallow": {
+      "trained": {
+        "parts": 64,
+        "bore_iou": 0.5717889907524485,
+        "correct_topology": 33
+      },
+      "random": {
+        "parts": 64,
+        "bore_iou": 0.5831304040443874,
+        "correct_topology": 32
+      },
+      "upper_free": {
+        "parts": 64,
+        "bore_iou": 0.5876825683663714,
+        "correct_topology": 32
+      }
+    },
+    "deep": {
+      "trained": {
+        "parts": 64,
+        "bore_iou": 0.6191516771810874,
+        "correct_topology": 32
+      },
+      "random": {
+        "parts": 64,
+        "bore_iou": 0.7020822830222654,
+        "correct_topology": 32
+      },
+      "upper_free": {
+        "parts": 64,
+        "bore_iou": 0.5685384489233383,
+        "correct_topology": 32
+      }
+    }
+  },
+  "identical_both_groups": 31,
+  "image_only_topology_max_correct": 97,
+  "by_rgb_equality": {
+    "identical": {
+      "trained": {
+        "parts": 62,
+        "correct_topology": 31,
+        "bore_iou": 0.5915042046909862
+      },
+      "random": {
+        "parts": 62,
+        "correct_topology": 31,
+        "bore_iou": 0.6884114403912542
+      },
+      "upper_free": {
+        "parts": 62,
+        "correct_topology": 31,
+        "bore_iou": 0.5484565410249408
+      }
+    },
+    "different": {
+      "trained": {
+        "parts": 66,
+        "correct_topology": 34,
+        "bore_iou": 0.59919609177129
+      },
+      "random": {
+        "parts": 66,
+        "correct_topology": 33,
+        "bore_iou": 0.5995773131516365
+      },
+      "upper_free": {
+        "parts": 66,
+        "correct_topology": 33,
+        "bore_iou": 0.6059672661059863
+      }
+    }
+  }
+}

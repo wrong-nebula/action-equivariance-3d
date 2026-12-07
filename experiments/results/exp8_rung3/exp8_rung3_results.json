@@ -1,0 +1,2096 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.6,
+    "bf16_supported": true,
+    "recommended_precision": "bf16",
+    "recommended_preset": "t4-15m"
+  },
+  "dinov2_source": "torchhub:dinov2_vits14",
+  "smoke_test": false,
+  "total_elapsed_sec": 1257.2,
+  "stage1_model_c_adapt": {
+    "steps": 450,
+    "batch_size": 32,
+    "fresh_frames": 57600,
+    "train_sec": 191.8,
+    "history": [
+      {
+        "step": 0,
+        "fresh_frames": 0,
+        "loss": null,
+        "dyn_loss": null,
+        "reg_loss": null,
+        "anchor_loss": null,
+        "rollout_mse_1": 0.4441,
+        "rollout_mse_all": 0.4371,
+        "anchor_cos": 1.0,
+        "emb_std": 1.439,
+        "patch_coherence": 0.3063,
+        "patch_spatial_std": 1.6504,
+        "ms_per_step": null,
+        "rust_fps": null
+      },
+      {
+        "step": 75,
+        "fresh_frames": 9600,
+        "loss": 0.453,
+        "dyn_loss": 0.1498,
+        "reg_loss": 3.9932,
+        "anchor_loss": 0.2547,
+        "rollout_mse_1": 0.0276,
+        "rollout_mse_all": 0.0329,
+        "anchor_cos": 0.8186,
+        "emb_std": 2.2184,
+        "patch_coherence": 0.1757,
+        "patch_spatial_std": 0.9809,
+        "ms_per_step": 400.3,
+        "rust_fps": 349.1
+      },
+      {
+        "step": 150,
+        "fresh_frames": 19200,
+        "loss": 0.2621,
+        "dyn_loss": 0.0405,
+        "reg_loss": 2.6021,
+        "anchor_loss": 0.2618,
+        "rollout_mse_1": 0.0207,
+        "rollout_mse_all": 0.0247,
+        "anchor_cos": 0.8462,
+        "emb_std": 2.2649,
+        "patch_coherence": 0.2291,
+        "patch_spatial_std": 1.122,
+        "ms_per_step": 412.2,
+        "rust_fps": 340.4
+      },
+      {
+        "step": 225,
+        "fresh_frames": 28800,
+        "loss": 0.2265,
+        "dyn_loss": 0.034,
+        "reg_loss": 2.1921,
+        "anchor_loss": 0.2439,
+        "rollout_mse_1": 0.0176,
+        "rollout_mse_all": 0.026,
+        "anchor_cos": 0.8595,
+        "emb_std": 2.2722,
+        "patch_coherence": 0.2508,
+        "patch_spatial_std": 1.1728,
+        "ms_per_step": 413.8,
+        "rust_fps": 342.4
+      },
+      {
+        "step": 300,
+        "fresh_frames": 38400,
+        "loss": 0.2036,
+        "dyn_loss": 0.0306,
+        "reg_loss": 1.9023,
+        "anchor_loss": 0.2354,
+        "rollout_mse_1": 0.0132,
+        "rollout_mse_all": 0.019,
+        "anchor_cos": 0.8642,
+        "emb_std": 2.2857,
+        "patch_coherence": 0.2466,
+        "patch_spatial_std": 1.1647,
+        "ms_per_step": 422.3,
+        "rust_fps": 342.2
+      },
+      {
+        "step": 375,
+        "fresh_frames": 48000,
+        "loss": 0.1974,
+        "dyn_loss": 0.0281,
+        "reg_loss": 1.8712,
+        "anchor_loss": 0.2279,
+        "rollout_mse_1": 0.0127,
+        "rollout_mse_all": 0.0163,
+        "anchor_cos": 0.8701,
+        "emb_std": 2.2913,
+        "patch_coherence": 0.2565,
+        "patch_spatial_std": 1.1978,
+        "ms_per_step": 427.4,
+        "rust_fps": 340.9
+      },
+      {
+        "step": 450,
+        "fresh_frames": 57600,
+        "loss": 0.1897,
+        "dyn_loss": 0.0273,
+        "reg_loss": 1.7752,
+        "anchor_loss": 0.2235,
+        "rollout_mse_1": 0.0127,
+        "rollout_mse_all": 0.017,
+        "anchor_cos": 0.8723,
+        "emb_std": 2.29,
+        "patch_coherence": 0.2626,
+        "patch_spatial_std": 1.2139,
+        "ms_per_step": 434.1,
+        "rust_fps": 338.3
+      }
+    ]
+  },
+  "stage2_model_d_distill": {
+    "steps": 600,
+    "batch_size": 48,
+    "input_px": 224,
+    "patch_size": 8,
+    "pooled_grid": 16,
+    "encoder_parameters": 3645888,
+    "fresh_frames": 28800,
+    "train_sec": 170.7,
+    "history": [
+      {
+        "step": 0,
+        "fresh_frames": 0,
+        "loss": null,
+        "cls_loss": null,
+        "pat_loss": null,
+        "val_cls_cos": 0.0155,
+        "val_patch_cos": 0.0014,
+        "patch_coherence": 0.1966,
+        "patch_spatial_std": 0.4342,
+        "ms_per_step": null,
+        "rust_fps": null
+      },
+      {
+        "step": 100,
+        "fresh_frames": 4800,
+        "loss": 1.5176,
+        "cls_loss": 0.8298,
+        "pat_loss": 0.6879,
+        "val_cls_cos": 0.5832,
+        "val_patch_cos": 0.8782,
+        "patch_coherence": 0.0973,
+        "patch_spatial_std": 0.2913,
+        "ms_per_step": 267.1,
+        "rust_fps": 459.8
+      },
+      {
+        "step": 200,
+        "fresh_frames": 9600,
+        "loss": 0.598,
+        "cls_loss": 0.4735,
+        "pat_loss": 0.1246,
+        "val_cls_cos": 0.7625,
+        "val_patch_cos": 0.9328,
+        "patch_coherence": 0.2061,
+        "patch_spatial_std": 0.4457,
+        "ms_per_step": 270.1,
+        "rust_fps": 466.1
+      },
+      {
+        "step": 300,
+        "fresh_frames": 14400,
+        "loss": 0.3929,
+        "cls_loss": 0.3127,
+        "pat_loss": 0.0802,
+        "val_cls_cos": 0.8274,
+        "val_patch_cos": 0.9578,
+        "patch_coherence": 0.2765,
+        "patch_spatial_std": 0.539,
+        "ms_per_step": 273.3,
+        "rust_fps": 447.9
+      },
+      {
+        "step": 400,
+        "fresh_frames": 19200,
+        "loss": 0.2713,
+        "cls_loss": 0.2156,
+        "pat_loss": 0.0557,
+        "val_cls_cos": 0.8791,
+        "val_patch_cos": 0.9685,
+        "patch_coherence": 0.3018,
+        "patch_spatial_std": 0.5758,
+        "ms_per_step": 272.6,
+        "rust_fps": 449.2
+      },
+      {
+        "step": 500,
+        "fresh_frames": 24000,
+        "loss": 0.1827,
+        "cls_loss": 0.1378,
+        "pat_loss": 0.0449,
+        "val_cls_cos": 0.8898,
+        "val_patch_cos": 0.9727,
+        "patch_coherence": 0.307,
+        "patch_spatial_std": 0.5858,
+        "ms_per_step": 273.8,
+        "rust_fps": 455.3
+      },
+      {
+        "step": 600,
+        "fresh_frames": 28800,
+        "loss": 0.1478,
+        "cls_loss": 0.1079,
+        "pat_loss": 0.04,
+        "val_cls_cos": 0.9202,
+        "val_patch_cos": 0.9746,
+        "patch_coherence": 0.3167,
+        "patch_spatial_std": 0.5958,
+        "ms_per_step": 275.7,
+        "rust_fps": 455.5
+      }
+    ]
+  },
+  "latency_ms_per_part": {
+    "exp7b_model_b_fp32_ms": 3.955,
+    "exp7b_model_b_fp16_ms": 1.169,
+    "dinov2_small_fp32_ms": 15.633,
+    "dinov2_small_fp16_ms": 4.006,
+    "dinov2_forma_jepa_fp32_ms": 16.011,
+    "dinov2_forma_jepa_fp16_ms": 3.99,
+    "forma_dfm_tiny_fp16_single_part_ms": 4.15,
+    "forma_dfm_tiny_fp32_ms": 4.233,
+    "forma_dfm_tiny_fp16_ms": 1.276,
+    "forma_print_audit_cpu_ms": 18.16,
+    "forma_tiny_fp16_speedup_vs_audit_cpu": 14.2,
+    "forma_tiny_fp16_speedup_vs_dinov2_fp32": 12.3
+  },
+  "showdown": {
+    "resolution_px": 224,
+    "probe_tr_eps": 2000,
+    "probe_id_eps": 500,
+    "num_unique_real_meshes": 88,
+    "num_real_stl_configs": 704,
+    "mm_per_px_median": 0.331,
+    "ood_active_checks": [
+      "printable",
+      "overhangs",
+      "bridges",
+      "thin_wall",
+      "bed_adhesion",
+      "floating_islands"
+    ],
+    "models": {
+      "exp7b_model_b": {
+        "feat_dim": 2304,
+        "id_mean_auroc": 0.9707,
+        "ood_mean_auroc": 0.761,
+        "id_mean_cont_r2": 0.7927,
+        "per_check": {
+          "printable": {
+            "cv_auroc": 0.9685,
+            "best_C": 0.3,
+            "id_auroc": 0.9643,
+            "id_f1": 0.8959,
+            "ood_auroc": 0.8282,
+            "ood_f1": 0.5471
+          },
+          "overhangs": {
+            "cv_auroc": 0.9935,
+            "best_C": 0.1,
+            "id_auroc": 0.9963,
+            "id_f1": 0.9487,
+            "ood_auroc": 0.7705,
+            "ood_f1": 0.6658
+          },
+          "bridges": {
+            "cv_auroc": 0.9583,
+            "best_C": 0.3,
+            "id_auroc": 0.9675,
+            "id_f1": 0.8922,
+            "ood_auroc": 0.7048,
+            "ood_f1": 0.5965
+          },
+          "thin_wall": {
+            "cv_auroc": 0.9335,
+            "best_C": 0.3,
+            "id_auroc": 0.9127,
+            "id_f1": 0.794,
+            "ood_auroc": 0.6412,
+            "ood_f1": 0.626
+          },
+          "bed_adhesion": {
+            "cv_auroc": 0.9942,
+            "best_C": 0.03,
+            "id_auroc": 0.997,
+            "id_f1": 0.9317,
+            "ood_auroc": 0.9231,
+            "ood_f1": 0.8558
+          },
+          "floating_islands": {
+            "cv_auroc": 0.9868,
+            "best_C": 0.03,
+            "id_auroc": 0.9866,
+            "id_f1": 0.9133,
+            "ood_auroc": 0.6984,
+            "ood_f1": 0.6076
+          }
+        },
+        "continuous": {
+          "min_wall_mm": {
+            "id_r2": 0.7968,
+            "ood_r2": 0.1587,
+            "ood_mae": 3.5511
+          },
+          "overhang_area_mm2": {
+            "id_r2": 0.7142,
+            "ood_r2": 0.1177,
+            "ood_mae": 294.2549
+          },
+          "bed_contact_mm2": {
+            "id_r2": 0.9037,
+            "ood_r2": 0.6647,
+            "ood_mae": 437.4334
+          },
+          "volume_cm3": {
+            "id_r2": 0.7554,
+            "ood_r2": 0.2517,
+            "ood_mae": 19.1765
+          },
+          "print_time_min": {
+            "id_r2": 0.7936,
+            "ood_r2": 0.4704,
+            "ood_mae": 5.664
+          }
+        },
+        "orient_4pose": {
+          "eligible_groups": 49,
+          "hits": 33,
+          "acc_pct": 67.3,
+          "random_baseline_pct": 41.8,
+          "overhang_saved_mm2_elig": 111.51,
+          "overhang_saved_mm2_all": 88.02
+        }
+      },
+      "dinov2_small": {
+        "feat_dim": 4608,
+        "id_mean_auroc": 0.993,
+        "ood_mean_auroc": 0.7821,
+        "id_mean_cont_r2": 0.9214,
+        "per_check": {
+          "printable": {
+            "cv_auroc": 0.9908,
+            "best_C": 0.01,
+            "id_auroc": 0.994,
+            "id_f1": 0.96,
+            "ood_auroc": 0.8542,
+            "ood_f1": 0.7178
+          },
+          "overhangs": {
+            "cv_auroc": 0.9995,
+            "best_C": 0.0001,
+            "id_auroc": 0.9999,
+            "id_f1": 0.9762,
+            "ood_auroc": 0.8626,
+            "ood_f1": 0.7676
+          },
+          "bridges": {
+            "cv_auroc": 0.9953,
+            "best_C": 0.01,
+            "id_auroc": 0.9952,
+            "id_f1": 0.9538,
+            "ood_auroc": 0.692,
+            "ood_f1": 0.6321
+          },
+          "thin_wall": {
+            "cv_auroc": 0.976,
+            "best_C": 0.01,
+            "id_auroc": 0.9725,
+            "id_f1": 0.8835,
+            "ood_auroc": 0.5694,
+            "ood_f1": 0.5711
+          },
+          "bed_adhesion": {
+            "cv_auroc": 0.9972,
+            "best_C": 0.001,
+            "id_auroc": 0.9988,
+            "id_f1": 0.9748,
+            "ood_auroc": 0.9511,
+            "ood_f1": 0.8805
+          },
+          "floating_islands": {
+            "cv_auroc": 0.9986,
+            "best_C": 0.003,
+            "id_auroc": 0.9978,
+            "id_f1": 0.9638,
+            "ood_auroc": 0.7637,
+            "ood_f1": 0.6769
+          }
+        },
+        "continuous": {
+          "min_wall_mm": {
+            "id_r2": 0.9219,
+            "ood_r2": -0.2971,
+            "ood_mae": 4.52
+          },
+          "overhang_area_mm2": {
+            "id_r2": 0.889,
+            "ood_r2": 0.2033,
+            "ood_mae": 274.0543
+          },
+          "bed_contact_mm2": {
+            "id_r2": 0.9739,
+            "ood_r2": 0.6973,
+            "ood_mae": 432.5664
+          },
+          "volume_cm3": {
+            "id_r2": 0.902,
+            "ood_r2": 0.1193,
+            "ood_mae": 21.9635
+          },
+          "print_time_min": {
+            "id_r2": 0.9203,
+            "ood_r2": 0.3716,
+            "ood_mae": 6.7945
+          }
+        },
+        "orient_4pose": {
+          "eligible_groups": 49,
+          "hits": 46,
+          "acc_pct": 93.9,
+          "random_baseline_pct": 41.8,
+          "overhang_saved_mm2_elig": 85.19,
+          "overhang_saved_mm2_all": 112.8
+        }
+      },
+      "dinov2_forma_jepa": {
+        "feat_dim": 4608,
+        "id_mean_auroc": 0.9897,
+        "ood_mean_auroc": 0.7361,
+        "id_mean_cont_r2": 0.9186,
+        "per_check": {
+          "printable": {
+            "cv_auroc": 0.9879,
+            "best_C": 0.1,
+            "id_auroc": 0.9916,
+            "id_f1": 0.948,
+            "ood_auroc": 0.7942,
+            "ood_f1": 0.7025
+          },
+          "overhangs": {
+            "cv_auroc": 0.9993,
+            "best_C": 0.003,
+            "id_auroc": 0.998,
+            "id_f1": 0.9718,
+            "ood_auroc": 0.8123,
+            "ood_f1": 0.703
+          },
+          "bridges": {
+            "cv_auroc": 0.9942,
+            "best_C": 0.1,
+            "id_auroc": 0.9918,
+            "id_f1": 0.9478,
+            "ood_auroc": 0.5356,
+            "ood_f1": 0.5581
+          },
+          "thin_wall": {
+            "cv_auroc": 0.96,
+            "best_C": 0.03,
+            "id_auroc": 0.9617,
+            "id_f1": 0.873,
+            "ood_auroc": 0.5742,
+            "ood_f1": 0.5895
+          },
+          "bed_adhesion": {
+            "cv_auroc": 0.9975,
+            "best_C": 0.01,
+            "id_auroc": 0.9991,
+            "id_f1": 0.9781,
+            "ood_auroc": 0.9327,
+            "ood_f1": 0.8579
+          },
+          "floating_islands": {
+            "cv_auroc": 0.9957,
+            "best_C": 0.01,
+            "id_auroc": 0.9962,
+            "id_f1": 0.9498,
+            "ood_auroc": 0.7676,
+            "ood_f1": 0.6328
+          }
+        },
+        "continuous": {
+          "min_wall_mm": {
+            "id_r2": 0.9067,
+            "ood_r2": 0.0703,
+            "ood_mae": 3.6067
+          },
+          "overhang_area_mm2": {
+            "id_r2": 0.8955,
+            "ood_r2": 0.0753,
+            "ood_mae": 319.3992
+          },
+          "bed_contact_mm2": {
+            "id_r2": 0.9755,
+            "ood_r2": 0.6778,
+            "ood_mae": 434.8534
+          },
+          "volume_cm3": {
+            "id_r2": 0.9042,
+            "ood_r2": 0.1081,
+            "ood_mae": 21.8767
+          },
+          "print_time_min": {
+            "id_r2": 0.9109,
+            "ood_r2": 0.3394,
+            "ood_mae": 6.6645
+          }
+        },
+        "orient_4pose": {
+          "eligible_groups": 49,
+          "hits": 39,
+          "acc_pct": 79.6,
+          "random_baseline_pct": 41.8,
+          "overhang_saved_mm2_elig": 73.4,
+          "overhang_saved_mm2_all": 102.21
+        }
+      },
+      "forma_dfm_tiny": {
+        "feat_dim": 2304,
+        "id_mean_auroc": 0.9695,
+        "ood_mean_auroc": 0.7168,
+        "id_mean_cont_r2": 0.8187,
+        "per_check": {
+          "printable": {
+            "cv_auroc": 0.9648,
+            "best_C": 0.03,
+            "id_auroc": 0.964,
+            "id_f1": 0.8898,
+            "ood_auroc": 0.7057,
+            "ood_f1": 0.5899
+          },
+          "overhangs": {
+            "cv_auroc": 0.9981,
+            "best_C": 0.01,
+            "id_auroc": 0.9986,
+            "id_f1": 0.9493,
+            "ood_auroc": 0.7526,
+            "ood_f1": 0.6906
+          },
+          "bridges": {
+            "cv_auroc": 0.9702,
+            "best_C": 0.03,
+            "id_auroc": 0.9653,
+            "id_f1": 0.8997,
+            "ood_auroc": 0.6566,
+            "ood_f1": 0.6053
+          },
+          "thin_wall": {
+            "cv_auroc": 0.91,
+            "best_C": 0.1,
+            "id_auroc": 0.9016,
+            "id_f1": 0.7661,
+            "ood_auroc": 0.5899,
+            "ood_f1": 0.5482
+          },
+          "bed_adhesion": {
+            "cv_auroc": 0.9954,
+            "best_C": 0.01,
+            "id_auroc": 0.9989,
+            "id_f1": 0.9642,
+            "ood_auroc": 0.8796,
+            "ood_f1": 0.7977
+          },
+          "floating_islands": {
+            "cv_auroc": 0.9917,
+            "best_C": 0.01,
+            "id_auroc": 0.9889,
+            "id_f1": 0.9258,
+            "ood_auroc": 0.7163,
+            "ood_f1": 0.6523
+          }
+        },
+        "continuous": {
+          "min_wall_mm": {
+            "id_r2": 0.8766,
+            "ood_r2": 0.0362,
+            "ood_mae": 3.8407
+          },
+          "overhang_area_mm2": {
+            "id_r2": 0.7929,
+            "ood_r2": 0.0131,
+            "ood_mae": 332.3116
+          },
+          "bed_contact_mm2": {
+            "id_r2": 0.893,
+            "ood_r2": 0.4462,
+            "ood_mae": 547.436
+          },
+          "volume_cm3": {
+            "id_r2": 0.7756,
+            "ood_r2": 0.19,
+            "ood_mae": 20.7652
+          },
+          "print_time_min": {
+            "id_r2": 0.7554,
+            "ood_r2": 0.3819,
+            "ood_mae": 6.4912
+          }
+        },
+        "orient_4pose": {
+          "eligible_groups": 49,
+          "hits": 38,
+          "acc_pct": 77.6,
+          "random_baseline_pct": 41.8,
+          "overhang_saved_mm2_elig": 55.93,
+          "overhang_saved_mm2_all": 23.1
+        }
+      }
+    },
+    "bootstrap": {
+      "n_boot": 500,
+      "mean_auroc_ci95": {
+        "exp7b_model_b": [
+          0.7224,
+          0.7987
+        ],
+        "dinov2_small": [
+          0.7517,
+          0.812
+        ],
+        "dinov2_forma_jepa": [
+          0.6994,
+          0.7724
+        ],
+        "forma_dfm_tiny": [
+          0.6784,
+          0.7581
+        ]
+      },
+      "per_check_ci95": {
+        "exp7b_model_b": {
+          "printable": [
+            0.7615,
+            0.8866
+          ],
+          "overhangs": [
+            0.7012,
+            0.8347
+          ],
+          "bridges": [
+            0.6272,
+            0.7757
+          ],
+          "thin_wall": [
+            0.5552,
+            0.726
+          ],
+          "bed_adhesion": [
+            0.8852,
+            0.9554
+          ],
+          "floating_islands": [
+            0.6284,
+            0.7604
+          ]
+        },
+        "dinov2_small": {
+          "printable": [
+            0.8046,
+            0.8924
+          ],
+          "overhangs": [
+            0.7997,
+            0.9158
+          ],
+          "bridges": [
+            0.6131,
+            0.763
+          ],
+          "thin_wall": [
+            0.4634,
+            0.6627
+          ],
+          "bed_adhesion": [
+            0.9296,
+            0.971
+          ],
+          "floating_islands": [
+            0.6856,
+            0.8285
+          ]
+        },
+        "dinov2_forma_jepa": {
+          "printable": [
+            0.7285,
+            0.8535
+          ],
+          "overhangs": [
+            0.7459,
+            0.8707
+          ],
+          "bridges": [
+            0.4435,
+            0.6206
+          ],
+          "thin_wall": [
+            0.4757,
+            0.6656
+          ],
+          "bed_adhesion": [
+            0.9061,
+            0.9553
+          ],
+          "floating_islands": [
+            0.6916,
+            0.8333
+          ]
+        },
+        "forma_dfm_tiny": {
+          "printable": [
+            0.6235,
+            0.7762
+          ],
+          "overhangs": [
+            0.684,
+            0.8232
+          ],
+          "bridges": [
+            0.5872,
+            0.7276
+          ],
+          "thin_wall": [
+            0.5147,
+            0.6686
+          ],
+          "bed_adhesion": [
+            0.8225,
+            0.9277
+          ],
+          "floating_islands": [
+            0.649,
+            0.7862
+          ]
+        }
+      },
+      "paired_mean_auroc": {
+        "dinov2_forma_jepa_vs_dinov2_small": {
+          "delta_mean": -0.0464,
+          "ci95_lo": -0.0692,
+          "ci95_hi": -0.027,
+          "p_one_sided_gt": 1.0,
+          "p_two_sided": 0.002
+        },
+        "dinov2_forma_jepa_vs_exp7b_model_b": {
+          "delta_mean": -0.0255,
+          "ci95_lo": -0.0524,
+          "ci95_hi": 0.0021,
+          "p_one_sided_gt": 0.964,
+          "p_two_sided": 0.072
+        },
+        "forma_dfm_tiny_vs_exp7b_model_b": {
+          "delta_mean": -0.043,
+          "ci95_lo": -0.067,
+          "ci95_hi": -0.0189,
+          "p_one_sided_gt": 1.0,
+          "p_two_sided": 0.002
+        },
+        "forma_dfm_tiny_vs_dinov2_small": {
+          "delta_mean": -0.064,
+          "ci95_lo": -0.0945,
+          "ci95_hi": -0.0314,
+          "p_one_sided_gt": 1.0,
+          "p_two_sided": 0.002
+        },
+        "forma_dfm_tiny_vs_dinov2_forma_jepa": {
+          "delta_mean": -0.0176,
+          "ci95_lo": -0.0458,
+          "ci95_hi": 0.0128,
+          "p_one_sided_gt": 0.884,
+          "p_two_sided": 0.232
+        }
+      },
+      "paired_bridges_auroc": {
+        "dinov2_forma_jepa_vs_dinov2_small": {
+          "delta_mean": -0.1591,
+          "ci95_lo": -0.2279,
+          "ci95_hi": -0.091,
+          "p_one_sided_gt": 1.0,
+          "p_two_sided": 0.002
+        },
+        "dinov2_forma_jepa_vs_exp7b_model_b": {
+          "delta_mean": -0.1705,
+          "ci95_lo": -0.2522,
+          "ci95_hi": -0.0917,
+          "p_one_sided_gt": 1.0,
+          "p_two_sided": 0.002
+        },
+        "forma_dfm_tiny_vs_exp7b_model_b": {
+          "delta_mean": -0.0469,
+          "ci95_lo": -0.1125,
+          "ci95_hi": 0.0208,
+          "p_one_sided_gt": 0.91,
+          "p_two_sided": 0.18
+        },
+        "forma_dfm_tiny_vs_dinov2_small": {
+          "delta_mean": -0.0356,
+          "ci95_lo": -0.1064,
+          "ci95_hi": 0.0334,
+          "p_one_sided_gt": 0.834,
+          "p_two_sided": 0.332
+        },
+        "forma_dfm_tiny_vs_dinov2_forma_jepa": {
+          "delta_mean": 0.1236,
+          "ci95_lo": 0.0479,
+          "ci95_hi": 0.2012,
+          "p_one_sided_gt": 0.002,
+          "p_two_sided": 0.002
+        }
+      },
+      "paired_thin_wall_auroc": {
+        "dinov2_forma_jepa_vs_dinov2_small": {
+          "delta_mean": 0.0057,
+          "ci95_lo": -0.0544,
+          "ci95_hi": 0.0751,
+          "p_one_sided_gt": 0.434,
+          "p_two_sided": 0.868
+        },
+        "dinov2_forma_jepa_vs_exp7b_model_b": {
+          "delta_mean": -0.068,
+          "ci95_lo": -0.1442,
+          "ci95_hi": 0.0104,
+          "p_one_sided_gt": 0.95,
+          "p_two_sided": 0.1
+        },
+        "forma_dfm_tiny_vs_exp7b_model_b": {
+          "delta_mean": -0.0503,
+          "ci95_lo": -0.1143,
+          "ci95_hi": 0.0071,
+          "p_one_sided_gt": 0.94,
+          "p_two_sided": 0.12
+        },
+        "forma_dfm_tiny_vs_dinov2_small": {
+          "delta_mean": 0.0234,
+          "ci95_lo": -0.0563,
+          "ci95_hi": 0.1074,
+          "p_one_sided_gt": 0.302,
+          "p_two_sided": 0.604
+        },
+        "forma_dfm_tiny_vs_dinov2_forma_jepa": {
+          "delta_mean": 0.0177,
+          "ci95_lo": -0.0541,
+          "ci95_hi": 0.0892,
+          "p_one_sided_gt": 0.304,
+          "p_two_sided": 0.608
+        }
+      }
+    }
+  },
+  "rung3a_12pose_orient": {
+    "n_unique_meshes": 88,
+    "n_total_poses": 1056,
+    "selected_indices": {
+      "as_imported_upright": {
+        "01_steel_flange.glb": 0,
+        "02_titanium_bolt.glb": 12,
+        "03_copper_loft_duct.glb": 24,
+        "04_terracotta_mug.glb": 36,
+        "05_forma_plaque.glb": 48,
+        "06_beveled_enclosure.glb": 60,
+        "arched_bridge.glb": 72,
+        "beveled_enclosure.glb": 84,
+        "chess_pawn.glb": 96,
+        "common3d_alligator.obj": 108,
+        "common3d_beetle.obj": 120,
+        "common3d_cheburashka.obj": 132,
+        "common3d_cow.obj": 144,
+        "common3d_fandisk.obj": 156,
+        "common3d_homer.obj": 168,
+        "common3d_spot.obj": 180,
+        "common3d_suzanne.obj": 192,
+        "common3d_teapot.obj": 204,
+        "common3d_woody.obj": 216,
+        "cube_40mm.stl": 228,
+        "cube_ascii_25mm.stl": 240,
+        "cura_artillery_hornet.stl": 252,
+        "cura_biqu_bx_plate.stl": 264,
+        "cura_biqu_sss.stl": 276,
+        "cura_creality_ender3max.stl": 288,
+        "cura_dagoma_pro430.obj": 300,
+        "cura_dagoma_sigma_pro.obj": 312,
+        "cura_deltacomb_dc20.stl": 324,
+        "cura_deltacomb_dc30.stl": 336,
+        "cura_eryone_er20_plateform.stl": 348,
+        "cura_flashforge_dreamernx.obj": 360,
+        "cura_hellbot_hidra.obj": 372,
+        "cura_hellbot_hidra_plus.obj": 384,
+        "flange_plate.glb": 396,
+        "hex_nut.glb": 408,
+        "l_bracket.glb": 420,
+        "pedestal_bowl.glb": 432,
+        "pipe_tee.glb": 444,
+        "prusa_test_a.obj": 456,
+        "prusa_test_a_upsidedown.obj": 468,
+        "prusa_test_cube_with_concave_hole.obj": 480,
+        "prusa_test_cube_with_concave_hole_enlarged.obj": 492,
+        "prusa_test_cube_with_concave_hole_enlarged_standing.obj": 504,
+        "prusa_test_ipadstand.obj": 516,
+        "prusa_test_overhang.obj": 528,
+        "prusa_test_sloping_hole.obj": 540,
+        "prusa_test_two_hollow_squares.obj": 552,
+        "prusa_test_u_overhang.obj": 564,
+        "prusa_test_v.obj": 576,
+        "slotted_block.glb": 588,
+        "stepped_shaft.glb": 600,
+        "subdiv_mug.glb": 612,
+        "table_frame.glb": 624,
+        "trimesh_20mm-xyz-cube.stl": 636,
+        "trimesh_7_8ths_cube.stl": 648,
+        "trimesh_angle_block.stl": 660,
+        "trimesh_boolean.glb": 672,
+        "trimesh_box.stl": 684,
+        "trimesh_boxinterleaved.glb": 696,
+        "trimesh_boxtextured.glb": 708,
+        "trimesh_busted.stl": 720,
+        "trimesh_cesiummilktruck.glb": 732,
+        "trimesh_cube.glb": 744,
+        "trimesh_cubevc.glb": 756,
+        "trimesh_cylinder.stl": 768,
+        "trimesh_duck.glb": 780,
+        "trimesh_fandisk.obj": 792,
+        "trimesh_featuretype.stl": 804,
+        "trimesh_fuze.obj": 816,
+        "trimesh_groups.obj": 828,
+        "trimesh_ico4.obj": 840,
+        "trimesh_ico4uv.obj": 852,
+        "trimesh_idler_riser.stl": 864,
+        "trimesh_monkey.glb": 876,
+        "trimesh_multibody.stl": 888,
+        "trimesh_nested.glb": 900,
+        "trimesh_no_indices_3storybuilding.glb": 912,
+        "trimesh_noimg.obj": 924,
+        "trimesh_not_convex.obj": 936,
+        "trimesh_octagonal_pocket.stl": 948,
+        "trimesh_origin_inside.stl": 960,
+        "trimesh_pins.glb": 972,
+        "trimesh_plate_holes.stl": 984,
+        "trimesh_rabbit.obj": 996,
+        "trimesh_reference.obj": 1008,
+        "trimesh_round.stl": 1020,
+        "trimesh_shared.stl": 1032,
+        "trimesh_simple_pole.glb": 1044
+      },
+      "oracle": {
+        "01_steel_flange.glb": 0,
+        "02_titanium_bolt.glb": 12,
+        "03_copper_loft_duct.glb": 24,
+        "04_terracotta_mug.glb": 45,
+        "05_forma_plaque.glb": 48,
+        "06_beveled_enclosure.glb": 60,
+        "arched_bridge.glb": 79,
+        "beveled_enclosure.glb": 88,
+        "chess_pawn.glb": 100,
+        "common3d_alligator.obj": 108,
+        "common3d_beetle.obj": 121,
+        "common3d_cheburashka.obj": 137,
+        "common3d_cow.obj": 146,
+        "common3d_fandisk.obj": 159,
+        "common3d_homer.obj": 172,
+        "common3d_spot.obj": 188,
+        "common3d_suzanne.obj": 194,
+        "common3d_teapot.obj": 208,
+        "common3d_woody.obj": 216,
+        "cube_40mm.stl": 228,
+        "cube_ascii_25mm.stl": 240,
+        "cura_artillery_hornet.stl": 260,
+        "cura_biqu_bx_plate.stl": 264,
+        "cura_biqu_sss.stl": 276,
+        "cura_creality_ender3max.stl": 288,
+        "cura_dagoma_pro430.obj": 300,
+        "cura_dagoma_sigma_pro.obj": 312,
+        "cura_deltacomb_dc20.stl": 327,
+        "cura_deltacomb_dc30.stl": 347,
+        "cura_eryone_er20_plateform.stl": 348,
+        "cura_flashforge_dreamernx.obj": 368,
+        "cura_hellbot_hidra.obj": 372,
+        "cura_hellbot_hidra_plus.obj": 384,
+        "flange_plate.glb": 397,
+        "hex_nut.glb": 409,
+        "l_bracket.glb": 429,
+        "pedestal_bowl.glb": 433,
+        "pipe_tee.glb": 454,
+        "prusa_test_a.obj": 456,
+        "prusa_test_a_upsidedown.obj": 469,
+        "prusa_test_cube_with_concave_hole.obj": 480,
+        "prusa_test_cube_with_concave_hole_enlarged.obj": 492,
+        "prusa_test_cube_with_concave_hole_enlarged_standing.obj": 506,
+        "prusa_test_ipadstand.obj": 516,
+        "prusa_test_overhang.obj": 529,
+        "prusa_test_sloping_hole.obj": 540,
+        "prusa_test_two_hollow_squares.obj": 552,
+        "prusa_test_u_overhang.obj": 565,
+        "prusa_test_v.obj": 576,
+        "slotted_block.glb": 588,
+        "stepped_shaft.glb": 601,
+        "subdiv_mug.glb": 613,
+        "table_frame.glb": 625,
+        "trimesh_20mm-xyz-cube.stl": 636,
+        "trimesh_7_8ths_cube.stl": 648,
+        "trimesh_angle_block.stl": 661,
+        "trimesh_boolean.glb": 678,
+        "trimesh_box.stl": 691,
+        "trimesh_boxinterleaved.glb": 696,
+        "trimesh_boxtextured.glb": 708,
+        "trimesh_busted.stl": 728,
+        "trimesh_cesiummilktruck.glb": 738,
+        "trimesh_cube.glb": 744,
+        "trimesh_cubevc.glb": 756,
+        "trimesh_cylinder.stl": 768,
+        "trimesh_duck.glb": 782,
+        "trimesh_fandisk.obj": 793,
+        "trimesh_featuretype.stl": 810,
+        "trimesh_fuze.obj": 823,
+        "trimesh_groups.obj": 828,
+        "trimesh_ico4.obj": 844,
+        "trimesh_ico4uv.obj": 856,
+        "trimesh_idler_riser.stl": 864,
+        "trimesh_monkey.glb": 878,
+        "trimesh_multibody.stl": 889,
+        "trimesh_nested.glb": 900,
+        "trimesh_no_indices_3storybuilding.glb": 912,
+        "trimesh_noimg.obj": 931,
+        "trimesh_not_convex.obj": 936,
+        "trimesh_octagonal_pocket.stl": 948,
+        "trimesh_origin_inside.stl": 960,
+        "trimesh_pins.glb": 973,
+        "trimesh_plate_holes.stl": 987,
+        "trimesh_rabbit.obj": 1002,
+        "trimesh_reference.obj": 1008,
+        "trimesh_round.stl": 1020,
+        "trimesh_shared.stl": 1032,
+        "trimesh_simple_pole.glb": 1044
+      },
+      "dinov2_small": {
+        "01_steel_flange.glb": 3,
+        "02_titanium_bolt.glb": 12,
+        "03_copper_loft_duct.glb": 24,
+        "04_terracotta_mug.glb": 36,
+        "05_forma_plaque.glb": 50,
+        "06_beveled_enclosure.glb": 60,
+        "arched_bridge.glb": 75,
+        "beveled_enclosure.glb": 88,
+        "chess_pawn.glb": 100,
+        "common3d_alligator.obj": 113,
+        "common3d_beetle.obj": 122,
+        "common3d_cheburashka.obj": 135,
+        "common3d_cow.obj": 150,
+        "common3d_fandisk.obj": 159,
+        "common3d_homer.obj": 172,
+        "common3d_spot.obj": 185,
+        "common3d_suzanne.obj": 198,
+        "common3d_teapot.obj": 208,
+        "common3d_woody.obj": 216,
+        "cube_40mm.stl": 228,
+        "cube_ascii_25mm.stl": 240,
+        "cura_artillery_hornet.stl": 252,
+        "cura_biqu_bx_plate.stl": 267,
+        "cura_biqu_sss.stl": 276,
+        "cura_creality_ender3max.stl": 288,
+        "cura_dagoma_pro430.obj": 300,
+        "cura_dagoma_sigma_pro.obj": 312,
+        "cura_deltacomb_dc20.stl": 324,
+        "cura_deltacomb_dc30.stl": 336,
+        "cura_eryone_er20_plateform.stl": 350,
+        "cura_flashforge_dreamernx.obj": 363,
+        "cura_hellbot_hidra.obj": 375,
+        "cura_hellbot_hidra_plus.obj": 384,
+        "flange_plate.glb": 400,
+        "hex_nut.glb": 412,
+        "l_bracket.glb": 423,
+        "pedestal_bowl.glb": 436,
+        "pipe_tee.glb": 446,
+        "prusa_test_a.obj": 459,
+        "prusa_test_a_upsidedown.obj": 472,
+        "prusa_test_cube_with_concave_hole.obj": 483,
+        "prusa_test_cube_with_concave_hole_enlarged.obj": 495,
+        "prusa_test_cube_with_concave_hole_enlarged_standing.obj": 509,
+        "prusa_test_ipadstand.obj": 518,
+        "prusa_test_overhang.obj": 531,
+        "prusa_test_sloping_hole.obj": 540,
+        "prusa_test_two_hollow_squares.obj": 554,
+        "prusa_test_u_overhang.obj": 565,
+        "prusa_test_v.obj": 579,
+        "slotted_block.glb": 593,
+        "stepped_shaft.glb": 604,
+        "subdiv_mug.glb": 616,
+        "table_frame.glb": 625,
+        "trimesh_20mm-xyz-cube.stl": 636,
+        "trimesh_7_8ths_cube.stl": 648,
+        "trimesh_angle_block.stl": 661,
+        "trimesh_boolean.glb": 674,
+        "trimesh_box.stl": 689,
+        "trimesh_boxinterleaved.glb": 698,
+        "trimesh_boxtextured.glb": 710,
+        "trimesh_busted.stl": 720,
+        "trimesh_cesiummilktruck.glb": 733,
+        "trimesh_cube.glb": 747,
+        "trimesh_cubevc.glb": 759,
+        "trimesh_cylinder.stl": 768,
+        "trimesh_duck.glb": 784,
+        "trimesh_fandisk.obj": 793,
+        "trimesh_featuretype.stl": 805,
+        "trimesh_fuze.obj": 819,
+        "trimesh_groups.obj": 828,
+        "trimesh_ico4.obj": 847,
+        "trimesh_ico4uv.obj": 852,
+        "trimesh_idler_riser.stl": 864,
+        "trimesh_monkey.glb": 884,
+        "trimesh_multibody.stl": 889,
+        "trimesh_nested.glb": 903,
+        "trimesh_no_indices_3storybuilding.glb": 915,
+        "trimesh_noimg.obj": 927,
+        "trimesh_not_convex.obj": 941,
+        "trimesh_octagonal_pocket.stl": 948,
+        "trimesh_origin_inside.stl": 965,
+        "trimesh_pins.glb": 973,
+        "trimesh_plate_holes.stl": 984,
+        "trimesh_rabbit.obj": 997,
+        "trimesh_reference.obj": 1008,
+        "trimesh_round.stl": 1023,
+        "trimesh_shared.stl": 1032,
+        "trimesh_simple_pole.glb": 1047
+      },
+      "dinov2_forma_jepa": {
+        "01_steel_flange.glb": 0,
+        "02_titanium_bolt.glb": 15,
+        "03_copper_loft_duct.glb": 24,
+        "04_terracotta_mug.glb": 36,
+        "05_forma_plaque.glb": 50,
+        "06_beveled_enclosure.glb": 60,
+        "arched_bridge.glb": 77,
+        "beveled_enclosure.glb": 88,
+        "chess_pawn.glb": 97,
+        "common3d_alligator.obj": 113,
+        "common3d_beetle.obj": 122,
+        "common3d_cheburashka.obj": 136,
+        "common3d_cow.obj": 145,
+        "common3d_fandisk.obj": 156,
+        "common3d_homer.obj": 172,
+        "common3d_spot.obj": 180,
+        "common3d_suzanne.obj": 195,
+        "common3d_teapot.obj": 205,
+        "common3d_woody.obj": 216,
+        "cube_40mm.stl": 232,
+        "cube_ascii_25mm.stl": 244,
+        "cura_artillery_hornet.stl": 255,
+        "cura_biqu_bx_plate.stl": 267,
+        "cura_biqu_sss.stl": 279,
+        "cura_creality_ender3max.stl": 288,
+        "cura_dagoma_pro430.obj": 300,
+        "cura_dagoma_sigma_pro.obj": 312,
+        "cura_deltacomb_dc20.stl": 327,
+        "cura_deltacomb_dc30.stl": 339,
+        "cura_eryone_er20_plateform.stl": 348,
+        "cura_flashforge_dreamernx.obj": 361,
+        "cura_hellbot_hidra.obj": 372,
+        "cura_hellbot_hidra_plus.obj": 384,
+        "flange_plate.glb": 400,
+        "hex_nut.glb": 412,
+        "l_bracket.glb": 424,
+        "pedestal_bowl.glb": 436,
+        "pipe_tee.glb": 449,
+        "prusa_test_a.obj": 456,
+        "prusa_test_a_upsidedown.obj": 469,
+        "prusa_test_cube_with_concave_hole.obj": 483,
+        "prusa_test_cube_with_concave_hole_enlarged.obj": 495,
+        "prusa_test_cube_with_concave_hole_enlarged_standing.obj": 509,
+        "prusa_test_ipadstand.obj": 521,
+        "prusa_test_overhang.obj": 531,
+        "prusa_test_sloping_hole.obj": 540,
+        "prusa_test_two_hollow_squares.obj": 554,
+        "prusa_test_u_overhang.obj": 565,
+        "prusa_test_v.obj": 579,
+        "slotted_block.glb": 593,
+        "stepped_shaft.glb": 604,
+        "subdiv_mug.glb": 616,
+        "table_frame.glb": 625,
+        "trimesh_20mm-xyz-cube.stl": 636,
+        "trimesh_7_8ths_cube.stl": 653,
+        "trimesh_angle_block.stl": 661,
+        "trimesh_boolean.glb": 677,
+        "trimesh_box.stl": 689,
+        "trimesh_boxinterleaved.glb": 697,
+        "trimesh_boxtextured.glb": 709,
+        "trimesh_busted.stl": 723,
+        "trimesh_cesiummilktruck.glb": 733,
+        "trimesh_cube.glb": 748,
+        "trimesh_cubevc.glb": 758,
+        "trimesh_cylinder.stl": 771,
+        "trimesh_duck.glb": 783,
+        "trimesh_fandisk.obj": 793,
+        "trimesh_featuretype.stl": 809,
+        "trimesh_fuze.obj": 816,
+        "trimesh_groups.obj": 828,
+        "trimesh_ico4.obj": 847,
+        "trimesh_ico4uv.obj": 861,
+        "trimesh_idler_riser.stl": 867,
+        "trimesh_monkey.glb": 877,
+        "trimesh_multibody.stl": 892,
+        "trimesh_nested.glb": 903,
+        "trimesh_no_indices_3storybuilding.glb": 912,
+        "trimesh_noimg.obj": 924,
+        "trimesh_not_convex.obj": 938,
+        "trimesh_octagonal_pocket.stl": 951,
+        "trimesh_origin_inside.stl": 961,
+        "trimesh_pins.glb": 976,
+        "trimesh_plate_holes.stl": 985,
+        "trimesh_rabbit.obj": 1000,
+        "trimesh_reference.obj": 1012,
+        "trimesh_round.stl": 1020,
+        "trimesh_shared.stl": 1035,
+        "trimesh_simple_pole.glb": 1048
+      },
+      "forma_dfm_tiny": {
+        "01_steel_flange.glb": 3,
+        "02_titanium_bolt.glb": 17,
+        "03_copper_loft_duct.glb": 25,
+        "04_terracotta_mug.glb": 36,
+        "05_forma_plaque.glb": 48,
+        "06_beveled_enclosure.glb": 60,
+        "arched_bridge.glb": 75,
+        "beveled_enclosure.glb": 89,
+        "chess_pawn.glb": 100,
+        "common3d_alligator.obj": 112,
+        "common3d_beetle.obj": 125,
+        "common3d_cheburashka.obj": 132,
+        "common3d_cow.obj": 144,
+        "common3d_fandisk.obj": 161,
+        "common3d_homer.obj": 168,
+        "common3d_spot.obj": 188,
+        "common3d_suzanne.obj": 192,
+        "common3d_teapot.obj": 213,
+        "common3d_woody.obj": 218,
+        "cube_40mm.stl": 231,
+        "cube_ascii_25mm.stl": 243,
+        "cura_artillery_hornet.stl": 257,
+        "cura_biqu_bx_plate.stl": 274,
+        "cura_biqu_sss.stl": 281,
+        "cura_creality_ender3max.stl": 290,
+        "cura_dagoma_pro430.obj": 307,
+        "cura_dagoma_sigma_pro.obj": 312,
+        "cura_deltacomb_dc20.stl": 334,
+        "cura_deltacomb_dc30.stl": 341,
+        "cura_eryone_er20_plateform.stl": 351,
+        "cura_flashforge_dreamernx.obj": 362,
+        "cura_hellbot_hidra.obj": 372,
+        "cura_hellbot_hidra_plus.obj": 386,
+        "flange_plate.glb": 400,
+        "hex_nut.glb": 410,
+        "l_bracket.glb": 423,
+        "pedestal_bowl.glb": 433,
+        "pipe_tee.glb": 454,
+        "prusa_test_a.obj": 456,
+        "prusa_test_a_upsidedown.obj": 469,
+        "prusa_test_cube_with_concave_hole.obj": 480,
+        "prusa_test_cube_with_concave_hole_enlarged.obj": 492,
+        "prusa_test_cube_with_concave_hole_enlarged_standing.obj": 506,
+        "prusa_test_ipadstand.obj": 520,
+        "prusa_test_overhang.obj": 530,
+        "prusa_test_sloping_hole.obj": 540,
+        "prusa_test_two_hollow_squares.obj": 556,
+        "prusa_test_u_overhang.obj": 569,
+        "prusa_test_v.obj": 579,
+        "slotted_block.glb": 593,
+        "stepped_shaft.glb": 604,
+        "subdiv_mug.glb": 616,
+        "table_frame.glb": 625,
+        "trimesh_20mm-xyz-cube.stl": 640,
+        "trimesh_7_8ths_cube.stl": 649,
+        "trimesh_angle_block.stl": 669,
+        "trimesh_boolean.glb": 677,
+        "trimesh_box.stl": 689,
+        "trimesh_boxinterleaved.glb": 698,
+        "trimesh_boxtextured.glb": 710,
+        "trimesh_busted.stl": 721,
+        "trimesh_cesiummilktruck.glb": 733,
+        "trimesh_cube.glb": 746,
+        "trimesh_cubevc.glb": 756,
+        "trimesh_cylinder.stl": 768,
+        "trimesh_duck.glb": 780,
+        "trimesh_fandisk.obj": 793,
+        "trimesh_featuretype.stl": 804,
+        "trimesh_fuze.obj": 816,
+        "trimesh_groups.obj": 828,
+        "trimesh_ico4.obj": 849,
+        "trimesh_ico4uv.obj": 852,
+        "trimesh_idler_riser.stl": 864,
+        "trimesh_monkey.glb": 887,
+        "trimesh_multibody.stl": 894,
+        "trimesh_nested.glb": 900,
+        "trimesh_no_indices_3storybuilding.glb": 912,
+        "trimesh_noimg.obj": 924,
+        "trimesh_not_convex.obj": 941,
+        "trimesh_octagonal_pocket.stl": 948,
+        "trimesh_origin_inside.stl": 960,
+        "trimesh_pins.glb": 973,
+        "trimesh_plate_holes.stl": 984,
+        "trimesh_rabbit.obj": 1002,
+        "trimesh_reference.obj": 1012,
+        "trimesh_round.stl": 1024,
+        "trimesh_shared.stl": 1035,
+        "trimesh_simple_pole.glb": 1046
+      }
+    },
+    "methods": {
+      "as_imported_upright": {
+        "pass_rate_pct": 26.14,
+        "n_pass": 23,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 297.29,
+        "overhang_reduction_pct": 0.0,
+        "mean_bed_contact_mm2": 1374.6,
+        "total_12pose_ms_per_mesh": 0.0
+      },
+      "random_orientation": {
+        "pass_rate_pct": 9.09,
+        "n_pass": 8.0,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 309.45,
+        "overhang_reduction_pct": -4.09,
+        "mean_bed_contact_mm2": 461.48,
+        "total_12pose_ms_per_mesh": 0.0
+      },
+      "dinov2_small": {
+        "pass_rate_pct": 36.36,
+        "n_pass": 32,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 181.18,
+        "overhang_reduction_pct": 39.06,
+        "mean_bed_contact_mm2": 1492.86,
+        "total_12pose_ms_per_mesh": 48.07,
+        "speedup_vs_12x_audit_cpu": 5.8
+      },
+      "dinov2_forma_jepa": {
+        "pass_rate_pct": 34.09,
+        "n_pass": 30,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 178.47,
+        "overhang_reduction_pct": 39.97,
+        "mean_bed_contact_mm2": 1363.64,
+        "total_12pose_ms_per_mesh": 47.88,
+        "speedup_vs_12x_audit_cpu": 5.8
+      },
+      "forma_dfm_tiny": {
+        "pass_rate_pct": 29.55,
+        "n_pass": 26,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 239.8,
+        "overhang_reduction_pct": 19.34,
+        "mean_bed_contact_mm2": 1169.14,
+        "total_12pose_ms_per_mesh": 15.31,
+        "speedup_vs_12x_audit_cpu": 18.3
+      },
+      "omniscient_oracle": {
+        "pass_rate_pct": 37.5,
+        "n_pass": 33,
+        "n_meshes": 88,
+        "mean_overhang_mm2": 108.65,
+        "overhang_reduction_pct": 63.45,
+        "mean_bed_contact_mm2": 1426.97,
+        "total_12pose_ms_per_mesh": 279.84
+      }
+    },
+    "showcase": [
+      {
+        "filename": "trimesh_fandisk.obj",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 299.39,
+          "bed_adhesion_flag": true,
+          "bed_contact_mm2": 281.9,
+          "bridge_flag": true,
+          "filename": "trimesh_fandisk.obj",
+          "floating_flag": false,
+          "heatmap_png": "066_trimesh_fandisk_obj_upright_0.png",
+          "index": 792,
+          "min_wall_mm": 2.0,
+          "mm_per_px": 0.451,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 305.8,
+          "overhang_flag": true,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 33.49
+        },
+        "after": {
+          "audit_ms": 368.9,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 2073.3,
+          "bridge_flag": false,
+          "filename": "trimesh_fandisk.obj",
+          "floating_flag": false,
+          "heatmap_png": "066_trimesh_fandisk_obj_side_x90.png",
+          "index": 793,
+          "min_wall_mm": 2.0,
+          "mm_per_px": 0.547,
+          "orientation": "side_x90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 33.49
+        },
+        "overhang_drop_mm2": 305.8
+      },
+      {
+        "filename": "flange_plate.glb",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 9.34,
+          "bed_adhesion_flag": true,
+          "bed_contact_mm2": 384.4,
+          "bridge_flag": false,
+          "filename": "flange_plate.glb",
+          "floating_flag": false,
+          "heatmap_png": "033_flange_plate_glb_upright_0.png",
+          "index": 396,
+          "min_wall_mm": 3.93,
+          "mm_per_px": 0.354,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 156.9,
+          "overhang_flag": true,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 9.6
+        },
+        "after": {
+          "audit_ms": 8.26,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 1548.0,
+          "bridge_flag": false,
+          "filename": "flange_plate.glb",
+          "floating_flag": false,
+          "heatmap_png": "033_flange_plate_glb_side_xm90.png",
+          "index": 400,
+          "min_wall_mm": 3.93,
+          "mm_per_px": 0.448,
+          "orientation": "side_xm90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 9.6
+        },
+        "overhang_drop_mm2": 156.9
+      },
+      {
+        "filename": "prusa_test_a_upsidedown.obj",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 13.55,
+          "bed_adhesion_flag": true,
+          "bed_contact_mm2": 273.5,
+          "bridge_flag": true,
+          "filename": "prusa_test_a_upsidedown.obj",
+          "floating_flag": false,
+          "heatmap_png": "039_prusa_test_a_upsidedown_obj_upright_0.png",
+          "index": 468,
+          "min_wall_mm": 7.32,
+          "mm_per_px": 0.377,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 37.22
+        },
+        "after": {
+          "audit_ms": 13.22,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 1694.2,
+          "bridge_flag": false,
+          "filename": "prusa_test_a_upsidedown.obj",
+          "floating_flag": false,
+          "heatmap_png": "039_prusa_test_a_upsidedown_obj_side_x90.png",
+          "index": 469,
+          "min_wall_mm": 7.32,
+          "mm_per_px": 0.529,
+          "orientation": "side_x90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 37.22
+        },
+        "overhang_drop_mm2": 0.0
+      },
+      {
+        "filename": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 2.7,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 1922.0,
+          "bridge_flag": true,
+          "filename": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+          "floating_flag": false,
+          "heatmap_png": "042_prusa_test_cube_with_concave_hole_enlarged_standing_obj_upright_0.png",
+          "index": 504,
+          "min_wall_mm": 15.0,
+          "mm_per_px": 0.448,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 89.37
+        },
+        "after": {
+          "audit_ms": 2.84,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 2883.0,
+          "bridge_flag": false,
+          "filename": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+          "floating_flag": false,
+          "heatmap_png": "042_prusa_test_cube_with_concave_hole_enlarged_standing_obj_side_y90.png",
+          "index": 506,
+          "min_wall_mm": 15.0,
+          "mm_per_px": 0.566,
+          "orientation": "side_y90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 89.37
+        },
+        "overhang_drop_mm2": 0.0
+      },
+      {
+        "filename": "prusa_test_u_overhang.obj",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 1.61,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 3176.9,
+          "bridge_flag": true,
+          "filename": "prusa_test_u_overhang.obj",
+          "floating_flag": false,
+          "heatmap_png": "047_prusa_test_u_overhang_obj_upright_0.png",
+          "index": 564,
+          "min_wall_mm": 5.64,
+          "mm_per_px": 0.523,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 51.93
+        },
+        "after": {
+          "audit_ms": 1.96,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 921.3,
+          "bridge_flag": false,
+          "filename": "prusa_test_u_overhang.obj",
+          "floating_flag": false,
+          "heatmap_png": "047_prusa_test_u_overhang_obj_side_ym90.png",
+          "index": 569,
+          "min_wall_mm": 5.64,
+          "mm_per_px": 0.544,
+          "orientation": "side_ym90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 51.93
+        },
+        "overhang_drop_mm2": 0.0
+      },
+      {
+        "filename": "table_frame.glb",
+        "tier": 1,
+        "model_used": "forma_dfm_tiny",
+        "before": {
+          "audit_ms": 2.94,
+          "bed_adhesion_flag": true,
+          "bed_contact_mm2": 192.2,
+          "bridge_flag": true,
+          "filename": "table_frame.glb",
+          "floating_flag": false,
+          "heatmap_png": "052_table_frame_glb_upright_0.png",
+          "index": 624,
+          "min_wall_mm": 3.1,
+          "mm_per_px": 0.429,
+          "orientation": "upright_0",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": false,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 7.83
+        },
+        "after": {
+          "audit_ms": 2.82,
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 2242.3,
+          "bridge_flag": false,
+          "filename": "table_frame.glb",
+          "floating_flag": false,
+          "heatmap_png": "052_table_frame_glb_side_x90.png",
+          "index": 625,
+          "min_wall_mm": 3.1,
+          "mm_per_px": 0.468,
+          "orientation": "side_x90",
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "printable": true,
+          "scale_mm": 62.0,
+          "thin_wall_flag": false,
+          "volume_cm3": 7.83
+        },
+        "overhang_drop_mm2": 0.0
+      }
+    ]
+  },
+  "rung3b_cad_repair": {
+    "n_parts": 35,
+    "n_iters": 5,
+    "n_cands_per_iter": 12,
+    "showcase_method": "dinov2_forma_jepa",
+    "methods": {
+      "random_mutation": {
+        "n_parts": 35,
+        "initial_pass_pct": 0.0,
+        "final_pass_pct": 28.6,
+        "n_repaired_pass": 10,
+        "iter_pass_rates_pct": [
+          0.0,
+          25.71,
+          22.86,
+          14.29,
+          25.71,
+          28.57
+        ],
+        "defect_elimination": {
+          "overhangs": {
+            "initial_count": 10,
+            "eliminated_count": 3,
+            "elimination_pct": 30.0
+          },
+          "bridges": {
+            "initial_count": 25,
+            "eliminated_count": 2,
+            "elimination_pct": 8.0
+          },
+          "thin_wall": {
+            "initial_count": 19,
+            "eliminated_count": 12,
+            "elimination_pct": 63.2
+          },
+          "bed_adhesion": {
+            "initial_count": 4,
+            "eliminated_count": 0,
+            "elimination_pct": 0.0
+          },
+          "floating_islands": {
+            "initial_count": 10,
+            "eliminated_count": 2,
+            "elimination_pct": 20.0
+          }
+        },
+        "mean_min_wall_recovery_mm": 0.119,
+        "mean_min_wall_recovery_thin_parts_mm": 0.596,
+        "mean_overhang_reduction_mm2": 214.4,
+        "median_volume_overhead_pct": 16.8,
+        "sec_per_part": 0.003,
+        "loop_total_sec": 0.1
+      },
+      "forma_dfm_tiny": {
+        "n_parts": 35,
+        "initial_pass_pct": 0.0,
+        "final_pass_pct": 82.9,
+        "n_repaired_pass": 29,
+        "iter_pass_rates_pct": [
+          0.0,
+          62.86,
+          77.14,
+          80.0,
+          80.0,
+          82.86
+        ],
+        "defect_elimination": {
+          "overhangs": {
+            "initial_count": 10,
+            "eliminated_count": 9,
+            "elimination_pct": 90.0
+          },
+          "bridges": {
+            "initial_count": 25,
+            "eliminated_count": 18,
+            "elimination_pct": 72.0
+          },
+          "thin_wall": {
+            "initial_count": 19,
+            "eliminated_count": 10,
+            "elimination_pct": 52.6
+          },
+          "bed_adhesion": {
+            "initial_count": 4,
+            "eliminated_count": 1,
+            "elimination_pct": 25.0
+          },
+          "floating_islands": {
+            "initial_count": 10,
+            "eliminated_count": 8,
+            "elimination_pct": 80.0
+          }
+        },
+        "mean_min_wall_recovery_mm": 0.847,
+        "mean_min_wall_recovery_thin_parts_mm": 0.367,
+        "mean_overhang_reduction_mm2": 389.61,
+        "median_volume_overhead_pct": -43.5,
+        "sec_per_part": 1.047,
+        "loop_total_sec": 36.64
+      },
+      "dinov2_forma_jepa": {
+        "n_parts": 35,
+        "initial_pass_pct": 0.0,
+        "final_pass_pct": 88.6,
+        "n_repaired_pass": 31,
+        "iter_pass_rates_pct": [
+          0.0,
+          74.29,
+          85.71,
+          88.57,
+          88.57,
+          88.57
+        ],
+        "defect_elimination": {
+          "overhangs": {
+            "initial_count": 10,
+            "eliminated_count": 9,
+            "elimination_pct": 90.0
+          },
+          "bridges": {
+            "initial_count": 25,
+            "eliminated_count": 20,
+            "elimination_pct": 80.0
+          },
+          "thin_wall": {
+            "initial_count": 19,
+            "eliminated_count": 16,
+            "elimination_pct": 84.2
+          },
+          "bed_adhesion": {
+            "initial_count": 4,
+            "eliminated_count": 3,
+            "elimination_pct": 75.0
+          },
+          "floating_islands": {
+            "initial_count": 10,
+            "eliminated_count": 9,
+            "elimination_pct": 90.0
+          }
+        },
+        "mean_min_wall_recovery_mm": 0.95,
+        "mean_min_wall_recovery_thin_parts_mm": 0.57,
+        "mean_overhang_reduction_mm2": 389.78,
+        "median_volume_overhead_pct": -18.9,
+        "sec_per_part": 1.655,
+        "loop_total_sec": 57.93
+      }
+    },
+    "showcase": [
+      {
+        "part_index": 0,
+        "family_id": 0,
+        "before": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 3199.6,
+          "bridge_flag": true,
+          "family_id": 0,
+          "floating_flag": false,
+          "heatmap_png": "0000_fam0.png",
+          "index": 0,
+          "min_wall_mm": 0.68,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "printable": false,
+          "thin_wall_flag": true,
+          "variant": 4,
+          "volume_cm3": 10.65
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 1206.3,
+          "bridge_flag": false,
+          "family_id": 0,
+          "floating_flag": false,
+          "heatmap_png": "0000_fam0.png",
+          "index": 0,
+          "min_wall_mm": 1.31,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.30683,
+            0.41831,
+            0.0,
+            0.58308
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 4,
+          "volume_cm3": 4.862
+        },
+        "vol_overhead_pct": -54.3
+      },
+      {
+        "part_index": 1,
+        "family_id": 1,
+        "before": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 2797.9,
+          "bridge_flag": false,
+          "family_id": 1,
+          "floating_flag": true,
+          "heatmap_png": "0001_fam1.png",
+          "index": 1,
+          "min_wall_mm": 1.98,
+          "overhang_area_mm2": 86.9,
+          "overhang_flag": true,
+          "p": [
+            0.99929,
+            0.57531,
+            0.79462,
+            0.7956
+          ],
+          "printable": false,
+          "thin_wall_flag": false,
+          "variant": 3,
+          "volume_cm3": 13.22
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 705.5,
+          "bridge_flag": false,
+          "family_id": 1,
+          "floating_flag": false,
+          "heatmap_png": "0001_fam1.png",
+          "index": 1,
+          "min_wall_mm": 1.43,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.08038,
+            0.45178,
+            0.0,
+            0.45441
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 3,
+          "volume_cm3": 2.295
+        },
+        "vol_overhead_pct": -82.6
+      },
+      {
+        "part_index": 2,
+        "family_id": 2,
+        "before": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 3284.1,
+          "bridge_flag": true,
+          "family_id": 2,
+          "floating_flag": false,
+          "heatmap_png": "0002_fam2.png",
+          "index": 2,
+          "min_wall_mm": 0.79,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.98232,
+            0.22528,
+            0.95129,
+            0.13208
+          ],
+          "printable": false,
+          "thin_wall_flag": true,
+          "variant": 7,
+          "volume_cm3": 5.272
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 884.8,
+          "bridge_flag": false,
+          "family_id": 2,
+          "floating_flag": false,
+          "heatmap_png": "0002_fam2.png",
+          "index": 2,
+          "min_wall_mm": 1.82,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.10585,
+            0.5446,
+            0.19901,
+            0.05762
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 7,
+          "volume_cm3": 4.36
+        },
+        "vol_overhead_pct": -17.3
+      },
+      {
+        "part_index": 3,
+        "family_id": 3,
+        "before": {
+          "bed_adhesion_flag": true,
+          "bed_contact_mm2": 245.2,
+          "bridge_flag": false,
+          "family_id": 3,
+          "floating_flag": false,
+          "heatmap_png": "0003_fam3.png",
+          "index": 3,
+          "min_wall_mm": 0.73,
+          "overhang_area_mm2": 1928.8,
+          "overhang_flag": true,
+          "p": [
+            0.60982,
+            0.19604,
+            0.91748,
+            0.57995
+          ],
+          "printable": false,
+          "thin_wall_flag": true,
+          "variant": 7,
+          "volume_cm3": 3.853
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 123.3,
+          "bridge_flag": false,
+          "family_id": 3,
+          "floating_flag": false,
+          "heatmap_png": "0003_fam3.png",
+          "index": 3,
+          "min_wall_mm": 1.06,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.449,
+            0.34128,
+            0.29492,
+            0.57197
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 7,
+          "volume_cm3": 4.792
+        },
+        "vol_overhead_pct": 24.4
+      },
+      {
+        "part_index": 4,
+        "family_id": 4,
+        "before": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 348.2,
+          "bridge_flag": true,
+          "family_id": 4,
+          "floating_flag": false,
+          "heatmap_png": "0004_fam4.png",
+          "index": 4,
+          "min_wall_mm": 2.28,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.55471,
+            0.89484,
+            0.61853,
+            0.19143
+          ],
+          "printable": false,
+          "thin_wall_flag": false,
+          "variant": 0,
+          "volume_cm3": 3.067
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 257.7,
+          "bridge_flag": true,
+          "family_id": 4,
+          "floating_flag": false,
+          "heatmap_png": "0004_fam4.png",
+          "index": 4,
+          "min_wall_mm": 1.03,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.36651,
+            0.32609,
+            0.78135,
+            0.47763
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 0,
+          "volume_cm3": 2.094
+        },
+        "vol_overhead_pct": -31.7
+      },
+      {
+        "part_index": 5,
+        "family_id": 5,
+        "before": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 167.1,
+          "bridge_flag": false,
+          "family_id": 5,
+          "floating_flag": false,
+          "heatmap_png": "0005_fam5.png",
+          "index": 5,
+          "min_wall_mm": 1.74,
+          "overhang_area_mm2": 1254.2,
+          "overhang_flag": true,
+          "p": [
+            0.81371,
+            0.03718,
+            0.84774,
+            0.19956
+          ],
+          "printable": false,
+          "thin_wall_flag": false,
+          "variant": 5,
+          "volume_cm3": 35.591
+        },
+        "after": {
+          "bed_adhesion_flag": false,
+          "bed_contact_mm2": 289.7,
+          "bridge_flag": false,
+          "family_id": 5,
+          "floating_flag": false,
+          "heatmap_png": "0005_fam5.png",
+          "index": 5,
+          "min_wall_mm": 15.0,
+          "overhang_area_mm2": 0.0,
+          "overhang_flag": false,
+          "p": [
+            0.24359,
+            0.34514,
+            0.46378,
+            0.34514
+          ],
+          "printable": true,
+          "thin_wall_flag": false,
+          "variant": 5,
+          "volume_cm3": 13.013
+        },
+        "vol_overhead_pct": -63.4
+      }
+    ]
+  }
+}

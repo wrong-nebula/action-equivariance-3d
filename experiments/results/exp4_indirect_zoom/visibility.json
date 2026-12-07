@@ -1,0 +1,86 @@
+{
+  "test": {
+    "parts": 512,
+    "tied_pairs": 120,
+    "median_center_error": 0.11782012716145004,
+    "center_error_smaller_than_bore_radius": 493,
+    "by_model": {
+      "trained": {
+        "visible": {
+          "parts": 246,
+          "correct": 142
+        },
+        "hidden": {
+          "parts": 266,
+          "correct": 133
+        }
+      },
+      "random": {
+        "visible": {
+          "parts": 246,
+          "correct": 139
+        },
+        "hidden": {
+          "parts": 266,
+          "correct": 133
+        }
+      }
+    }
+  },
+  "confirmation": {
+    "parts": 512,
+    "tied_pairs": 106,
+    "median_center_error": 0.1277051387910897,
+    "center_error_smaller_than_bore_radius": 484,
+    "by_model": {
+      "trained": {
+        "visible": {
+          "parts": 264,
+          "correct": 145
+        },
+        "hidden": {
+          "parts": 248,
+          "correct": 124
+        }
+      },
+      "random": {
+        "visible": {
+          "parts": 264,
+          "correct": 148
+        },
+        "hidden": {
+          "parts": 248,
+          "correct": 124
+        }
+      }
+    }
+  },
+  "reconstruction": {
+    "parts": 128,
+    "tied_pairs": 31,
+    "median_center_error": 0.11796934216052674,
+    "center_error_smaller_than_bore_radius": 120,
+    "by_model": {
+      "trained": {
+        "visible": {
+          "parts": 60,
+          "correct": 33
+        },
+        "hidden": {
+          "parts": 68,
+          "correct": 34
+        }
+      },
+      "random": {
+        "visible": {
+          "parts": 60,
+          "correct": 31
+        },
+        "hidden": {
+          "parts": 68,
+          "correct": 34
+        }
+      }
+    }
+  }
+}

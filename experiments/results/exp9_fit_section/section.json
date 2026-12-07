@@ -1,0 +1,7077 @@
+{
+  "training_configs": 1024,
+  "train_thin_wall_flags": 222,
+  "regularization_C": 0.1,
+  "all": {
+    "configs": 704,
+    "meshes": 88,
+    "thin_wall_flags": 288,
+    "auroc": {
+      "224": 0.6021092080662392,
+      "448": 0.6153720953525641
+    },
+    "delta": 0.013262887286324854,
+    "paired_mesh_bootstrap_95ci": [
+      -0.020049623215162442,
+      0.04787105232747835
+    ],
+    "valid_resamples": 2000
+  },
+  "wall_0.6_to_1.0_mm": {
+    "configs": 28,
+    "meshes": 7,
+    "thin_wall_flags": 16,
+    "auroc": {
+      "224": 0.46875,
+      "448": 0.28125
+    },
+    "delta": -0.1875,
+    "paired_mesh_bootstrap_95ci": [
+      -0.328125,
+      -0.09375
+    ],
+    "valid_resamples": 1961
+  },
+  "scores": [
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.1837998479604721,
+      "448": 0.15445184707641602
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.9920811653137207,
+      "448": 0.9999805688858032
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 1.0391313480795361e-06,
+      "448": 2.0703031623270363e-05
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.17922498285770416,
+      "448": 0.15396147966384888
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 3.911341627826914e-05,
+      "448": 1.770596782080247e-06
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 0.047692082822322845,
+      "448": 0.9838660359382629
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 4.1954886000894476e-06,
+      "448": 3.8137911815283587e-06
+    },
+    {
+      "mesh": "01_steel_flange.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 3.981999179814011e-05,
+      "448": 1.7962496485779411e-06
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.6634451150894165,
+      "thin": true,
+      "near": true,
+      "224": 7.202688721008599e-07,
+      "448": 0.0002520598063711077
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.6634451150894165,
+      "thin": true,
+      "near": true,
+      "224": 0.02546186000108719,
+      "448": 0.008665218017995358
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.6650577783584595,
+      "thin": true,
+      "near": true,
+      "224": 8.561443974031135e-05,
+      "448": 0.014635047875344753
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.6634451150894165,
+      "thin": true,
+      "near": true,
+      "224": 0.0009419062989763916,
+      "448": 0.00015885313041508198
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.2567625045776367,
+      "thin": false,
+      "near": false,
+      "224": 2.2923300946331437e-07,
+      "448": 1.2741106729663443e-05
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.2567625045776367,
+      "thin": false,
+      "near": false,
+      "224": 0.012874075211584568,
+      "448": 0.0005859904340468347
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.2276570796966553,
+      "thin": false,
+      "near": false,
+      "224": 5.418359796749428e-05,
+      "448": 0.0032342933118343353
+    },
+    {
+      "mesh": "02_titanium_bolt.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.2567625045776367,
+      "thin": false,
+      "near": false,
+      "224": 8.547910510969814e-06,
+      "448": 1.7116805111072608e-06
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.05924364924430847,
+      "thin": true,
+      "near": false,
+      "224": 0.33239519596099854,
+      "448": 0.9469566345214844
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.05924364924430847,
+      "thin": true,
+      "near": false,
+      "224": 0.07974284142255783,
+      "448": 0.04512413591146469
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.05924364924430847,
+      "thin": true,
+      "near": false,
+      "224": 4.008326868643053e-06,
+      "448": 1.777692341420334e-05
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.05924364924430847,
+      "thin": true,
+      "near": false,
+      "224": 0.9979826211929321,
+      "448": 0.9992496371269226
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.11478456854820251,
+      "thin": true,
+      "near": false,
+      "224": 0.9638727903366089,
+      "448": 0.9881664514541626
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.11478456854820251,
+      "thin": true,
+      "near": false,
+      "224": 0.6387602090835571,
+      "448": 0.21501968801021576
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.11478456854820251,
+      "thin": true,
+      "near": false,
+      "224": 0.10739032924175262,
+      "448": 0.0015399153344333172
+    },
+    {
+      "mesh": "03_copper_loft_duct.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.11478456854820251,
+      "thin": true,
+      "near": false,
+      "224": 0.9999148845672607,
+      "448": 0.9999908208847046
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.316066026687622,
+      "thin": false,
+      "near": false,
+      "224": 0.00022215885110199451,
+      "448": 0.016206011176109314
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.316066026687622,
+      "thin": false,
+      "near": false,
+      "224": 0.00019864751084242016,
+      "448": 0.04275880008935928
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.316066026687622,
+      "thin": false,
+      "near": false,
+      "224": 0.8882088661193848,
+      "448": 0.20825141668319702
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.316066026687622,
+      "thin": false,
+      "near": false,
+      "224": 0.007215871941298246,
+      "448": 0.04800700396299362
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 6.748057330696611e-07,
+      "448": 0.0013531240401789546
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 1.809079435588501e-06,
+      "448": 0.00011071649350924417
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 0.17310267686843872,
+      "448": 0.45641031861305237
+    },
+    {
+      "mesh": "04_terracotta_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 2.876910730265081e-05,
+      "448": 0.0008885657880455256
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.7070472836494446,
+      "thin": true,
+      "near": true,
+      "224": 0.0007641584379598498,
+      "448": 0.00034616069751791656
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.7070472836494446,
+      "thin": true,
+      "near": true,
+      "224": 0.9995819926261902,
+      "448": 0.9993494153022766
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.7070472836494446,
+      "thin": true,
+      "near": true,
+      "224": 7.842802851598663e-09,
+      "448": 1.1608708518906496e-06
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.7070472836494446,
+      "thin": true,
+      "near": true,
+      "224": 0.9999898672103882,
+      "448": 0.949734091758728
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.3699040412902832,
+      "thin": false,
+      "near": false,
+      "224": 8.110960152407642e-06,
+      "448": 1.7558129911776632e-05
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.3699040412902832,
+      "thin": false,
+      "near": false,
+      "224": 0.10846419632434845,
+      "448": 0.9237201809883118
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.3699040412902832,
+      "thin": false,
+      "near": false,
+      "224": 4.1439591313974233e-08,
+      "448": 5.0821189034877534e-08
+    },
+    {
+      "mesh": "05_forma_plaque.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.3699040412902832,
+      "thin": false,
+      "near": false,
+      "224": 0.9899904727935791,
+      "448": 0.06233498081564903
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.0,
+      "thin": false,
+      "near": false,
+      "224": 5.518454418051988e-05,
+      "448": 0.00026643951423466206
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00016222080739680678,
+      "448": 0.008791216649115086
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.0,
+      "thin": false,
+      "near": false,
+      "224": 0.10346949100494385,
+      "448": 0.10194795578718185
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.0,
+      "thin": false,
+      "near": false,
+      "224": 0.3884974420070648,
+      "448": 0.44219449162483215
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.875,
+      "thin": false,
+      "near": false,
+      "224": 2.147617351511144e-06,
+      "448": 5.029635576647706e-05
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.875,
+      "thin": false,
+      "near": false,
+      "224": 5.292814603308216e-05,
+      "448": 0.003206295892596245
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.875,
+      "thin": false,
+      "near": false,
+      "224": 0.00022722897119820118,
+      "448": 0.000819237029645592
+    },
+    {
+      "mesh": "06_beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.875,
+      "thin": false,
+      "near": false,
+      "224": 0.22960974276065826,
+      "448": 0.3203972280025482
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.999999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.6542757153511047,
+      "448": 0.6122716665267944
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.999999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.11823350936174393,
+      "448": 0.02217913046479225
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.999999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.018335996195673943,
+      "448": 0.0015173214487731457
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.999999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.2372700572013855,
+      "448": 0.19976367056369781
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 7.749999046325684,
+      "thin": false,
+      "near": false,
+      "224": 0.012712051160633564,
+      "448": 0.020414484664797783
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 7.749999046325684,
+      "thin": false,
+      "near": false,
+      "224": 0.00065156992059201,
+      "448": 0.0002977551193907857
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 7.749999046325684,
+      "thin": false,
+      "near": false,
+      "224": 0.3737797737121582,
+      "448": 0.02664126269519329
+    },
+    {
+      "mesh": "arched_bridge.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.749999046325684,
+      "thin": false,
+      "near": false,
+      "224": 0.003826611675322056,
+      "448": 0.014729638583958149
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.0007972634630277753,
+      "448": 0.043633539229631424
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.8992832899093628,
+      "448": 0.7294395565986633
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.0036977333948016167,
+      "448": 0.03532310202717781
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.180592879652977,
+      "448": 0.0015893580857664347
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.0038040641229599714,
+      "448": 0.05403755232691765
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.503393292427063,
+      "448": 0.4588325619697571
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.0011950578773394227,
+      "448": 0.006981264799833298
+    },
+    {
+      "mesh": "beveled_enclosure.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.025600694119930267,
+      "448": 0.0001700346329016611
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.1395181566476822,
+      "448": 0.10077551752328873
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 7.152779289754108e-05,
+      "448": 0.007516259327530861
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.1395181566476822,
+      "448": 0.10077551752328873
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.9999996423721313,
+      "thin": false,
+      "near": false,
+      "224": 0.08185289055109024,
+      "448": 0.03514636680483818
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.0007005557999946177,
+      "448": 0.00020911108003929257
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.00045577334822155535,
+      "448": 0.013563348911702633
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.0006991178961470723,
+      "448": 0.00020897375361528248
+    },
+    {
+      "mesh": "chess_pawn.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.8749992847442627,
+      "thin": false,
+      "near": false,
+      "224": 0.007688113488256931,
+      "448": 0.002727810526266694
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9998431205749512,
+      "448": 0.9999979734420776
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999998807907104,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9991962313652039,
+      "448": 0.9999614953994751
+    },
+    {
+      "mesh": "common3d_alligator.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 1.1806972906924784e-05,
+      "448": 0.0013609015149995685
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9999513626098633,
+      "448": 0.9999979734420776
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9482457041740417,
+      "448": 0.9518694281578064
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.0007751205703243613,
+      "448": 0.006077446974813938
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.00017877329082693905,
+      "448": 0.0004700502031482756
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9997060894966125,
+      "448": 0.9998993873596191
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.02246554009616375,
+      "448": 0.05597523972392082
+    },
+    {
+      "mesh": "common3d_beetle.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.350657400209457e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.022392194718122482,
+      "448": 0.6031408309936523
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.000615717435721308,
+      "448": 0.0005686986842192709
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.0004299226275179535,
+      "448": 0.6605178117752075
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.01031614001840353,
+      "448": 0.6451142430305481
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.0029234911780804396,
+      "448": 0.0009781371336430311
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 5.261648402665742e-05,
+      "448": 3.975336585426703e-05
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.00010282632138114423,
+      "448": 0.08660844713449478
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.020337935537099838,
+      "448": 0.11274564266204834
+    },
+    {
+      "mesh": "common3d_cheburashka.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.862962618470192e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.0001735231198836118,
+      "448": 6.454897811636329e-05
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0008080874686129391,
+      "thin": true,
+      "near": false,
+      "224": 0.15897993743419647,
+      "448": 0.13029737770557404
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0008080874686129391,
+      "thin": true,
+      "near": false,
+      "224": 0.9390947818756104,
+      "448": 0.9993390440940857
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0008159899734891951,
+      "thin": true,
+      "near": false,
+      "224": 0.0019144007237628102,
+      "448": 0.11340203881263733
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0008080874686129391,
+      "thin": true,
+      "near": false,
+      "224": 0.018220340833067894,
+      "448": 0.021349333226680756
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0022629862651228905,
+      "thin": true,
+      "near": false,
+      "224": 0.012073606252670288,
+      "448": 0.004028354771435261
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0022629862651228905,
+      "thin": true,
+      "near": false,
+      "224": 0.354966938495636,
+      "448": 0.7772529125213623
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0022580893710255623,
+      "thin": true,
+      "near": false,
+      "224": 0.0013160589151084423,
+      "448": 0.08169875293970108
+    },
+    {
+      "mesh": "common3d_cow.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0022629862651228905,
+      "thin": true,
+      "near": false,
+      "224": 0.0014279845636337996,
+      "448": 0.002876328770071268
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0100089311599731,
+      "thin": false,
+      "near": false,
+      "224": 0.9761945605278015,
+      "448": 0.9053942561149597
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0100089311599731,
+      "thin": false,
+      "near": false,
+      "224": 0.7670313119888306,
+      "448": 0.07782627642154694
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0100233554840088,
+      "thin": false,
+      "near": false,
+      "224": 0.01867727003991604,
+      "448": 0.932331919670105
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0100089311599731,
+      "thin": false,
+      "near": false,
+      "224": 0.010868833400309086,
+      "448": 0.008908596821129322
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.9507198333740234,
+      "thin": false,
+      "near": false,
+      "224": 0.9009656310081482,
+      "448": 0.8091869354248047
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.9507198333740234,
+      "thin": false,
+      "near": false,
+      "224": 0.22290626168251038,
+      "448": 0.0029639785643666983
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.9507442712783813,
+      "thin": false,
+      "near": false,
+      "224": 0.044444795697927475,
+      "448": 0.6685727834701538
+    },
+    {
+      "mesh": "common3d_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.9507198333740234,
+      "thin": false,
+      "near": false,
+      "224": 0.00015372090274468064,
+      "448": 0.0009762978297658265
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.008031084202229977,
+      "thin": true,
+      "near": false,
+      "224": 0.6850355863571167,
+      "448": 0.8855188488960266
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.008031084202229977,
+      "thin": true,
+      "near": false,
+      "224": 0.0030378266237676144,
+      "448": 0.005727536045014858
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.008217797614634037,
+      "thin": true,
+      "near": false,
+      "224": 0.9981635212898254,
+      "448": 0.9740604758262634
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.008031084202229977,
+      "thin": true,
+      "near": false,
+      "224": 0.8134456872940063,
+      "448": 0.9127347469329834
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.009262598119676113,
+      "thin": true,
+      "near": false,
+      "224": 0.18599072098731995,
+      "448": 0.32767948508262634
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.009262598119676113,
+      "thin": true,
+      "near": false,
+      "224": 0.005357624031603336,
+      "448": 0.2500969171524048
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.009477942250669003,
+      "thin": true,
+      "near": false,
+      "224": 0.9765733480453491,
+      "448": 0.153162881731987
+    },
+    {
+      "mesh": "common3d_homer.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.009262598119676113,
+      "thin": true,
+      "near": false,
+      "224": 0.648182213306427,
+      "448": 0.1935873031616211
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.48138973116874695,
+      "thin": true,
+      "near": false,
+      "224": 0.003874923102557659,
+      "448": 0.5938630104064941
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.48138973116874695,
+      "thin": true,
+      "near": false,
+      "224": 0.05868783965706825,
+      "448": 0.6622440218925476
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.4769686460494995,
+      "thin": true,
+      "near": false,
+      "224": 0.30834922194480896,
+      "448": 0.015095014125108719
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.48138973116874695,
+      "thin": true,
+      "near": false,
+      "224": 6.793224656576058e-06,
+      "448": 0.548909604549408
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.8938952088356018,
+      "thin": false,
+      "near": true,
+      "224": 0.0032718987204134464,
+      "448": 0.11692959815263748
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.8938952088356018,
+      "thin": false,
+      "near": true,
+      "224": 0.19436360895633698,
+      "448": 0.40792879462242126
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.8856856822967529,
+      "thin": false,
+      "near": true,
+      "224": 0.2844330668449402,
+      "448": 0.014531734399497509
+    },
+    {
+      "mesh": "common3d_spot.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.8938952088356018,
+      "thin": false,
+      "near": true,
+      "224": 4.8700741899665445e-05,
+      "448": 0.14041505753993988
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 3.1014453270472586e-05,
+      "448": 0.5466946363449097
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 0.9749414920806885,
+      "448": 0.6516943573951721
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.044035475701093674,
+      "thin": true,
+      "near": false,
+      "224": 0.00032395432936027646,
+      "448": 0.13655972480773926
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 0.0513380765914917,
+      "448": 0.19244414567947388
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 0.0001441296626580879,
+      "448": 0.0292627215385437
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 0.9962018132209778,
+      "448": 0.48323455452919006
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.044035475701093674,
+      "thin": true,
+      "near": false,
+      "224": 0.00045875654905103147,
+      "448": 0.08995533734560013
+    },
+    {
+      "mesh": "common3d_suzanne.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.04655074700713158,
+      "thin": true,
+      "near": false,
+      "224": 0.7845801711082458,
+      "448": 0.5388019680976868
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.02554299309849739,
+      "thin": true,
+      "near": false,
+      "224": 0.9900231957435608,
+      "448": 0.8248297572135925
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.02554299309849739,
+      "thin": true,
+      "near": false,
+      "224": 0.025877362117171288,
+      "448": 0.00038649444468319416
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.025543075054883957,
+      "thin": true,
+      "near": false,
+      "224": 0.9929409027099609,
+      "448": 0.18996724486351013
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.02554299309849739,
+      "thin": true,
+      "near": false,
+      "224": 0.025942610576748848,
+      "448": 0.04373842105269432
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.011689767241477966,
+      "thin": true,
+      "near": false,
+      "224": 0.8633018136024475,
+      "448": 0.28572097420692444
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.011689767241477966,
+      "thin": true,
+      "near": false,
+      "224": 0.0006199420895427465,
+      "448": 4.565919880406e-05
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.012249395251274109,
+      "thin": true,
+      "near": false,
+      "224": 0.9863132238388062,
+      "448": 0.1656694859266281
+    },
+    {
+      "mesh": "common3d_teapot.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.011689767241477966,
+      "thin": true,
+      "near": false,
+      "224": 0.0005123530863784254,
+      "448": 0.0011238332372158766
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9986311793327332,
+      "448": 0.9999911785125732
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999984502792358,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999995231628418,
+      "448": 0.9999996423721313
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9711317420005798,
+      "448": 0.9997602105140686
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9624967575073242,
+      "448": 0.9995576739311218
+    },
+    {
+      "mesh": "common3d_woody.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.0,
+      "thin": false,
+      "near": false,
+      "224": 0.999998927116394,
+      "448": 0.9999991655349731
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.003045684425160289,
+      "448": 0.02516685239970684
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0028770947828888893,
+      "448": 0.025198236107826233
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.003055188339203596,
+      "448": 0.025523029267787933
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0032315952703356743,
+      "448": 0.025518659502267838
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.021174877882003784,
+      "448": 0.009666567668318748
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0203009732067585,
+      "448": 0.009694806300103664
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.021061701700091362,
+      "448": 0.009822577238082886
+    },
+    {
+      "mesh": "cube_40mm.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.021645257249474525,
+      "448": 0.009880191646516323
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0005886926664970815,
+      "448": 0.005039460025727749
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0005560300778597593,
+      "448": 0.005045861937105656
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0005905353464186192,
+      "448": 0.005112254526466131
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0006247202982194722,
+      "448": 0.005111359525471926
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0028701089322566986,
+      "448": 0.021744240075349808
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0027495226822793484,
+      "448": 0.02180694229900837
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0028544729575514793,
+      "448": 0.022090764716267586
+    },
+    {
+      "mesh": "cube_ascii_25mm.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0029350758995860815,
+      "448": 0.0222187303006649
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 9.177822357742116e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9999085664749146,
+      "448": 0.9999949932098389
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 9.177822357742116e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.05302828922867775,
+      "448": 0.010902611538767815
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 9.1063033323735e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.28982701897621155,
+      "448": 0.010960176587104797
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 9.177822357742116e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.99986732006073,
+      "448": 0.9998741149902344
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.001552430447191,
+      "thin": true,
+      "near": false,
+      "224": 0.9963286519050598,
+      "448": 0.9999939203262329
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.001552430447191,
+      "thin": true,
+      "near": false,
+      "224": 0.011698652990162373,
+      "448": 0.0015823586145415902
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0015695858746767044,
+      "thin": true,
+      "near": false,
+      "224": 0.02952956035733223,
+      "448": 0.0009300440433435142
+    },
+    {
+      "mesh": "cura_artillery_hornet.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.001552430447191,
+      "thin": true,
+      "near": false,
+      "224": 0.9999922513961792,
+      "448": 0.9925321936607361
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.462526365183294e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.0001407367381034419,
+      "448": 4.411496047396213e-05
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.462526365183294e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9996289014816284,
+      "448": 0.9999784231185913
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.462526365183294e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9967151880264282,
+      "448": 0.9998675584793091
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.462526365183294e-05,
+      "thin": true,
+      "near": false,
+      "224": 6.527862751681823e-06,
+      "448": 0.000984172453172505
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 6.708644650643691e-05,
+      "thin": true,
+      "near": false,
+      "224": 1.448229056677519e-07,
+      "448": 4.481105975173705e-08
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 6.708644650643691e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9846278429031372,
+      "448": 0.9982655644416809
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 6.708644650643691e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.6849423050880432,
+      "448": 0.9528754949569702
+    },
+    {
+      "mesh": "cura_biqu_bx_plate.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.708644650643691e-05,
+      "thin": true,
+      "near": false,
+      "224": 1.64852576034491e-08,
+      "448": 8.346917752533045e-07
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0027622056659311056,
+      "thin": true,
+      "near": false,
+      "224": 0.00038949373993091285,
+      "448": 4.0219034417532384e-05
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0027622056659311056,
+      "thin": true,
+      "near": false,
+      "224": 0.936281681060791,
+      "448": 0.999870777130127
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0027622056659311056,
+      "thin": true,
+      "near": false,
+      "224": 0.992573618888855,
+      "448": 0.998185932636261
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0027622056659311056,
+      "thin": true,
+      "near": false,
+      "224": 1.1345265193085652e-05,
+      "448": 4.278355845599435e-06
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.005194259341806173,
+      "thin": true,
+      "near": false,
+      "224": 1.4935997114662314e-06,
+      "448": 3.4074508903358947e-07
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.005194259341806173,
+      "thin": true,
+      "near": false,
+      "224": 0.5565731525421143,
+      "448": 0.9875041842460632
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.005194259341806173,
+      "thin": true,
+      "near": false,
+      "224": 0.9098293781280518,
+      "448": 0.9799306392669678
+    },
+    {
+      "mesh": "cura_biqu_sss.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.005194259341806173,
+      "thin": true,
+      "near": false,
+      "224": 3.363852130178202e-08,
+      "448": 1.2463346799052033e-08
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.01664271205663681,
+      "thin": true,
+      "near": false,
+      "224": 0.042589835822582245,
+      "448": 0.35513702034950256
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.01664271205663681,
+      "thin": true,
+      "near": false,
+      "224": 0.9462956190109253,
+      "448": 0.9999518394470215
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.01664271205663681,
+      "thin": true,
+      "near": false,
+      "224": 0.9996789693832397,
+      "448": 0.9999765157699585
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.01664271205663681,
+      "thin": true,
+      "near": false,
+      "224": 0.0009187484392896295,
+      "448": 0.010865505784749985
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.03224525228142738,
+      "thin": true,
+      "near": false,
+      "224": 0.0009489529766142368,
+      "448": 0.004657607525587082
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.03224525228142738,
+      "thin": true,
+      "near": false,
+      "224": 0.9103032350540161,
+      "448": 0.9962640404701233
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.03224525228142738,
+      "thin": true,
+      "near": false,
+      "224": 0.9685212969779968,
+      "448": 0.9994105100631714
+    },
+    {
+      "mesh": "cura_creality_ender3max.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.03224525228142738,
+      "thin": true,
+      "near": false,
+      "224": 5.56118766326108e-06,
+      "448": 0.00029443620587699115
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0500768423080444,
+      "thin": false,
+      "near": false,
+      "224": 0.0008675932185724378,
+      "448": 0.06941033154726028
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0500768423080444,
+      "thin": false,
+      "near": false,
+      "224": 0.856197714805603,
+      "448": 0.9963909983634949
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0500768423080444,
+      "thin": false,
+      "near": false,
+      "224": 0.9955424666404724,
+      "448": 0.9999364614486694
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0500768423080444,
+      "thin": false,
+      "near": false,
+      "224": 0.0004422110796440393,
+      "448": 0.07171051949262619
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.0379064083099365,
+      "thin": false,
+      "near": false,
+      "224": 1.1832579502879526e-06,
+      "448": 4.934597745887004e-05
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.0379064083099365,
+      "thin": false,
+      "near": false,
+      "224": 0.25804126262664795,
+      "448": 0.7649902105331421
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.0379064083099365,
+      "thin": false,
+      "near": false,
+      "224": 0.9548836350440979,
+      "448": 0.9950453042984009
+    },
+    {
+      "mesh": "cura_dagoma_pro430.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.0379064083099365,
+      "thin": false,
+      "near": false,
+      "224": 1.1689306802509236e-06,
+      "448": 5.77008213440422e-05
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0039074420928955,
+      "thin": false,
+      "near": false,
+      "224": 0.021641047671437263,
+      "448": 0.03413793444633484
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0039074420928955,
+      "thin": false,
+      "near": false,
+      "224": 0.8730220794677734,
+      "448": 0.951704740524292
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0039074420928955,
+      "thin": false,
+      "near": false,
+      "224": 0.17025817930698395,
+      "448": 0.9692830443382263
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0039074420928955,
+      "thin": false,
+      "near": false,
+      "224": 0.08432874083518982,
+      "448": 0.07589741796255112
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.945070743560791,
+      "thin": false,
+      "near": false,
+      "224": 4.7199699793054606e-07,
+      "448": 9.472554665990174e-06
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.945070743560791,
+      "thin": false,
+      "near": false,
+      "224": 0.685752272605896,
+      "448": 0.913813591003418
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.945070743560791,
+      "thin": false,
+      "near": false,
+      "224": 0.01661045290529728,
+      "448": 0.22417882084846497
+    },
+    {
+      "mesh": "cura_dagoma_sigma_pro.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.945070743560791,
+      "thin": false,
+      "near": false,
+      "224": 3.500048478599638e-05,
+      "448": 3.793509677052498e-05
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0002062878047581762,
+      "thin": true,
+      "near": false,
+      "224": 0.9999210834503174,
+      "448": 0.9999819993972778
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0002062878047581762,
+      "thin": true,
+      "near": false,
+      "224": 0.9953382015228271,
+      "448": 0.9999434947967529
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0002062878047581762,
+      "thin": true,
+      "near": false,
+      "224": 0.9637757539749146,
+      "448": 0.999401330947876
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0002062878047581762,
+      "thin": true,
+      "near": false,
+      "224": 1.0,
+      "448": 0.9999730587005615
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.550456367269362e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.9913867115974426,
+      "448": 0.9994586110115051
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.550456367269362e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.6494705080986023,
+      "448": 0.9786055684089661
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.5311173835216323e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.8056570291519165,
+      "448": 0.9662883281707764
+    },
+    {
+      "mesh": "cura_deltacomb_dc20.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.550456367269362e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.9999992847442627,
+      "448": 0.9989591836929321
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0007416651351377368,
+      "thin": true,
+      "near": false,
+      "224": 0.9998884201049805,
+      "448": 0.999974250793457
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0007416651351377368,
+      "thin": true,
+      "near": false,
+      "224": 0.9582215547561646,
+      "448": 0.9993101358413696
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0007415330619551241,
+      "thin": true,
+      "near": false,
+      "224": 0.9830804467201233,
+      "448": 0.9994514584541321
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0007416651351377368,
+      "thin": true,
+      "near": false,
+      "224": 1.0,
+      "448": 0.9999901056289673
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.800676265404036e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.9928183555603027,
+      "448": 0.9961451292037964
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.800676265404036e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.6091222167015076,
+      "448": 0.9990474581718445
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.732729337320052e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.3039962351322174,
+      "448": 0.929935097694397
+    },
+    {
+      "mesh": "cura_deltacomb_dc30.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.800676265404036e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.9999992847442627,
+      "448": 0.9989874958992004
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.07864025980234146,
+      "thin": true,
+      "near": false,
+      "224": 0.41290342807769775,
+      "448": 0.0030971665401011705
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.07864025980234146,
+      "thin": true,
+      "near": false,
+      "224": 0.9711988568305969,
+      "448": 0.9996641874313354
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.07864025980234146,
+      "thin": true,
+      "near": false,
+      "224": 0.9996415376663208,
+      "448": 0.9999901056289673
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.07864025980234146,
+      "thin": true,
+      "near": false,
+      "224": 0.003082099137827754,
+      "448": 0.05661642923951149
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.15236550569534302,
+      "thin": true,
+      "near": false,
+      "224": 0.0007910648128017783,
+      "448": 1.975584018509835e-05
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.15236550569534302,
+      "thin": true,
+      "near": false,
+      "224": 0.8687010407447815,
+      "448": 0.9988094568252563
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.15236550569534302,
+      "thin": true,
+      "near": false,
+      "224": 0.9557551145553589,
+      "448": 0.99962317943573
+    },
+    {
+      "mesh": "cura_eryone_er20_plateform.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.15236550569534302,
+      "thin": true,
+      "near": false,
+      "224": 6.694574494758854e-06,
+      "448": 0.0007190901669673622
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.087283656001091,
+      "thin": true,
+      "near": false,
+      "224": 0.004059458617120981,
+      "448": 0.03652103990316391
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.087283656001091,
+      "thin": true,
+      "near": false,
+      "224": 0.9999979734420776,
+      "448": 0.9999871253967285
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.087283656001091,
+      "thin": true,
+      "near": false,
+      "224": 0.9777212738990784,
+      "448": 0.9998598098754883
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.087283656001091,
+      "thin": true,
+      "near": false,
+      "224": 0.7582012414932251,
+      "448": 0.11488328129053116
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.16911208629608154,
+      "thin": true,
+      "near": false,
+      "224": 5.857573341927491e-05,
+      "448": 0.0004824768693652004
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.16911208629608154,
+      "thin": true,
+      "near": false,
+      "224": 0.8149256706237793,
+      "448": 0.9886534810066223
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.16911208629608154,
+      "thin": true,
+      "near": false,
+      "224": 0.5065062642097473,
+      "448": 0.9936084747314453
+    },
+    {
+      "mesh": "cura_flashforge_dreamernx.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.16911208629608154,
+      "thin": true,
+      "near": false,
+      "224": 0.08409857749938965,
+      "448": 0.0016388149233534932
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.2723400890827179,
+      "thin": true,
+      "near": false,
+      "224": 0.9984367489814758,
+      "448": 0.9751331210136414
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.2723400890827179,
+      "thin": true,
+      "near": false,
+      "224": 0.9619972109794617,
+      "448": 0.9994516968727112
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.2723400890827179,
+      "thin": true,
+      "near": false,
+      "224": 0.9999876022338867,
+      "448": 0.9999986886978149
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.2723400890827179,
+      "thin": true,
+      "near": false,
+      "224": 0.9984102249145508,
+      "448": 0.9870967864990234
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.5276588797569275,
+      "thin": true,
+      "near": false,
+      "224": 4.70399136247579e-05,
+      "448": 0.0009387803147546947
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.5276588797569275,
+      "thin": true,
+      "near": false,
+      "224": 0.9464235305786133,
+      "448": 0.9983788728713989
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.5276588797569275,
+      "thin": true,
+      "near": false,
+      "224": 0.9981155395507812,
+      "448": 0.9999631643295288
+    },
+    {
+      "mesh": "cura_hellbot_hidra.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.5276588797569275,
+      "thin": true,
+      "near": false,
+      "224": 2.790647886286024e-05,
+      "448": 0.00403225002810359
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.19999991357326508,
+      "thin": true,
+      "near": false,
+      "224": 0.9689511060714722,
+      "448": 0.9852194786071777
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.19999991357326508,
+      "thin": true,
+      "near": false,
+      "224": 0.9396848678588867,
+      "448": 0.9999352693557739
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.19999991357326508,
+      "thin": true,
+      "near": false,
+      "224": 0.9999632835388184,
+      "448": 0.9999984502792358
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.19999991357326508,
+      "thin": true,
+      "near": false,
+      "224": 0.9536134004592896,
+      "448": 0.9807946085929871
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.3874998092651367,
+      "thin": true,
+      "near": false,
+      "224": 0.00035045063123106956,
+      "448": 0.007552804425358772
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.3874998092651367,
+      "thin": true,
+      "near": false,
+      "224": 0.8955050110816956,
+      "448": 0.99847012758255
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.3874998092651367,
+      "thin": true,
+      "near": false,
+      "224": 0.9959004521369934,
+      "448": 0.999984860420227
+    },
+    {
+      "mesh": "cura_hellbot_hidra_plus.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.3874998092651367,
+      "thin": true,
+      "near": false,
+      "224": 0.0006525767385028303,
+      "448": 0.005544723942875862
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.9762545824050903,
+      "448": 0.9998618364334106
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.5534660220146179,
+      "448": 0.9174301624298096
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.0010681521380320191,
+      "448": 0.0010776123963296413
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.028970718383789,
+      "thin": false,
+      "near": false,
+      "224": 0.9787915945053101,
+      "448": 0.9998669624328613
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 0.09083092212677002,
+      "448": 0.8273414969444275
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 0.00017568677139934152,
+      "448": 3.6233624996384606e-05
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 8.335419988725334e-05,
+      "448": 2.0630741346394643e-05
+    },
+    {
+      "mesh": "flange_plate.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.931130886077881,
+      "thin": false,
+      "near": false,
+      "224": 0.08699439465999603,
+      "448": 0.8274240493774414
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 5.856406211853027,
+      "thin": false,
+      "near": false,
+      "224": 0.0001712170778773725,
+      "448": 0.009221690706908703
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 5.856406211853027,
+      "thin": false,
+      "near": false,
+      "224": 0.3329899311065674,
+      "448": 0.05402822047472
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 5.856406211853027,
+      "thin": false,
+      "near": false,
+      "224": 0.00047917960910126567,
+      "448": 0.011750279925763607
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 5.856406211853027,
+      "thin": false,
+      "near": false,
+      "224": 0.0001712195371510461,
+      "448": 0.009306355379521847
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 10.498584747314453,
+      "thin": false,
+      "near": false,
+      "224": 0.000301005260553211,
+      "448": 0.0005286576924845576
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 10.498584747314453,
+      "thin": false,
+      "near": false,
+      "224": 0.15161527693271637,
+      "448": 0.15405675768852234
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 10.498584747314453,
+      "thin": false,
+      "near": false,
+      "224": 0.00022760930005460978,
+      "448": 0.005709224846214056
+    },
+    {
+      "mesh": "hex_nut.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.498584747314453,
+      "thin": false,
+      "near": false,
+      "224": 0.00030252631404437125,
+      "448": 0.0005258008022792637
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 4.057941436767578,
+      "thin": false,
+      "near": false,
+      "224": 9.074943591258489e-06,
+      "448": 9.098927694140002e-05
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 4.057941436767578,
+      "thin": false,
+      "near": false,
+      "224": 0.009531031362712383,
+      "448": 0.0005199695588089526
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 4.057941436767578,
+      "thin": false,
+      "near": false,
+      "224": 0.9931851029396057,
+      "448": 0.9954115748405457
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.057941436767578,
+      "thin": false,
+      "near": false,
+      "224": 0.0003735425416380167,
+      "448": 0.0001236695097759366
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 7.862261772155762,
+      "thin": false,
+      "near": false,
+      "224": 1.2078851796104573e-05,
+      "448": 0.00020967786258552223
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 7.862261772155762,
+      "thin": false,
+      "near": false,
+      "224": 0.000470554776256904,
+      "448": 0.0014428707072511315
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 7.862261772155762,
+      "thin": false,
+      "near": false,
+      "224": 0.8105848431587219,
+      "448": 0.9432268738746643
+    },
+    {
+      "mesh": "l_bracket.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.862261772155762,
+      "thin": false,
+      "near": false,
+      "224": 4.744433317682706e-05,
+      "448": 0.0002905353903770447
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.47781527042388916,
+      "thin": true,
+      "near": false,
+      "224": 0.9999994039535522,
+      "448": 0.9939967393875122
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.47781527042388916,
+      "thin": true,
+      "near": false,
+      "224": 0.9999948740005493,
+      "448": 0.9999423027038574
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.47781527042388916,
+      "thin": true,
+      "near": false,
+      "224": 0.9999994039535522,
+      "448": 0.9939847588539124
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.47781527042388916,
+      "thin": true,
+      "near": false,
+      "224": 0.0002814656763803214,
+      "448": 0.2627929747104645
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.9287271499633789,
+      "thin": false,
+      "near": true,
+      "224": 0.9999992847442627,
+      "448": 0.9994456171989441
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.9287271499633789,
+      "thin": false,
+      "near": true,
+      "224": 0.9992433786392212,
+      "448": 0.9911988377571106
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.9287271499633789,
+      "thin": false,
+      "near": true,
+      "224": 0.9999994039535522,
+      "448": 0.9994441866874695
+    },
+    {
+      "mesh": "pedestal_bowl.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.9287271499633789,
+      "thin": false,
+      "near": true,
+      "224": 0.00036629888927564025,
+      "448": 0.4524596929550171
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.4330660104751587,
+      "thin": false,
+      "near": false,
+      "224": 0.9299132823944092,
+      "448": 0.6548969745635986
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.4330660104751587,
+      "thin": false,
+      "near": false,
+      "224": 0.9588695764541626,
+      "448": 0.7354721426963806
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.4330660104751587,
+      "thin": false,
+      "near": false,
+      "224": 0.0012420628918334842,
+      "448": 0.023261720314621925
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.4330660104751587,
+      "thin": false,
+      "near": false,
+      "224": 0.5517866611480713,
+      "448": 0.09609877318143845
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.7765653133392334,
+      "thin": false,
+      "near": false,
+      "224": 0.008695610798895359,
+      "448": 0.0019122279481962323
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.7765653133392334,
+      "thin": false,
+      "near": false,
+      "224": 0.968569815158844,
+      "448": 0.4715031087398529
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.7765653133392334,
+      "thin": false,
+      "near": false,
+      "224": 0.015355606563389301,
+      "448": 0.04281281307339668
+    },
+    {
+      "mesh": "pipe_tee.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.7765653133392334,
+      "thin": false,
+      "near": false,
+      "224": 0.060016781091690063,
+      "448": 0.007424657233059406
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 0.007711591199040413,
+      "448": 0.0004904224188067019
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 3.382186150702182e-06,
+      "448": 3.5029513583140215e-06
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 7.274410108948359e-06,
+      "448": 3.582800491130911e-05
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 9.389511978952214e-05,
+      "448": 2.3658285499550402e-05
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 0.04102341830730438,
+      "448": 0.004032624885439873
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 1.6804349911581085e-07,
+      "448": 1.1338264727100977e-07
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 8.788359991740435e-06,
+      "448": 0.0003781217092182487
+    },
+    {
+      "mesh": "prusa_test_a.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 0.004166851751506329,
+      "448": 0.0017796955071389675
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 0.00014827442646492273,
+      "448": 0.005789024755358696
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 0.01796277053654194,
+      "448": 0.0012684852117672563
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 0.019211577251553535,
+      "448": 0.33254486322402954
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.779512405395508,
+      "thin": false,
+      "near": false,
+      "224": 0.00015559687744826078,
+      "448": 0.00019938757759518921
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 6.158476935524959e-06,
+      "448": 0.006376989185810089
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 0.0012478550197556615,
+      "448": 0.0006063833716325462
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 0.0011798115447163582,
+      "448": 0.04037521407008171
+    },
+    {
+      "mesh": "prusa_test_a_upsidedown.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.322805404663086,
+      "thin": false,
+      "near": false,
+      "224": 3.3500080007797806e-06,
+      "448": 6.800178766752651e-07
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 8.0,
+      "thin": false,
+      "near": false,
+      "224": 4.4569616875378415e-05,
+      "448": 0.025790732353925705
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 8.0,
+      "thin": false,
+      "near": false,
+      "224": 0.34096595644950867,
+      "448": 0.5720421671867371
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 8.0,
+      "thin": false,
+      "near": false,
+      "224": 0.032278724014759064,
+      "448": 0.3229544460773468
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 8.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0018305621342733502,
+      "448": 0.04012629762291908
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.000739136419724673,
+      "448": 0.13430532813072205
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.007826034910976887,
+      "448": 0.34505394101142883
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.14383238554000854,
+      "448": 0.9051294922828674
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00154422118794173,
+      "448": 0.1911924034357071
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 7.999998092651367,
+      "thin": false,
+      "near": false,
+      "224": 0.0005660407477989793,
+      "448": 0.7752693295478821
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 7.999998092651367,
+      "thin": false,
+      "near": false,
+      "224": 0.013765950687229633,
+      "448": 0.015652522444725037
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 7.999998092651367,
+      "thin": false,
+      "near": false,
+      "224": 0.0019051424460485578,
+      "448": 0.08787615597248077
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.999998092651367,
+      "thin": false,
+      "near": false,
+      "224": 0.009614609181880951,
+      "448": 0.023255744948983192
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 2.1944299078313634e-05,
+      "448": 0.10375029593706131
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0055244998075068,
+      "448": 0.01003448199480772
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0010511336149647832,
+      "448": 0.08663085848093033
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00437633041292429,
+      "448": 0.0018583296332508326
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 7.999997138977051,
+      "thin": false,
+      "near": false,
+      "224": 5.105338004796067e-06,
+      "448": 0.05299368500709534
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 7.999997138977051,
+      "thin": false,
+      "near": false,
+      "224": 8.009106750250794e-06,
+      "448": 0.0035675379913300276
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 7.999997138977051,
+      "thin": false,
+      "near": false,
+      "224": 0.0018065889598801732,
+      "448": 0.3670988976955414
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.999997138977051,
+      "thin": false,
+      "near": false,
+      "224": 0.3677988350391388,
+      "448": 0.08095281571149826
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 5.201505700824782e-06,
+      "448": 0.38613539934158325
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 1.1375372196198441e-05,
+      "448": 0.005935689900070429
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.002612251089885831,
+      "448": 0.0987926572561264
+    },
+    {
+      "mesh": "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.5059715509414673,
+      "448": 0.08509429544210434
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 0.9999984502792358,
+      "448": 0.999982476234436
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 0.9999754428863525,
+      "448": 0.9981708526611328
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 2.7786965617337955e-08,
+      "448": 0.00023984415747690946
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 0.8855444192886353,
+      "448": 0.3876645565032959
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 0.768992006778717,
+      "448": 0.04526621848344803
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 1.3005075061300886e-07,
+      "448": 3.466875205049291e-05
+    },
+    {
+      "mesh": "prusa_test_ipadstand.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.14089326560497284,
+      "thin": true,
+      "near": false,
+      "224": 0.9999901056289673,
+      "448": 0.9999630451202393
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.1107611656188965,
+      "thin": false,
+      "near": false,
+      "224": 0.003815066535025835,
+      "448": 0.0001313688262598589
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.1107611656188965,
+      "thin": false,
+      "near": false,
+      "224": 0.09335914999246597,
+      "448": 0.016924621537327766
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.1107611656188965,
+      "thin": false,
+      "near": false,
+      "224": 0.9999611377716064,
+      "448": 0.9999995231628418
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.1107611656188965,
+      "thin": false,
+      "near": false,
+      "224": 0.0007383602787740529,
+      "448": 4.3639298382913694e-05
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.089600086212158,
+      "thin": false,
+      "near": false,
+      "224": 0.0008387970738112926,
+      "448": 1.5677405826863833e-05
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.089600086212158,
+      "thin": false,
+      "near": false,
+      "224": 0.004517370834946632,
+      "448": 0.004541114438325167
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.089600086212158,
+      "thin": false,
+      "near": false,
+      "224": 0.9942305088043213,
+      "448": 0.9999396800994873
+    },
+    {
+      "mesh": "prusa_test_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.089600086212158,
+      "thin": false,
+      "near": false,
+      "224": 4.365077074908186e-06,
+      "448": 3.314544869681413e-07
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 0.007338788826018572,
+      "448": 1.3425184988591354e-05
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 0.037828877568244934,
+      "448": 0.13978824019432068
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.07309889793395996,
+      "thin": true,
+      "near": false,
+      "224": 0.8338792324066162,
+      "448": 0.08758742362260818
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 0.01707029528915882,
+      "448": 0.0020603793673217297
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 8.919116226024926e-05,
+      "448": 3.0513168894685805e-05
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 0.054997146129608154,
+      "448": 0.07675548642873764
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.07309889793395996,
+      "thin": true,
+      "near": false,
+      "224": 0.42819634079933167,
+      "448": 0.013777385465800762
+    },
+    {
+      "mesh": "prusa_test_sloping_hole.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0745420977473259,
+      "thin": true,
+      "near": false,
+      "224": 0.0007189267198555171,
+      "448": 0.015039322897791862
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.16465839743614197,
+      "thin": true,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.16465839743614197,
+      "thin": true,
+      "near": false,
+      "224": 0.9999998807907104,
+      "448": 1.0
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.16465839743614197,
+      "thin": true,
+      "near": false,
+      "224": 0.8789471983909607,
+      "448": 0.9999933242797852
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.16465839743614197,
+      "thin": true,
+      "near": false,
+      "224": 0.9999998807907104,
+      "448": 1.0
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.2687949240207672,
+      "thin": true,
+      "near": false,
+      "224": 0.9999775886535645,
+      "448": 0.9999831914901733
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.2687949240207672,
+      "thin": true,
+      "near": false,
+      "224": 0.9999769926071167,
+      "448": 1.0
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.2687949240207672,
+      "thin": true,
+      "near": false,
+      "224": 0.9484202265739441,
+      "448": 0.9997373223304749
+    },
+    {
+      "mesh": "prusa_test_two_hollow_squares.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.2687949240207672,
+      "thin": true,
+      "near": false,
+      "224": 0.9998995065689087,
+      "448": 0.9999974966049194
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.909090995788574,
+      "thin": false,
+      "near": false,
+      "224": 0.9740871787071228,
+      "448": 0.34318166971206665
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.909090995788574,
+      "thin": false,
+      "near": false,
+      "224": 0.039763133972883224,
+      "448": 0.0023799571208655834
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.909090995788574,
+      "thin": false,
+      "near": false,
+      "224": 0.9954356551170349,
+      "448": 0.9646142721176147
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.909090995788574,
+      "thin": false,
+      "near": false,
+      "224": 0.9991348385810852,
+      "448": 0.262912392616272
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 5.636363506317139,
+      "thin": false,
+      "near": false,
+      "224": 0.37192630767822266,
+      "448": 0.01035989634692669
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 5.636363506317139,
+      "thin": false,
+      "near": false,
+      "224": 0.012498172000050545,
+      "448": 0.0022461186163127422
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 5.636363506317139,
+      "thin": false,
+      "near": false,
+      "224": 0.9388443231582642,
+      "448": 0.8990504145622253
+    },
+    {
+      "mesh": "prusa_test_u_overhang.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 5.636363506317139,
+      "thin": false,
+      "near": false,
+      "224": 0.997456967830658,
+      "448": 0.012927492149174213
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.358534097671509,
+      "thin": false,
+      "near": false,
+      "224": 0.013230662792921066,
+      "448": 0.016497774049639702
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.358534097671509,
+      "thin": false,
+      "near": false,
+      "224": 0.7786473631858826,
+      "448": 0.27506357431411743
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.358534097671509,
+      "thin": false,
+      "near": false,
+      "224": 1.3852926713298075e-05,
+      "448": 3.39101620738802e-06
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.358534097671509,
+      "thin": false,
+      "near": false,
+      "224": 0.34370556473731995,
+      "448": 0.021535370498895645
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.0464398860931396,
+      "thin": false,
+      "near": false,
+      "224": 0.0029881130903959274,
+      "448": 0.005037944298237562
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.0464398860931396,
+      "thin": false,
+      "near": false,
+      "224": 0.004457795061171055,
+      "448": 0.0026165421586483717
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.0464398860931396,
+      "thin": false,
+      "near": false,
+      "224": 0.00015496835112571716,
+      "448": 4.5425931602949277e-05
+    },
+    {
+      "mesh": "prusa_test_v.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.0464398860931396,
+      "thin": false,
+      "near": false,
+      "224": 0.007059181574732065,
+      "448": 0.0007357754511758685
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.5333331227302551,
+      "thin": true,
+      "near": false,
+      "224": 0.0008217322756536305,
+      "448": 0.0013042856007814407
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.5333331227302551,
+      "thin": true,
+      "near": false,
+      "224": 0.0014652229147031903,
+      "448": 1.2990763934794813e-05
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.5333331227302551,
+      "thin": true,
+      "near": false,
+      "224": 1.6673047866788693e-05,
+      "448": 2.4784423658275045e-05
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.5333331227302551,
+      "thin": true,
+      "near": false,
+      "224": 0.09142106771469116,
+      "448": 0.02496289275586605
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0333329439163208,
+      "thin": false,
+      "near": false,
+      "224": 0.0006284257397055626,
+      "448": 0.0016910783015191555
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0333329439163208,
+      "thin": false,
+      "near": false,
+      "224": 5.987878830637783e-05,
+      "448": 1.2197642718092538e-06
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0333329439163208,
+      "thin": false,
+      "near": false,
+      "224": 0.000245333940256387,
+      "448": 0.0032681094016879797
+    },
+    {
+      "mesh": "slotted_block.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0333329439163208,
+      "thin": false,
+      "near": false,
+      "224": 0.00024465814931318164,
+      "448": 6.403459701687098e-05
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.555555582046509,
+      "thin": false,
+      "near": false,
+      "224": 0.01731196604669094,
+      "448": 0.14982803165912628
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.555555582046509,
+      "thin": false,
+      "near": false,
+      "224": 1.7689375454210676e-05,
+      "448": 0.00025275000371038914
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.555555582046509,
+      "thin": false,
+      "near": false,
+      "224": 0.0176779106259346,
+      "448": 0.1515495777130127
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.555555582046509,
+      "thin": false,
+      "near": false,
+      "224": 0.9775639176368713,
+      "448": 0.8953415155410767
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 6.888888835906982,
+      "thin": false,
+      "near": false,
+      "224": 0.003288708161562681,
+      "448": 0.006975719705224037
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 6.888888835906982,
+      "thin": false,
+      "near": false,
+      "224": 2.6404559321235865e-05,
+      "448": 8.458392403554171e-05
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 6.888888835906982,
+      "thin": false,
+      "near": false,
+      "224": 0.003391349222511053,
+      "448": 0.006923147011548281
+    },
+    {
+      "mesh": "stepped_shaft.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.888888835906982,
+      "thin": false,
+      "near": false,
+      "224": 0.8999855518341064,
+      "448": 0.21458342671394348
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.316066265106201,
+      "thin": false,
+      "near": false,
+      "224": 3.340277908137068e-05,
+      "448": 0.01045885682106018
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.316066265106201,
+      "thin": false,
+      "near": false,
+      "224": 0.0006946456269361079,
+      "448": 0.008468182757496834
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.316066265106201,
+      "thin": false,
+      "near": false,
+      "224": 0.09223048388957977,
+      "448": 0.014141340740025043
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.316066265106201,
+      "thin": false,
+      "near": false,
+      "224": 6.154240691103041e-05,
+      "448": 0.01739376410841942
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 1.97503777599195e-06,
+      "448": 8.76759659149684e-05
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 0.0006220597424544394,
+      "448": 0.007511213421821594
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 0.22472727298736572,
+      "448": 0.01883520744740963
+    },
+    {
+      "mesh": "subdiv_mug.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.487378120422363,
+      "thin": false,
+      "near": false,
+      "224": 5.06640353705734e-05,
+      "448": 0.0008594163227826357
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.599999189376831,
+      "thin": false,
+      "near": false,
+      "224": 0.9999803304672241,
+      "448": 0.9999970197677612
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.599999189376831,
+      "thin": false,
+      "near": false,
+      "224": 0.9988617897033691,
+      "448": 0.8490171432495117
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.599999189376831,
+      "thin": false,
+      "near": false,
+      "224": 0.6130545139312744,
+      "448": 0.9933174848556519
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.599999189376831,
+      "thin": false,
+      "near": false,
+      "224": 0.9987115859985352,
+      "448": 0.9955735206604004
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.0999984741210938,
+      "thin": false,
+      "near": false,
+      "224": 0.9999892711639404,
+      "448": 0.9999877214431763
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.0999984741210938,
+      "thin": false,
+      "near": false,
+      "224": 0.8380008339881897,
+      "448": 0.05703415349125862
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.0999984741210938,
+      "thin": false,
+      "near": false,
+      "224": 0.4348604679107666,
+      "448": 0.9829884171485901
+    },
+    {
+      "mesh": "table_frame.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.0999984741210938,
+      "thin": false,
+      "near": false,
+      "224": 0.8871260285377502,
+      "448": 0.784841001033783
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.7788370847702026,
+      "thin": false,
+      "near": false,
+      "224": 2.60344040725613e-05,
+      "448": 0.000779557682108134
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.7788370847702026,
+      "thin": false,
+      "near": false,
+      "224": 0.0001017855029203929,
+      "448": 0.010839135386049747
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.7788370847702026,
+      "thin": false,
+      "near": false,
+      "224": 0.0001436614984413609,
+      "448": 0.0052397833205759525
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.7788370847702026,
+      "thin": false,
+      "near": false,
+      "224": 6.805637531215325e-05,
+      "448": 0.001063276780769229
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 3.4464967250823975,
+      "thin": false,
+      "near": false,
+      "224": 0.0005757089238613844,
+      "448": 0.0019089081324636936
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 3.4464967250823975,
+      "thin": false,
+      "near": false,
+      "224": 0.0004555748892016709,
+      "448": 0.025082340463995934
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 3.4464967250823975,
+      "thin": false,
+      "near": false,
+      "224": 0.0016427437076345086,
+      "448": 0.0178837887942791
+    },
+    {
+      "mesh": "trimesh_20mm-xyz-cube.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.4464967250823975,
+      "thin": false,
+      "near": false,
+      "224": 0.0020302883349359035,
+      "448": 0.0037555405870079994
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 7.394970452878624e-06,
+      "448": 0.008704781532287598
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00019324099412187934,
+      "448": 0.002476408379152417
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0003677130735013634,
+      "448": 0.06110808625817299
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.2034810334444046,
+      "448": 0.3378911316394806
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00019490826525725424,
+      "448": 0.0010603211121633649
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00026825637905858457,
+      "448": 0.0008789929561316967
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00032923207618296146,
+      "448": 0.008683370426297188
+    },
+    {
+      "mesh": "trimesh_7_8ths_cube.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.1562221646308899,
+      "448": 0.18044699728488922
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.3969870805740356,
+      "thin": false,
+      "near": false,
+      "224": 0.4388525187969208,
+      "448": 0.3952905535697937
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.3969870805740356,
+      "thin": false,
+      "near": false,
+      "224": 0.00016682576097082347,
+      "448": 9.528901500743814e-06
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.3969870805740356,
+      "thin": false,
+      "near": false,
+      "224": 0.0035251881927251816,
+      "448": 1.010646519716829e-05
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.3969870805740356,
+      "thin": false,
+      "near": false,
+      "224": 9.404297452419996e-05,
+      "448": 3.2093896606966155e-06
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.168975353240967,
+      "thin": false,
+      "near": false,
+      "224": 0.27070948481559753,
+      "448": 0.07071410864591599
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.168975353240967,
+      "thin": false,
+      "near": false,
+      "224": 0.0009363733697682619,
+      "448": 3.3417723898310214e-05
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.168975353240967,
+      "thin": false,
+      "near": false,
+      "224": 0.00019195990171283484,
+      "448": 1.5795968693055329e-06
+    },
+    {
+      "mesh": "trimesh_angle_block.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.168975353240967,
+      "thin": false,
+      "near": false,
+      "224": 0.00038612805656157434,
+      "448": 2.42747955780942e-06
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.17840315401554108,
+      "thin": true,
+      "near": false,
+      "224": 5.416120529844193e-06,
+      "448": 0.047955773770809174
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.18610242009162903,
+      "thin": true,
+      "near": false,
+      "224": 0.0074705504812300205,
+      "448": 0.005979201756417751
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.17840315401554108,
+      "thin": true,
+      "near": false,
+      "224": 3.747173877854948e-06,
+      "448": 0.00031562644289806485
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.17840315401554108,
+      "thin": true,
+      "near": false,
+      "224": 0.007570729125291109,
+      "448": 0.0008562917355448008
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0863647759151718e-07,
+      "thin": true,
+      "near": false,
+      "224": 3.3792905469454126e-06,
+      "448": 0.49488210678100586
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0863647759151718e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.0002654782438185066,
+      "448": 0.0005642970209009945
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0863647759151718e-07,
+      "thin": true,
+      "near": false,
+      "224": 1.2826650390707073e-06,
+      "448": 0.0039757732301950455
+    },
+    {
+      "mesh": "trimesh_boolean.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0863647759151718e-07,
+      "thin": true,
+      "near": false,
+      "224": 0.00026893606991507113,
+      "448": 6.393415969796479e-05
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.033103130757808685,
+      "thin": true,
+      "near": false,
+      "224": 0.9961572289466858,
+      "448": 0.9541409611701965
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.033103130757808685,
+      "thin": true,
+      "near": false,
+      "224": 0.8027522563934326,
+      "448": 0.5692225694656372
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.033103130757808685,
+      "thin": true,
+      "near": false,
+      "224": 0.5639822483062744,
+      "448": 0.8346166610717773
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.033103130757808685,
+      "thin": true,
+      "near": false,
+      "224": 0.9848545789718628,
+      "448": 0.13710787892341614
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.06413731724023819,
+      "thin": true,
+      "near": false,
+      "224": 0.4439975917339325,
+      "448": 0.06549161672592163
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.06413731724023819,
+      "thin": true,
+      "near": false,
+      "224": 0.2849273085594177,
+      "448": 0.0799182653427124
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.06413731724023819,
+      "thin": true,
+      "near": false,
+      "224": 0.12079209089279175,
+      "448": 0.8183864951133728
+    },
+    {
+      "mesh": "trimesh_box.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.06413731724023819,
+      "thin": true,
+      "near": false,
+      "224": 0.18315477669239044,
+      "448": 0.0010112504241988063
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00015973833797033876,
+      "448": 0.0022640463430434465
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00017427242710255086,
+      "448": 0.0022187542635947466
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00017101672710850835,
+      "448": 0.00223918748088181
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00015995645662769675,
+      "448": 0.0022622719407081604
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.005688094068318605,
+      "448": 0.039287541061639786
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.005957769230008125,
+      "448": 0.039395757019519806
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.005908178165555,
+      "448": 0.039333995431661606
+    },
+    {
+      "mesh": "trimesh_boxinterleaved.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.005702237598598003,
+      "448": 0.03932776674628258
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.010235227644443512,
+      "448": 0.1915808767080307
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.01115625724196434,
+      "448": 0.18846367299556732
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.010950091294944286,
+      "448": 0.18987251818180084
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.010249036364257336,
+      "448": 0.19145888090133667
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.031900886446237564,
+      "448": 0.08083773404359818
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.03337152302265167,
+      "448": 0.08105086535215378
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.03310137614607811,
+      "448": 0.08092933893203735
+    },
+    {
+      "mesh": "trimesh_boxtextured.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.03197811543941498,
+      "448": 0.08091714233160019
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 6.545807838439941,
+      "thin": false,
+      "near": false,
+      "224": 9.122928531724028e-06,
+      "448": 0.002341660438105464
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 6.545807838439941,
+      "thin": false,
+      "near": false,
+      "224": 0.0020722560584545135,
+      "448": 6.031191878719255e-05
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 6.311452865600586,
+      "thin": false,
+      "near": false,
+      "224": 2.667277840373572e-05,
+      "448": 0.004215101711452007
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.545807838439941,
+      "thin": false,
+      "near": false,
+      "224": 0.0010899521876126528,
+      "448": 0.039776839315891266
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 12.597329139709473,
+      "thin": false,
+      "near": false,
+      "224": 9.278379366151057e-06,
+      "448": 0.0006611254066228867
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 12.597329139709473,
+      "thin": false,
+      "near": false,
+      "224": 0.000854293059092015,
+      "448": 6.609775937249651e-06
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 12.38552188873291,
+      "thin": false,
+      "near": false,
+      "224": 0.0003870294603984803,
+      "448": 0.0032797702588140965
+    },
+    {
+      "mesh": "trimesh_busted.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 12.597329139709473,
+      "thin": false,
+      "near": false,
+      "224": 7.847149390727282e-05,
+      "448": 0.008803034201264381
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.008589659817516804,
+      "thin": true,
+      "near": false,
+      "224": 2.0064971977262758e-05,
+      "448": 0.019617822021245956
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.008589659817516804,
+      "thin": true,
+      "near": false,
+      "224": 0.0006430859211832285,
+      "448": 0.0018992605619132519
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.008589659817516804,
+      "thin": true,
+      "near": false,
+      "224": 0.00021201207709964365,
+      "448": 0.024493476375937462
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.008589659817516804,
+      "thin": true,
+      "near": false,
+      "224": 2.586475389421139e-08,
+      "448": 5.018285446567461e-05
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.016642464324831963,
+      "thin": true,
+      "near": false,
+      "224": 5.1100058044539765e-05,
+      "448": 0.024973444640636444
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.016642464324831963,
+      "thin": true,
+      "near": false,
+      "224": 0.0049195922911167145,
+      "448": 0.00033595896093174815
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.016642464324831963,
+      "thin": true,
+      "near": false,
+      "224": 1.943138886417728e-05,
+      "448": 0.014605221338570118
+    },
+    {
+      "mesh": "trimesh_cesiummilktruck.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.016642464324831963,
+      "thin": true,
+      "near": false,
+      "224": 8.601209344760719e-08,
+      "448": 4.963014816894429e-07
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.000455501489341259,
+      "448": 0.004627800080925226
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0004356920253485441,
+      "448": 0.004590372089296579
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00044278940185904503,
+      "448": 0.004494844935834408
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00045324795064516366,
+      "448": 0.004623604938387871
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0015561939217150211,
+      "448": 0.014176137745380402
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0015396160306409001,
+      "448": 0.014165892265737057
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0015624676598235965,
+      "448": 0.013999992050230503
+    },
+    {
+      "mesh": "trimesh_cube.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0016072433209046721,
+      "448": 0.01432063803076744
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.017999479547142982,
+      "448": 0.30354851484298706
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.017069606110453606,
+      "448": 0.3014377951622009
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.017993666231632233,
+      "448": 0.29828497767448425
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.017870308831334114,
+      "448": 0.29908496141433716
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.04497431591153145,
+      "448": 0.06919743865728378
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.046231333166360855,
+      "448": 0.06878072023391724
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.04472881928086281,
+      "448": 0.06776353716850281
+    },
+    {
+      "mesh": "trimesh_cubevc.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.04507339373230934,
+      "448": 0.06750372052192688
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 7.791683673858643,
+      "thin": false,
+      "near": false,
+      "224": 1.442831944586942e-05,
+      "448": 0.0003506625071167946
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 7.791683673858643,
+      "thin": false,
+      "near": false,
+      "224": 0.0017252317629754543,
+      "448": 0.026579786092042923
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 7.791683673858643,
+      "thin": false,
+      "near": false,
+      "224": 0.13039043545722961,
+      "448": 0.797697126865387
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.791683673858643,
+      "thin": false,
+      "near": false,
+      "224": 1.457861071685329e-05,
+      "448": 0.00036476648529060185
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0001476078905398026,
+      "448": 0.0004224001313559711
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00032578600803390145,
+      "448": 0.002351247938349843
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00014214367547538131,
+      "448": 0.013047696091234684
+    },
+    {
+      "mesh": "trimesh_cylinder.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00014728508540429175,
+      "448": 0.00043541588820517063
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 0.0003288556763436645,
+      "448": 0.0005458168452605605
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 0.00657023536041379,
+      "448": 0.007014003582298756
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0009915526024997234,
+      "thin": true,
+      "near": false,
+      "224": 6.163302168715745e-05,
+      "448": 0.1699444204568863
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 0.004614532459527254,
+      "448": 0.005659577902406454
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 3.7127883842913434e-05,
+      "448": 0.0005993356462568045
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 0.0009028908680193126,
+      "448": 0.004042375832796097
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.0009915526024997234,
+      "thin": true,
+      "near": false,
+      "224": 6.8699948315043e-05,
+      "448": 0.00608097156509757
+    },
+    {
+      "mesh": "trimesh_duck.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0009915828704833984,
+      "thin": true,
+      "near": false,
+      "224": 0.000856858619954437,
+      "448": 0.0009295727359130979
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.0086036920547485,
+      "thin": false,
+      "near": false,
+      "224": 0.10443048179149628,
+      "448": 0.22680102288722992
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.0086036920547485,
+      "thin": false,
+      "near": false,
+      "224": 3.1776976356923115e-06,
+      "448": 1.8554881080490304e-06
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.0086036920547485,
+      "thin": false,
+      "near": false,
+      "224": 0.9986284971237183,
+      "448": 0.10797054320573807
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.0086036920547485,
+      "thin": false,
+      "near": false,
+      "224": 0.003689179429784417,
+      "448": 0.000866185175254941
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.9952751398086548,
+      "thin": false,
+      "near": false,
+      "224": 0.007314641028642654,
+      "448": 0.006758471019566059
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.9952751398086548,
+      "thin": false,
+      "near": false,
+      "224": 6.395363811861898e-07,
+      "448": 4.1573147768758645e-07
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.9951753616333008,
+      "thin": false,
+      "near": false,
+      "224": 0.9448798894882202,
+      "448": 0.0002183592296205461
+    },
+    {
+      "mesh": "trimesh_fandisk.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.9952751398086548,
+      "thin": false,
+      "near": false,
+      "224": 0.0003286287537775934,
+      "448": 7.356993592111394e-05
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.20000000298023224,
+      "thin": true,
+      "near": false,
+      "224": 3.646006734925322e-05,
+      "448": 0.0006568531389348209
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.20000000298023224,
+      "thin": true,
+      "near": false,
+      "224": 0.0602431446313858,
+      "448": 0.04729726165533066
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.20000000298023224,
+      "thin": true,
+      "near": false,
+      "224": 4.4209222949120885e-09,
+      "448": 3.2360574550693855e-05
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.20000000298023224,
+      "thin": true,
+      "near": false,
+      "224": 0.03219848498702049,
+      "448": 0.07165183871984482
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.38750001788139343,
+      "thin": true,
+      "near": false,
+      "224": 5.980674622207971e-09,
+      "448": 8.706431344762677e-07
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.38750001788139343,
+      "thin": true,
+      "near": false,
+      "224": 0.001729909097775817,
+      "448": 0.00034649448934942484
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.38750001788139343,
+      "thin": true,
+      "near": false,
+      "224": 4.051787527714623e-08,
+      "448": 1.058725956681883e-05
+    },
+    {
+      "mesh": "trimesh_featuretype.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.38750001788139343,
+      "thin": true,
+      "near": false,
+      "224": 2.8514919904409908e-05,
+      "448": 0.0005711861304007471
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 4.6659101826662663e-07,
+      "448": 1.447021077183308e-05
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 0.2559990882873535,
+      "448": 0.8460289239883423
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.03656112775206566,
+      "thin": true,
+      "near": false,
+      "224": 0.022541632875800133,
+      "448": 0.34469473361968994
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 3.1326180760515854e-06,
+      "448": 0.0020616338588297367
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 6.420342288038228e-06,
+      "448": 3.5622299492388265e-06
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 0.009956436231732368,
+      "448": 0.15655134618282318
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.03656112775206566,
+      "thin": true,
+      "near": false,
+      "224": 0.005791610572487116,
+      "448": 0.03944593667984009
+    },
+    {
+      "mesh": "trimesh_fuze.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 6.982177637837594e-06,
+      "448": 0.0006448191124945879
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 10.099925994873047,
+      "thin": false,
+      "near": false,
+      "224": 0.0004984228289686143,
+      "448": 0.0011909446911886334
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 10.099925994873047,
+      "thin": false,
+      "near": false,
+      "224": 2.4860906705725938e-05,
+      "448": 0.0005573430098593235
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 10.099787712097168,
+      "thin": false,
+      "near": false,
+      "224": 0.00040974089642986655,
+      "448": 0.0015355759533122182
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 10.099925994873047,
+      "thin": false,
+      "near": false,
+      "224": 8.533828804502264e-06,
+      "448": 0.0006469662766903639
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 4.3014297261834145e-05,
+      "448": 1.2839003829867579e-05
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 1.285079065382888e-07,
+      "448": 8.636405982542783e-05
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.00630300585180521,
+      "448": 0.0005512583302333951
+    },
+    {
+      "mesh": "trimesh_groups.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0004918177146464586,
+      "448": 0.00042528638732619584
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.005690122023224831,
+      "448": 0.004090926609933376
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0036244881339371204,
+      "448": 0.0036870366893708706
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.006620063446462154,
+      "448": 0.0035772707778960466
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.010321331210434437,
+      "448": 0.004706383682787418
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.011388386599719524,
+      "448": 0.0037427563220262527
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.020314903929829597,
+      "448": 0.004841318819671869
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.014530121348798275,
+      "448": 0.0027915306854993105
+    },
+    {
+      "mesh": "trimesh_ico4.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.019266944378614426,
+      "448": 0.00434885174036026
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0014496103394776583,
+      "448": 0.0010392002295702696
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0009784371359273791,
+      "448": 0.0010439601028338075
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.001996382139623165,
+      "448": 0.001023479737341404
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0025924756191670895,
+      "448": 0.0010855699656531215
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.01040163729339838,
+      "448": 0.004189528524875641
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.020037159323692322,
+      "448": 0.006633991375565529
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.01351860910654068,
+      "448": 0.003102667164057493
+    },
+    {
+      "mesh": "trimesh_ico4uv.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.016483906656503677,
+      "448": 0.004577941261231899
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.2097231149673462,
+      "thin": false,
+      "near": false,
+      "224": 0.40515202283859253,
+      "448": 0.9991663694381714
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.2097231149673462,
+      "thin": false,
+      "near": false,
+      "224": 0.03192957490682602,
+      "448": 0.9999434947967529
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.210235834121704,
+      "thin": false,
+      "near": false,
+      "224": 0.764130175113678,
+      "448": 0.9967494010925293
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.2097231149673462,
+      "thin": false,
+      "near": false,
+      "224": 0.8707736730575562,
+      "448": 0.7851676344871521
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.286964178085327,
+      "thin": false,
+      "near": false,
+      "224": 0.03341701254248619,
+      "448": 0.9934440851211548
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.286964178085327,
+      "thin": false,
+      "near": false,
+      "224": 0.014611825346946716,
+      "448": 0.9954321384429932
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.287933349609375,
+      "thin": false,
+      "near": false,
+      "224": 0.09896183013916016,
+      "448": 0.5825479626655579
+    },
+    {
+      "mesh": "trimesh_idler_riser.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.286964178085327,
+      "thin": false,
+      "near": false,
+      "224": 0.12772570550441742,
+      "448": 0.6314719319343567
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.9873484373092651,
+      "448": 0.7030181884765625
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.2824176847934723,
+      "448": 0.4634648859500885
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.024956198409199715,
+      "thin": true,
+      "near": false,
+      "224": 0.9529874324798584,
+      "448": 0.4288342297077179
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.008749597705900669,
+      "448": 0.9942027926445007
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.9741863012313843,
+      "448": 0.12852425873279572
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.20831474661827087,
+      "448": 0.25480517745018005
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.024956198409199715,
+      "thin": true,
+      "near": false,
+      "224": 0.6494700312614441,
+      "448": 0.08558201789855957
+    },
+    {
+      "mesh": "trimesh_monkey.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.023728862404823303,
+      "thin": true,
+      "near": false,
+      "224": 0.4322355389595032,
+      "448": 0.9615199565887451
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 1.0,
+      "448": 0.9999997615814209
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999939203262329,
+      "448": 0.9999963045120239
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999998807907104,
+      "448": 1.0
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999988079071045,
+      "448": 1.0
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999998807907104,
+      "448": 0.9999628067016602
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999963045120239,
+      "448": 0.9999998807907104
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999995231628418,
+      "448": 1.0
+    },
+    {
+      "mesh": "trimesh_multibody.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.999833345413208,
+      "448": 0.999998927116394
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.3977620601654053,
+      "thin": false,
+      "near": false,
+      "224": 0.9938023090362549,
+      "448": 0.9998718500137329
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.3977620601654053,
+      "thin": false,
+      "near": false,
+      "224": 0.9995133876800537,
+      "448": 0.9991866946220398
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.3977620601654053,
+      "thin": false,
+      "near": false,
+      "224": 0.9999954700469971,
+      "448": 0.9999983310699463
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.3977620601654053,
+      "thin": false,
+      "near": false,
+      "224": 0.05354743078351021,
+      "448": 0.9844768643379211
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 6.583164215087891,
+      "thin": false,
+      "near": false,
+      "224": 0.9986692667007446,
+      "448": 0.9998700618743896
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 6.583164215087891,
+      "thin": false,
+      "near": false,
+      "224": 0.8879808187484741,
+      "448": 0.974117636680603
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 6.583164215087891,
+      "thin": false,
+      "near": false,
+      "224": 0.9911974668502808,
+      "448": 0.9993250370025635
+    },
+    {
+      "mesh": "trimesh_nested.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.583164215087891,
+      "thin": false,
+      "near": false,
+      "224": 0.5646218657493591,
+      "448": 0.9942281246185303
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 1.515117883682251,
+      "thin": false,
+      "near": false,
+      "224": 0.02139933966100216,
+      "448": 0.005478744860738516
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 1.515117883682251,
+      "thin": false,
+      "near": false,
+      "224": 0.17234590649604797,
+      "448": 0.391074538230896
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 1.515117883682251,
+      "thin": false,
+      "near": false,
+      "224": 0.00974453054368496,
+      "448": 0.26566269993782043
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.515117883682251,
+      "thin": false,
+      "near": false,
+      "224": 0.5340816378593445,
+      "448": 7.570561865577474e-05
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.9355409145355225,
+      "thin": false,
+      "near": false,
+      "224": 7.466878741979599e-06,
+      "448": 7.008482043602271e-06
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.9355409145355225,
+      "thin": false,
+      "near": false,
+      "224": 0.00274001806974411,
+      "448": 0.015110669657588005
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.9355409145355225,
+      "thin": false,
+      "near": false,
+      "224": 0.0011021490208804607,
+      "448": 0.0029495935887098312
+    },
+    {
+      "mesh": "trimesh_no_indices_3storybuilding.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.9355409145355225,
+      "thin": false,
+      "near": false,
+      "224": 6.634346937062219e-05,
+      "448": 2.4126211428665556e-06
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 4.6659101826662663e-07,
+      "448": 1.447021077183308e-05
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 0.2559990882873535,
+      "448": 0.8460289239883423
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.03656112775206566,
+      "thin": true,
+      "near": false,
+      "224": 0.022541632875800133,
+      "448": 0.34469473361968994
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 3.1326180760515854e-06,
+      "448": 0.0020616338588297367
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 6.420342288038228e-06,
+      "448": 3.5622299492388265e-06
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 0.009956436231732368,
+      "448": 0.15655134618282318
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.03656112775206566,
+      "thin": true,
+      "near": false,
+      "224": 0.005791610572487116,
+      "448": 0.03944593667984009
+    },
+    {
+      "mesh": "trimesh_noimg.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.03553280606865883,
+      "thin": true,
+      "near": false,
+      "224": 6.982177637837594e-06,
+      "448": 0.0006448191124945879
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.800000011920929,
+      "thin": true,
+      "near": true,
+      "224": 0.31515127420425415,
+      "448": 0.08720947057008743
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.800000011920929,
+      "thin": true,
+      "near": true,
+      "224": 0.9921703934669495,
+      "448": 0.7439034581184387
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.800000011920929,
+      "thin": true,
+      "near": true,
+      "224": 0.1725401133298874,
+      "448": 0.34354057908058167
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.800000011920929,
+      "thin": true,
+      "near": true,
+      "224": 0.3157860040664673,
+      "448": 0.08751494437456131
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.5499999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.8482109904289246,
+      "448": 0.7365434765815735
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.5499999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.9956833124160767,
+      "448": 0.6815035343170166
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.5499999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.018113214522600174,
+      "448": 0.1228659376502037
+    },
+    {
+      "mesh": "trimesh_not_convex.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.5499999523162842,
+      "thin": false,
+      "near": false,
+      "224": 0.8485006093978882,
+      "448": 0.7358362078666687
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.2649696171283722,
+      "thin": true,
+      "near": false,
+      "224": 0.858230710029602,
+      "448": 0.9939576387405396
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.2649696171283722,
+      "thin": true,
+      "near": false,
+      "224": 0.2085394412279129,
+      "448": 0.9983503818511963
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.2649696171283722,
+      "thin": true,
+      "near": false,
+      "224": 0.9988914132118225,
+      "448": 0.9936104416847229
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.2649696171283722,
+      "thin": true,
+      "near": false,
+      "224": 0.9694250226020813,
+      "448": 0.852048397064209
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.9133462309837341,
+      "thin": false,
+      "near": true,
+      "224": 0.0010959937935695052,
+      "448": 0.7915228009223938
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.9133462309837341,
+      "thin": false,
+      "near": true,
+      "224": 0.02197025530040264,
+      "448": 0.8211016654968262
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.9133462309837341,
+      "thin": false,
+      "near": true,
+      "224": 0.8748613595962524,
+      "448": 0.3764689564704895
+    },
+    {
+      "mesh": "trimesh_octagonal_pocket.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.9133462309837341,
+      "thin": false,
+      "near": true,
+      "224": 0.0006607371033169329,
+      "448": 0.00048029428580775857
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 4.0,
+      "thin": false,
+      "near": false,
+      "224": 0.003207112429663539,
+      "448": 0.059401798993349075
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 4.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0018064134055748582,
+      "448": 0.00020548675092868507
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 4.0,
+      "thin": false,
+      "near": false,
+      "224": 4.811213329958264e-06,
+      "448": 0.0002722781791817397
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 4.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0005501609994098544,
+      "448": 0.0009403133881278336
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 7.75,
+      "thin": false,
+      "near": false,
+      "224": 0.0038423470687121153,
+      "448": 0.13605903089046478
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 7.75,
+      "thin": false,
+      "near": false,
+      "224": 0.008114279247820377,
+      "448": 0.0003337255329824984
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 7.75,
+      "thin": false,
+      "near": false,
+      "224": 1.5933261238387786e-05,
+      "448": 0.0011279205791652203
+    },
+    {
+      "mesh": "trimesh_origin_inside.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 7.75,
+      "thin": false,
+      "near": false,
+      "224": 0.002652405994012952,
+      "448": 0.002506391843780875
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 2.232187762274407e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.1462077498435974,
+      "448": 0.9846795201301575
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 2.232187762274407e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.2074931412935257,
+      "448": 0.1723964810371399
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 2.232187762274407e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.33854153752326965,
+      "448": 0.9958288073539734
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.232187762274407e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.9986680746078491,
+      "448": 0.9995337724685669
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 2.070549817290157e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.21338842809200287,
+      "448": 0.5480573773384094
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 2.070549817290157e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.001060173730365932,
+      "448": 0.006469791755080223
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 2.070549817290157e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.3714757561683655,
+      "448": 0.7659890651702881
+    },
+    {
+      "mesh": "trimesh_pins.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 2.070549817290157e-05,
+      "thin": true,
+      "near": false,
+      "224": 0.319148987531662,
+      "448": 0.8260159492492676
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.6666666269302368,
+      "thin": true,
+      "near": true,
+      "224": 0.0053438772447407246,
+      "448": 0.008884667418897152
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.6666666269302368,
+      "thin": true,
+      "near": true,
+      "224": 0.24494917690753937,
+      "448": 0.09543394297361374
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.6666666269302368,
+      "thin": true,
+      "near": true,
+      "224": 0.9999972581863403,
+      "448": 0.999998927116394
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.6666666269302368,
+      "thin": true,
+      "near": true,
+      "224": 0.0015091864624992013,
+      "448": 0.021404661238193512
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 1.2916666269302368,
+      "thin": false,
+      "near": false,
+      "224": 0.0001063893869286403,
+      "448": 5.6247345128213055e-06
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 1.2916666269302368,
+      "thin": false,
+      "near": false,
+      "224": 0.052703019231557846,
+      "448": 0.1342134028673172
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 1.2916666269302368,
+      "thin": false,
+      "near": false,
+      "224": 0.9927781224250793,
+      "448": 0.9998542070388794
+    },
+    {
+      "mesh": "trimesh_plate_holes.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 1.2916666269302368,
+      "thin": false,
+      "near": false,
+      "224": 5.553587470785715e-06,
+      "448": 0.0002101211721310392
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0002150346990674734,
+      "thin": true,
+      "near": false,
+      "224": 0.5238749384880066,
+      "448": 0.027647802606225014
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0002150346990674734,
+      "thin": true,
+      "near": false,
+      "224": 0.009904771111905575,
+      "448": 0.9592967629432678
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.00021411996567621827,
+      "thin": true,
+      "near": false,
+      "224": 0.8118599057197571,
+      "448": 0.49894556403160095
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0002150346990674734,
+      "thin": true,
+      "near": false,
+      "224": 0.0021353219635784626,
+      "448": 0.33843597769737244
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.0004166297148913145,
+      "thin": true,
+      "near": false,
+      "224": 0.4652881324291229,
+      "448": 0.015825718641281128
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.0004166297148913145,
+      "thin": true,
+      "near": false,
+      "224": 0.10762276500463486,
+      "448": 0.996455192565918
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.00041485740803182125,
+      "thin": true,
+      "near": false,
+      "224": 0.16991256177425385,
+      "448": 0.023667380213737488
+    },
+    {
+      "mesh": "trimesh_rabbit.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.0004166297148913145,
+      "thin": true,
+      "near": false,
+      "224": 0.012445456348359585,
+      "448": 0.11249108612537384
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 3.179347515106201,
+      "thin": false,
+      "near": false,
+      "224": 0.5928587913513184,
+      "448": 0.28051578998565674
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 3.179347515106201,
+      "thin": false,
+      "near": false,
+      "224": 1.944067480508238e-05,
+      "448": 0.013861171901226044
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 3.22343111038208,
+      "thin": false,
+      "near": false,
+      "224": 0.9999340772628784,
+      "448": 0.9998250603675842
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 3.179347515106201,
+      "thin": false,
+      "near": false,
+      "224": 0.007207310292869806,
+      "448": 0.0004970194422639906
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 6.130859375,
+      "thin": false,
+      "near": false,
+      "224": 0.03251659870147705,
+      "448": 0.005879867356270552
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 6.130859375,
+      "thin": false,
+      "near": false,
+      "224": 1.8304183413420105e-06,
+      "448": 0.0014083574060350657
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 6.189641952514648,
+      "thin": false,
+      "near": false,
+      "224": 0.9989240765571594,
+      "448": 0.9994983673095703
+    },
+    {
+      "mesh": "trimesh_reference.obj",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 6.130859375,
+      "thin": false,
+      "near": false,
+      "224": 0.00012557976879179478,
+      "448": 3.1715899240225554e-05
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.1554686278104782,
+      "thin": true,
+      "near": false,
+      "224": 0.8428935408592224,
+      "448": 0.9984384179115295
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.1554686278104782,
+      "thin": true,
+      "near": false,
+      "224": 0.9998185038566589,
+      "448": 0.9999995231628418
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.1554686278104782,
+      "thin": true,
+      "near": false,
+      "224": 0.9999982118606567,
+      "448": 0.9999984502792358
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.1554686278104782,
+      "thin": true,
+      "near": false,
+      "224": 0.8425852060317993,
+      "448": 0.998448371887207
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.30122047662734985,
+      "thin": true,
+      "near": false,
+      "224": 0.5072620511054993,
+      "448": 0.9865022897720337
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.30122047662734985,
+      "thin": true,
+      "near": false,
+      "224": 0.9340955018997192,
+      "448": 0.99997878074646
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.30122047662734985,
+      "thin": true,
+      "near": false,
+      "224": 0.9999039173126221,
+      "448": 0.999993085861206
+    },
+    {
+      "mesh": "trimesh_round.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.30122047662734985,
+      "thin": true,
+      "near": false,
+      "224": 0.5071526765823364,
+      "448": 0.9865334033966064
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9999134540557861,
+      "448": 0.8690043091773987
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.999944806098938,
+      "448": 0.9717726707458496
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.4055616557598114,
+      "448": 0.09405604749917984
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0006743774865753949,
+      "448": 0.9998385906219482
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9988774657249451,
+      "448": 0.3152014911174774
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.9998929500579834,
+      "448": 0.8426894545555115
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.8205767273902893,
+      "448": 0.2491821050643921
+    },
+    {
+      "mesh": "trimesh_shared.stl",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 15.0,
+      "thin": false,
+      "near": false,
+      "224": 0.0002318349143024534,
+      "448": 0.9805790781974792
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 32.0,
+      "pose": "upright_0",
+      "wall_mm": 0.25200074911117554,
+      "thin": true,
+      "near": false,
+      "224": 0.5933127403259277,
+      "448": 0.9389222264289856
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 32.0,
+      "pose": "side_x90",
+      "wall_mm": 0.25200074911117554,
+      "thin": true,
+      "near": false,
+      "224": 0.9999971389770508,
+      "448": 0.9999988079071045
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 32.0,
+      "pose": "side_y90",
+      "wall_mm": 0.25200074911117554,
+      "thin": true,
+      "near": false,
+      "224": 1.0,
+      "448": 1.0
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 32.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.25200074911117554,
+      "thin": true,
+      "near": false,
+      "224": 0.9031140208244324,
+      "448": 0.9985262155532837
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 62.0,
+      "pose": "upright_0",
+      "wall_mm": 0.4882514774799347,
+      "thin": true,
+      "near": false,
+      "224": 0.12873201072216034,
+      "448": 0.5855993032455444
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 62.0,
+      "pose": "side_x90",
+      "wall_mm": 0.4882514774799347,
+      "thin": true,
+      "near": false,
+      "224": 0.9999394416809082,
+      "448": 0.9999600648880005
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 62.0,
+      "pose": "side_y90",
+      "wall_mm": 0.4882514774799347,
+      "thin": true,
+      "near": false,
+      "224": 0.9998825788497925,
+      "448": 0.9999970197677612
+    },
+    {
+      "mesh": "trimesh_simple_pole.glb",
+      "scale_mm": 62.0,
+      "pose": "inverted_180",
+      "wall_mm": 0.4882514774799347,
+      "thin": true,
+      "near": false,
+      "224": 0.16402094066143036,
+      "448": 0.9672001600265503
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "methods": {
+    "random_mutation": {
+      "reachable": {
+        "before": 11,
+        "after": 16,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          34
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 4,
+        "after": 9,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          34
+        ],
+        "lost": []
+      }
+    },
+    "forma_dfm_tiny": {
+      "reachable": {
+        "before": 15,
+        "after": 20,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          34
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 11,
+        "after": 16,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          34
+        ],
+        "lost": []
+      }
+    },
+    "dinov2_forma_jepa": {
+      "reachable": {
+        "before": 12,
+        "after": 18,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          29,
+          34
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 8,
+        "after": 11,
+        "gained": [
+          0,
+          7,
+          19
+        ],
+        "lost": []
+      }
+    },
+    "either_learned_critic": {
+      "reachable": {
+        "before": 15,
+        "after": 21,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          29,
+          34
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 12,
+        "after": 17,
+        "gained": [
+          0,
+          7,
+          19,
+          24,
+          34
+        ],
+        "lost": []
+      }
+    }
+  },
+  "new_edit_counts": {
+    "random_mutation": {
+      "0": {
+        "new_edit_slots": 53,
+        "new_edit_passing_slots": 53
+      },
+      "2": {
+        "new_edit_slots": 52
+      },
+      "7": {
+        "new_edit_slots": 49,
+        "new_edit_passing_slots": 49
+      },
+      "9": {
+        "new_edit_slots": 50
+      },
+      "14": {
+        "new_edit_slots": 47
+      },
+      "16": {
+        "new_edit_slots": 54
+      },
+      "17": {
+        "new_edit_slots": 57
+      },
+      "19": {
+        "new_edit_slots": 53,
+        "new_edit_passing_slots": 53
+      },
+      "21": {
+        "new_edit_slots": 43
+      },
+      "24": {
+        "new_edit_slots": 47,
+        "new_edit_passing_slots": 47
+      },
+      "26": {
+        "new_edit_slots": 54
+      },
+      "29": {
+        "new_edit_slots": 52
+      },
+      "32": {
+        "new_edit_slots": 55
+      },
+      "34": {
+        "new_edit_slots": 50,
+        "new_edit_passing_slots": 50
+      }
+    },
+    "forma_dfm_tiny": {
+      "0": {
+        "new_edit_slots": 54,
+        "new_edit_passing_slots": 54
+      },
+      "2": {
+        "new_edit_slots": 19
+      },
+      "7": {
+        "new_edit_slots": 53,
+        "new_edit_passing_slots": 53
+      },
+      "9": {
+        "new_edit_slots": 54
+      },
+      "14": {
+        "new_edit_slots": 54
+      },
+      "16": {
+        "new_edit_slots": 50
+      },
+      "17": {
+        "new_edit_slots": 44
+      },
+      "19": {
+        "new_edit_slots": 54,
+        "new_edit_passing_slots": 54
+      },
+      "21": {
+        "new_edit_slots": 54
+      },
+      "24": {
+        "new_edit_slots": 48,
+        "new_edit_passing_slots": 48
+      },
+      "26": {
+        "new_edit_slots": 54
+      },
+      "29": {
+        "new_edit_slots": 54
+      },
+      "32": {
+        "new_edit_slots": 53
+      },
+      "34": {
+        "new_edit_slots": 56,
+        "new_edit_passing_slots": 56
+      }
+    },
+    "dinov2_forma_jepa": {
+      "0": {
+        "new_edit_slots": 54,
+        "new_edit_passing_slots": 54
+      },
+      "2": {
+        "new_edit_slots": 47
+      },
+      "7": {
+        "new_edit_slots": 53,
+        "new_edit_passing_slots": 53
+      },
+      "9": {
+        "new_edit_slots": 54
+      },
+      "14": {
+        "new_edit_slots": 52
+      },
+      "16": {
+        "new_edit_slots": 51
+      },
+      "17": {
+        "new_edit_slots": 44
+      },
+      "19": {
+        "new_edit_slots": 54,
+        "new_edit_passing_slots": 54
+      },
+      "21": {
+        "new_edit_slots": 40
+      },
+      "24": {
+        "new_edit_slots": 15,
+        "new_edit_passing_slots": 15
+      },
+      "26": {
+        "new_edit_slots": 34
+      },
+      "29": {
+        "new_edit_slots": 54,
+        "new_edit_passing_slots": 8
+      },
+      "32": {
+        "new_edit_slots": 53
+      },
+      "34": {
+        "new_edit_slots": 34,
+        "new_edit_passing_slots": 34
+      }
+    }
+  },
+  "first_passing_proposals_on_targets": {
+    "random_mutation": {
+      "0": {
+        "round": 1,
+        "slot": 1,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.45747,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "7": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.15796,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "19": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.41997,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "24": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.34783,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "34": {
+        "round": 1,
+        "slot": 3,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.51475
+          ]
+        },
+        "bridge_issue_free": true
+      }
+    },
+    "forma_dfm_tiny": {
+      "0": {
+        "round": 1,
+        "slot": 1,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.45747,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "7": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.15796,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "19": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.41997,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "24": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.34783,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "34": {
+        "round": 1,
+        "slot": 3,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.51475
+          ]
+        },
+        "bridge_issue_free": true
+      }
+    },
+    "dinov2_forma_jepa": {
+      "0": {
+        "round": 1,
+        "slot": 1,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.45747,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "7": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.15796,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "19": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.41997,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "24": {
+        "round": 1,
+        "slot": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.34783,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "34": {
+        "round": 1,
+        "slot": 3,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "bridge_edit": "collar",
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.51475
+          ]
+        },
+        "bridge_issue_free": true
+      },
+      "29": {
+        "round": 4,
+        "slot": 1,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.2849,
+            0.23682,
+            0.7565,
+            0.71355
+          ],
+          "color_idx": 3,
+          "variant": 2,
+          "allow_flip": false,
+          "bridge_edit": "collar_and_bore",
+          "local_edit": [
+            0.20772,
+            0.58813,
+            0.39468,
+            0.92616
+          ]
+        },
+        "bridge_issue_free": true
+      }
+    }
+  },
+  "parts_with_bridge_free_new_edit": {
+    "random_mutation": [
+      0,
+      7,
+      14,
+      19,
+      24,
+      29,
+      32,
+      34
+    ],
+    "forma_dfm_tiny": [
+      0,
+      7,
+      14,
+      19,
+      24,
+      29,
+      32,
+      34
+    ],
+    "dinov2_forma_jepa": [
+      0,
+      7,
+      14,
+      19,
+      24,
+      29,
+      32,
+      34
+    ]
+  }
+}

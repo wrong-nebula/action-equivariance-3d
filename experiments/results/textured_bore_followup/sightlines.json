@@ -1,0 +1,78 @@
+{
+  "test": {
+    "no_open_ray": {
+      "n": 88,
+      "correct": {
+        "trained_patch": 44,
+        "random_patch": 44,
+        "trained_cls": 46,
+        "random_cls": 44,
+        "old_rule": 41,
+        "new_weights": 44
+      },
+      "trained_minus_random": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identical_pairs_both_cameras": 0,
+      "pairs_with_at_least_4_pixels_different_by_8_in_one_view": 44
+    },
+    "open_ray": {
+      "n": 424,
+      "correct": {
+        "trained_patch": 405,
+        "random_patch": 404,
+        "trained_cls": 290,
+        "random_cls": 309,
+        "old_rule": 208,
+        "new_weights": 407
+      },
+      "trained_minus_random": [
+        0.0023584905660377358,
+        -0.0047169811320754715,
+        0.009433962264150943
+      ],
+      "identical_pairs_both_cameras": 0,
+      "pairs_with_at_least_4_pixels_different_by_8_in_one_view": 212
+    }
+  },
+  "confirmation": {
+    "no_open_ray": {
+      "n": 156,
+      "correct": {
+        "trained_patch": 78,
+        "random_patch": 78,
+        "trained_cls": 80,
+        "random_cls": 78,
+        "old_rule": 77,
+        "new_weights": 78
+      },
+      "trained_minus_random": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identical_pairs_both_cameras": 0,
+      "pairs_with_at_least_4_pixels_different_by_8_in_one_view": 78
+    },
+    "open_ray": {
+      "n": 356,
+      "correct": {
+        "trained_patch": 341,
+        "random_patch": 338,
+        "trained_cls": 253,
+        "random_cls": 248,
+        "old_rule": 170,
+        "new_weights": 345
+      },
+      "trained_minus_random": [
+        0.008426966292134831,
+        -0.0056179775280898875,
+        0.02247191011235955
+      ],
+      "identical_pairs_both_cameras": 0,
+      "pairs_with_at_least_4_pixels_different_by_8_in_one_view": 178
+    }
+  }
+}

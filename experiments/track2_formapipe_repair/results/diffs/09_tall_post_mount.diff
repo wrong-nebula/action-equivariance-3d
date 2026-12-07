@@ -1,0 +1,15 @@
+--- a/09_tall_post_mount.forma
++++ b/09_tall_post_mount.forma
+@@ -6,8 +6,8 @@
+ post_h = 64.0    # @pin  sensor elevation height above datum (mm)
+ 
+-base_r = 4.5     # @range(4.0, 22.0)  build-plate base foot radius (mm)
+-base_h = 2.5     # @range(2.0, 10.0)  base foot thickness (mm)
+-stem_r = 4.0     # @range(2.5, 11.0)  central mast column radius (mm)
+-taper_h = 2.0    # @range(1.5, 16.0)  upper head transition taper height (mm)
++base_r = 8.57    # @range(4.0, 22.0)  build-plate base foot radius (mm)
++base_h = 2.49    # @range(2.0, 10.0)  base foot thickness (mm)
++stem_r = 6.25    # @range(2.5, 11.0)  central mast column radius (mm)
++taper_h = 6.71   # @range(1.5, 16.0)  upper head transition taper height (mm)
+ 
+ _head_h = 6.0

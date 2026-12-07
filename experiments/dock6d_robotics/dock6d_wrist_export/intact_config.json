@@ -1,0 +1,94 @@
+{
+  "format": "cleanjepa.intact_actor/v1",
+  "embed_dim": 384,
+  "num_views": 2,
+  "action_emb_dim": 192,
+  "action_dim": 6,
+  "intent_mode": "goal_displacement",
+  "act_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "act_std": [
+    0.44999998807907104,
+    0.44999998807907104,
+    0.44999998807907104,
+    0.44999998807907104,
+    0.44999998807907104,
+    0.44999998807907104
+  ],
+  "action_clip": [
+    -1.0,
+    1.0
+  ],
+  "projector_bn_eps": 1e-05,
+  "projector_act": "gelu",
+  "action_encoder_act": "silu",
+  "layers": [
+    {
+      "type": "linear",
+      "in_features": 1344,
+      "out_features": 512,
+      "weight": "net.0.weight",
+      "bias": "net.0.bias"
+    },
+    {
+      "type": "layernorm",
+      "dim": 512,
+      "eps": 1e-05,
+      "weight": "net.1.weight",
+      "bias": "net.1.bias"
+    },
+    {
+      "type": "gelu",
+      "approximate": "none"
+    },
+    {
+      "type": "linear",
+      "in_features": 512,
+      "out_features": 512,
+      "weight": "net.4.weight",
+      "bias": "net.4.bias"
+    },
+    {
+      "type": "layernorm",
+      "dim": 512,
+      "eps": 1e-05,
+      "weight": "net.5.weight",
+      "bias": "net.5.bias"
+    },
+    {
+      "type": "gelu",
+      "approximate": "none"
+    },
+    {
+      "type": "linear",
+      "in_features": 512,
+      "out_features": 512,
+      "weight": "net.8.weight",
+      "bias": "net.8.bias"
+    },
+    {
+      "type": "layernorm",
+      "dim": 512,
+      "eps": 1e-05,
+      "weight": "net.9.weight",
+      "bias": "net.9.bias"
+    },
+    {
+      "type": "gelu",
+      "approximate": "none"
+    },
+    {
+      "type": "linear",
+      "in_features": 512,
+      "out_features": 12,
+      "weight": "net.11.weight",
+      "bias": "net.11.bias"
+    }
+  ]
+}

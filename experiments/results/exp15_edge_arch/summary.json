@@ -1,0 +1,2173 @@
+{
+  "cohort_size": 35,
+  "proposals_per_search": 2100,
+  "unique_requests_audited": 4214,
+  "measured_fit": {
+    "max_envelope_delta_mm": 9.655172414468893e-05,
+    "max_local_gauge_error_mm": 2.4041073112712752e-05
+  },
+  "methods": {
+    "random_mutation": {
+      "selected": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        11,
+        19,
+        24,
+        34
+      ],
+      "reachable": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        11,
+        13,
+        15,
+        18,
+        19,
+        20,
+        24,
+        25,
+        30,
+        34
+      ],
+      "missed": [
+        8,
+        13,
+        15,
+        18,
+        20,
+        25,
+        30
+      ],
+      "no_passing_proposal": [
+        2,
+        3,
+        6,
+        9,
+        10,
+        12,
+        14,
+        16,
+        17,
+        21,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33
+      ],
+      "passing_slots": 480,
+      "passing_slots_on_missed_parts": 91,
+      "distinct_passing_requests_on_missed_parts": 60,
+      "parts": [
+        {
+          "id": 0,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 46,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            8,
+            9,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 1,
+          "selected_pass": true,
+          "passing_slots": 44,
+          "distinct_passing_requests": 41,
+          "unique_proposals": 42,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            4,
+            4,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 2,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 49,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 41,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "selected_pass": true,
+          "passing_slots": 34,
+          "distinct_passing_requests": 28,
+          "unique_proposals": 40,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            3,
+            7,
+            5,
+            9,
+            10
+          ]
+        },
+        {
+          "id": 5,
+          "selected_pass": true,
+          "passing_slots": 19,
+          "distinct_passing_requests": 16,
+          "unique_proposals": 24,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            1,
+            3,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "id": 6,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 57,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "selected_pass": true,
+          "passing_slots": 49,
+          "distinct_passing_requests": 45,
+          "unique_proposals": 47,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            7,
+            8,
+            11,
+            11,
+            12
+          ]
+        },
+        {
+          "id": 8,
+          "selected_pass": false,
+          "passing_slots": 20,
+          "distinct_passing_requests": 14,
+          "unique_proposals": 35,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            4,
+            9,
+            4,
+            0,
+            3
+          ]
+        },
+        {
+          "id": 9,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 39,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "selected_pass": true,
+          "passing_slots": 40,
+          "distinct_passing_requests": 34,
+          "unique_proposals": 46,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            6,
+            4,
+            11,
+            10,
+            9
+          ]
+        },
+        {
+          "id": 12,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 49,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "selected_pass": false,
+          "passing_slots": 2,
+          "distinct_passing_requests": 2,
+          "unique_proposals": 34,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": 14,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 47,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "selected_pass": false,
+          "passing_slots": 2,
+          "distinct_passing_requests": 2,
+          "unique_proposals": 51,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 16,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 54,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 17,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 57,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 18,
+          "selected_pass": false,
+          "passing_slots": 27,
+          "distinct_passing_requests": 17,
+          "unique_proposals": 42,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            4,
+            7,
+            1,
+            7,
+            8
+          ]
+        },
+        {
+          "id": 19,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 52,
+          "unique_proposals": 55,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            7,
+            11,
+            12,
+            11,
+            12
+          ]
+        },
+        {
+          "id": 20,
+          "selected_pass": false,
+          "passing_slots": 1,
+          "distinct_passing_requests": 1,
+          "unique_proposals": 44,
+          "first_passing_round": 4,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": 21,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 41,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 22,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 48,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 23,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 54,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 24,
+          "selected_pass": true,
+          "passing_slots": 47,
+          "distinct_passing_requests": 45,
+          "unique_proposals": 48,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            6,
+            8,
+            10,
+            12,
+            11
+          ]
+        },
+        {
+          "id": 25,
+          "selected_pass": false,
+          "passing_slots": 25,
+          "distinct_passing_requests": 15,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            5,
+            5,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "id": 26,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 27,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 37,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 28,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 55,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 29,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 49,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 30,
+          "selected_pass": false,
+          "passing_slots": 14,
+          "distinct_passing_requests": 9,
+          "unique_proposals": 44,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            5,
+            5,
+            3,
+            0,
+            1
+          ]
+        },
+        {
+          "id": 31,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 55,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 32,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 54,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 33,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 37,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 34,
+          "selected_pass": true,
+          "passing_slots": 50,
+          "distinct_passing_requests": 48,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": null,
+          "passing_slots_by_round": [
+            8,
+            8,
+            11,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    "forma_dfm_tiny": {
+      "selected": [
+        0,
+        1,
+        6,
+        7,
+        8,
+        11,
+        15,
+        18,
+        19,
+        20,
+        24,
+        25,
+        30,
+        31,
+        33,
+        34
+      ],
+      "reachable": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        13,
+        15,
+        18,
+        19,
+        20,
+        23,
+        24,
+        25,
+        30,
+        31,
+        33,
+        34
+      ],
+      "missed": [
+        4,
+        5,
+        13,
+        23
+      ],
+      "no_passing_proposal": [
+        2,
+        3,
+        9,
+        10,
+        12,
+        14,
+        16,
+        17,
+        21,
+        22,
+        26,
+        27,
+        28,
+        29,
+        32
+      ],
+      "passing_slots": 659,
+      "passing_slots_on_missed_parts": 45,
+      "distinct_passing_requests_on_missed_parts": 45,
+      "parts": [
+        {
+          "id": 0,
+          "selected_pass": true,
+          "passing_slots": 54,
+          "distinct_passing_requests": 52,
+          "unique_proposals": 53,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.15401819348335266,
+          "highest_score": 0.15401819348335266,
+          "passing_slots_by_round": [
+            8,
+            11,
+            12,
+            11,
+            12
+          ]
+        },
+        {
+          "id": 1,
+          "selected_pass": true,
+          "passing_slots": 52,
+          "distinct_passing_requests": 45,
+          "unique_proposals": 46,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.5839811563491821,
+          "highest_score": 0.5839811563491821,
+          "passing_slots_by_round": [
+            4,
+            12,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 2,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 51,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.47415390610694885,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 34,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.1956402212381363,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "selected_pass": false,
+          "passing_slots": 18,
+          "distinct_passing_requests": 18,
+          "unique_proposals": 45,
+          "first_passing_round": 1,
+          "best_passing_rank": 30,
+          "best_passing_score": 0.4926146864891052,
+          "highest_score": 0.5068374872207642,
+          "passing_slots_by_round": [
+            3,
+            3,
+            5,
+            2,
+            5
+          ]
+        },
+        {
+          "id": 5,
+          "selected_pass": false,
+          "passing_slots": 18,
+          "distinct_passing_requests": 18,
+          "unique_proposals": 24,
+          "first_passing_round": 1,
+          "best_passing_rank": 44,
+          "best_passing_score": 0.8307656049728394,
+          "highest_score": 0.8342092037200928,
+          "passing_slots_by_round": [
+            1,
+            4,
+            6,
+            4,
+            3
+          ]
+        },
+        {
+          "id": 6,
+          "selected_pass": true,
+          "passing_slots": 15,
+          "distinct_passing_requests": 6,
+          "unique_proposals": 44,
+          "first_passing_round": 3,
+          "best_passing_rank": 1,
+          "best_passing_score": -0.21648475527763367,
+          "highest_score": -0.21648475527763367,
+          "passing_slots_by_round": [
+            0,
+            0,
+            2,
+            8,
+            5
+          ]
+        },
+        {
+          "id": 7,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 53,
+          "unique_proposals": 54,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.49241137504577637,
+          "highest_score": 0.49241137504577637,
+          "passing_slots_by_round": [
+            7,
+            11,
+            11,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 8,
+          "selected_pass": true,
+          "passing_slots": 43,
+          "distinct_passing_requests": 32,
+          "unique_proposals": 45,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.21675105392932892,
+          "highest_score": 0.21675105392932892,
+          "passing_slots_by_round": [
+            4,
+            10,
+            8,
+            10,
+            11
+          ]
+        },
+        {
+          "id": 9,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 48,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.7612112760543823,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 39,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.24507319927215576,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 53,
+          "unique_proposals": 57,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.7844967842102051,
+          "highest_score": 0.7844967842102051,
+          "passing_slots_by_round": [
+            6,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 12,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 49,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.3663560450077057,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "selected_pass": false,
+          "passing_slots": 7,
+          "distinct_passing_requests": 7,
+          "unique_proposals": 42,
+          "first_passing_round": 1,
+          "best_passing_rank": 30,
+          "best_passing_score": 0.11304491013288498,
+          "highest_score": 0.14774596691131592,
+          "passing_slots_by_round": [
+            1,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 14,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 57,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.4782717823982239,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "selected_pass": true,
+          "passing_slots": 27,
+          "distinct_passing_requests": 16,
+          "unique_proposals": 46,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.6154202222824097,
+          "highest_score": 0.6154202222824097,
+          "passing_slots_by_round": [
+            1,
+            4,
+            9,
+            6,
+            7
+          ]
+        },
+        {
+          "id": 16,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 38,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.8346552848815918,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 17,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 47,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.38094618916511536,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 18,
+          "selected_pass": true,
+          "passing_slots": 42,
+          "distinct_passing_requests": 27,
+          "unique_proposals": 42,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.133125901222229,
+          "highest_score": 0.133125901222229,
+          "passing_slots_by_round": [
+            4,
+            7,
+            10,
+            10,
+            11
+          ]
+        },
+        {
+          "id": 19,
+          "selected_pass": true,
+          "passing_slots": 54,
+          "distinct_passing_requests": 50,
+          "unique_proposals": 51,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.4842222332954407,
+          "highest_score": 0.4842222332954407,
+          "passing_slots_by_round": [
+            7,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 20,
+          "selected_pass": true,
+          "passing_slots": 27,
+          "distinct_passing_requests": 20,
+          "unique_proposals": 50,
+          "first_passing_round": 2,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.7581043243408203,
+          "highest_score": 0.7581043243408203,
+          "passing_slots_by_round": [
+            0,
+            1,
+            8,
+            7,
+            11
+          ]
+        },
+        {
+          "id": 21,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 41,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.6148467063903809,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 22,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 47,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.12645196914672852,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 23,
+          "selected_pass": false,
+          "passing_slots": 2,
+          "distinct_passing_requests": 2,
+          "unique_proposals": 56,
+          "first_passing_round": 4,
+          "best_passing_rank": 20,
+          "best_passing_score": 0.6461384892463684,
+          "highest_score": 0.696922242641449,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "id": 24,
+          "selected_pass": true,
+          "passing_slots": 48,
+          "distinct_passing_requests": 46,
+          "unique_proposals": 50,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.035690873861312866,
+          "highest_score": 0.035690873861312866,
+          "passing_slots_by_round": [
+            6,
+            8,
+            11,
+            12,
+            11
+          ]
+        },
+        {
+          "id": 25,
+          "selected_pass": true,
+          "passing_slots": 41,
+          "distinct_passing_requests": 34,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.33387404680252075,
+          "highest_score": 0.33387404680252075,
+          "passing_slots_by_round": [
+            5,
+            9,
+            7,
+            8,
+            12
+          ]
+        },
+        {
+          "id": 26,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.4102925658226013,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 27,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 33,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.2818079888820648,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 28,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.13878685235977173,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 29,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.14719712734222412,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 30,
+          "selected_pass": true,
+          "passing_slots": 28,
+          "distinct_passing_requests": 22,
+          "unique_proposals": 51,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": -0.1384245604276657,
+          "highest_score": -0.1384245604276657,
+          "passing_slots_by_round": [
+            5,
+            2,
+            6,
+            9,
+            6
+          ]
+        },
+        {
+          "id": 31,
+          "selected_pass": true,
+          "passing_slots": 17,
+          "distinct_passing_requests": 13,
+          "unique_proposals": 52,
+          "first_passing_round": 3,
+          "best_passing_rank": 1,
+          "best_passing_score": -0.21040593087673187,
+          "highest_score": -0.21040593087673187,
+          "passing_slots_by_round": [
+            0,
+            0,
+            1,
+            6,
+            10
+          ]
+        },
+        {
+          "id": 32,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.5968053340911865,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 33,
+          "selected_pass": true,
+          "passing_slots": 4,
+          "distinct_passing_requests": 4,
+          "unique_proposals": 43,
+          "first_passing_round": 5,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.37284380197525024,
+          "highest_score": 0.37284380197525024,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "id": 34,
+          "selected_pass": true,
+          "passing_slots": 56,
+          "distinct_passing_requests": 52,
+          "unique_proposals": 53,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.23221558332443237,
+          "highest_score": 0.23221558332443237,
+          "passing_slots_by_round": [
+            8,
+            12,
+            12,
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    "dinov2_forma_jepa": {
+      "selected": [
+        0,
+        7,
+        8,
+        11,
+        13,
+        15,
+        18,
+        19,
+        21,
+        25,
+        30,
+        33
+      ],
+      "reachable": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        11,
+        13,
+        15,
+        18,
+        19,
+        21,
+        23,
+        24,
+        25,
+        29,
+        30,
+        33,
+        34
+      ],
+      "missed": [
+        1,
+        4,
+        5,
+        23,
+        24,
+        29,
+        34
+      ],
+      "no_passing_proposal": [
+        2,
+        3,
+        6,
+        9,
+        10,
+        12,
+        14,
+        16,
+        17,
+        20,
+        22,
+        26,
+        27,
+        28,
+        31,
+        32
+      ],
+      "passing_slots": 592,
+      "passing_slots_on_missed_parts": 122,
+      "distinct_passing_requests_on_missed_parts": 120,
+      "parts": [
+        {
+          "id": 0,
+          "selected_pass": true,
+          "passing_slots": 54,
+          "distinct_passing_requests": 47,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.3799396753311157,
+          "highest_score": 0.3799396753311157,
+          "passing_slots_by_round": [
+            8,
+            11,
+            11,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 1,
+          "selected_pass": false,
+          "passing_slots": 19,
+          "distinct_passing_requests": 19,
+          "unique_proposals": 20,
+          "first_passing_round": 1,
+          "best_passing_rank": 43,
+          "best_passing_score": -0.30896931886672974,
+          "highest_score": -0.29988208413124084,
+          "passing_slots_by_round": [
+            4,
+            2,
+            4,
+            3,
+            6
+          ]
+        },
+        {
+          "id": 2,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 42,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.5413793325424194,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 3,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 52,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.16067799925804138,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 4,
+          "selected_pass": false,
+          "passing_slots": 25,
+          "distinct_passing_requests": 23,
+          "unique_proposals": 40,
+          "first_passing_round": 1,
+          "best_passing_rank": 8,
+          "best_passing_score": -0.12070755660533905,
+          "highest_score": -0.11338570713996887,
+          "passing_slots_by_round": [
+            3,
+            8,
+            7,
+            2,
+            5
+          ]
+        },
+        {
+          "id": 5,
+          "selected_pass": false,
+          "passing_slots": 20,
+          "distinct_passing_requests": 20,
+          "unique_proposals": 26,
+          "first_passing_round": 1,
+          "best_passing_rank": 14,
+          "best_passing_score": 0.8571175336837769,
+          "highest_score": 0.8572824597358704,
+          "passing_slots_by_round": [
+            1,
+            4,
+            6,
+            4,
+            5
+          ]
+        },
+        {
+          "id": 6,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 49,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.12391139566898346,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 7,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 51,
+          "unique_proposals": 52,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": -0.11897614598274231,
+          "highest_score": -0.11897614598274231,
+          "passing_slots_by_round": [
+            7,
+            11,
+            11,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 8,
+          "selected_pass": true,
+          "passing_slots": 44,
+          "distinct_passing_requests": 32,
+          "unique_proposals": 44,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.892120361328125,
+          "highest_score": 0.892120361328125,
+          "passing_slots_by_round": [
+            4,
+            10,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": 9,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 44,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.5298381447792053,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 10,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 51,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.16182447969913483,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 11,
+          "selected_pass": true,
+          "passing_slots": 53,
+          "distinct_passing_requests": 52,
+          "unique_proposals": 56,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.7082594633102417,
+          "highest_score": 0.7082594633102417,
+          "passing_slots_by_round": [
+            6,
+            11,
+            12,
+            12,
+            12
+          ]
+        },
+        {
+          "id": 12,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 50,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.4122772216796875,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "selected_pass": true,
+          "passing_slots": 42,
+          "distinct_passing_requests": 29,
+          "unique_proposals": 41,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.2220374494791031,
+          "highest_score": 0.2220374494791031,
+          "passing_slots_by_round": [
+            1,
+            8,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "id": 14,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.7399663329124451,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 15,
+          "selected_pass": true,
+          "passing_slots": 39,
+          "distinct_passing_requests": 29,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.8376746773719788,
+          "highest_score": 0.8376746773719788,
+          "passing_slots_by_round": [
+            1,
+            9,
+            11,
+            10,
+            8
+          ]
+        },
+        {
+          "id": 16,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 48,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.462938129901886,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 17,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 47,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.08624451607465744,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 18,
+          "selected_pass": true,
+          "passing_slots": 42,
+          "distinct_passing_requests": 27,
+          "unique_proposals": 42,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.13299360871315002,
+          "highest_score": 0.13299360871315002,
+          "passing_slots_by_round": [
+            4,
+            7,
+            10,
+            10,
+            11
+          ]
+        },
+        {
+          "id": 19,
+          "selected_pass": true,
+          "passing_slots": 54,
+          "distinct_passing_requests": 48,
+          "unique_proposals": 50,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": -0.19969579577445984,
+          "highest_score": -0.19969579577445984,
+          "passing_slots_by_round": [
+            7,
+            12,
+            12,
+            11,
+            12
+          ]
+        },
+        {
+          "id": 20,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 51,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.24558871984481812,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 21,
+          "selected_pass": true,
+          "passing_slots": 3,
+          "distinct_passing_requests": 3,
+          "unique_proposals": 53,
+          "first_passing_round": 5,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.5582993030548096,
+          "highest_score": 0.5582993030548096,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        },
+        {
+          "id": 22,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.13546594977378845,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 23,
+          "selected_pass": false,
+          "passing_slots": 1,
+          "distinct_passing_requests": 1,
+          "unique_proposals": 45,
+          "first_passing_round": 4,
+          "best_passing_rank": 52,
+          "best_passing_score": -0.10368803143501282,
+          "highest_score": 0.44374120235443115,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": 24,
+          "selected_pass": false,
+          "passing_slots": 15,
+          "distinct_passing_requests": 15,
+          "unique_proposals": 55,
+          "first_passing_round": 1,
+          "best_passing_rank": 39,
+          "best_passing_score": -0.25964105129241943,
+          "highest_score": -0.21603631973266602,
+          "passing_slots_by_round": [
+            6,
+            6,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 25,
+          "selected_pass": true,
+          "passing_slots": 46,
+          "distinct_passing_requests": 36,
+          "unique_proposals": 49,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.8903983235359192,
+          "highest_score": 0.8903983235359192,
+          "passing_slots_by_round": [
+            5,
+            9,
+            11,
+            9,
+            12
+          ]
+        },
+        {
+          "id": 26,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 37,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.30986785888671875,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 27,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": -0.17842331528663635,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 28,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 51,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.3682107627391815,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 29,
+          "selected_pass": false,
+          "passing_slots": 8,
+          "distinct_passing_requests": 8,
+          "unique_proposals": 55,
+          "first_passing_round": 4,
+          "best_passing_rank": 3,
+          "best_passing_score": -0.13566771149635315,
+          "highest_score": -0.13355645537376404,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "id": 30,
+          "selected_pass": true,
+          "passing_slots": 31,
+          "distinct_passing_requests": 18,
+          "unique_proposals": 46,
+          "first_passing_round": 1,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.4496011734008789,
+          "highest_score": 0.4496011734008789,
+          "passing_slots_by_round": [
+            5,
+            8,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "id": 31,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.11938917636871338,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 32,
+          "selected_pass": false,
+          "passing_slots": 0,
+          "distinct_passing_requests": 0,
+          "unique_proposals": 53,
+          "first_passing_round": null,
+          "best_passing_rank": null,
+          "best_passing_score": null,
+          "highest_score": 0.5231621861457825,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": 33,
+          "selected_pass": true,
+          "passing_slots": 9,
+          "distinct_passing_requests": 7,
+          "unique_proposals": 43,
+          "first_passing_round": 4,
+          "best_passing_rank": 1,
+          "best_passing_score": 0.5714288949966431,
+          "highest_score": 0.5714288949966431,
+          "passing_slots_by_round": [
+            0,
+            0,
+            0,
+            2,
+            7
+          ]
+        },
+        {
+          "id": 34,
+          "selected_pass": false,
+          "passing_slots": 34,
+          "distinct_passing_requests": 34,
+          "unique_proposals": 36,
+          "first_passing_round": 1,
+          "best_passing_rank": 28,
+          "best_passing_score": -0.20924079418182373,
+          "highest_score": -0.15697874128818512,
+          "passing_slots_by_round": [
+            8,
+            7,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  },
+  "either_learned_critic": {
+    "selected": [
+      0,
+      1,
+      6,
+      7,
+      8,
+      11,
+      13,
+      15,
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      30,
+      31,
+      33,
+      34
+    ],
+    "reachable": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      13,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      29,
+      30,
+      31,
+      33,
+      34
+    ],
+    "missed": [
+      4,
+      5,
+      23,
+      29
+    ],
+    "no_passing_proposal": [
+      2,
+      3,
+      9,
+      10,
+      12,
+      14,
+      16,
+      17,
+      22,
+      26,
+      27,
+      28,
+      32
+    ]
+  }
+}

@@ -1,0 +1,3031 @@
+{
+  "calibration": [
+    "01_steel_flange.glb",
+    "02_titanium_bolt.glb",
+    "03_copper_loft_duct.glb",
+    "04_terracotta_mug.glb",
+    "05_forma_plaque.glb",
+    "06_beveled_enclosure.glb",
+    "arched_bridge.glb",
+    "beveled_enclosure.glb",
+    "chess_pawn.glb",
+    "cube_40mm.stl",
+    "cube_ascii_25mm.stl",
+    "flange_plate.glb",
+    "hex_nut.glb",
+    "l_bracket.glb",
+    "pedestal_bowl.glb",
+    "pipe_tee.glb",
+    "slotted_block.glb",
+    "stepped_shaft.glb",
+    "subdiv_mug.glb",
+    "table_frame.glb"
+  ],
+  "original_audit_configs": 704,
+  "original_audit_flag_disagreements": [],
+  "excluded": [
+    "trimesh_7_8ths_cube.stl",
+    "trimesh_box.stl",
+    "trimesh_boxinterleaved.glb",
+    "trimesh_boxtextured.glb",
+    "trimesh_cube.glb",
+    "trimesh_cubevc.glb"
+  ],
+  "groups": {
+    "external": [
+      "common3d_alligator.obj",
+      "common3d_beetle.obj",
+      "common3d_cheburashka.obj",
+      "common3d_cow.obj",
+      "common3d_fandisk.obj",
+      "common3d_homer.obj",
+      "common3d_spot.obj",
+      "common3d_suzanne.obj",
+      "common3d_teapot.obj",
+      "common3d_woody.obj",
+      "cura_artillery_hornet.stl",
+      "cura_biqu_bx_plate.stl",
+      "cura_biqu_sss.stl",
+      "cura_creality_ender3max.stl",
+      "cura_dagoma_pro430.obj",
+      "cura_dagoma_sigma_pro.obj",
+      "cura_deltacomb_dc20.stl",
+      "cura_deltacomb_dc30.stl",
+      "cura_eryone_er20_plateform.stl",
+      "cura_flashforge_dreamernx.obj",
+      "cura_hellbot_hidra.obj",
+      "cura_hellbot_hidra_plus.obj",
+      "prusa_test_a.obj",
+      "prusa_test_a_upsidedown.obj",
+      "prusa_test_cube_with_concave_hole.obj",
+      "prusa_test_cube_with_concave_hole_enlarged.obj",
+      "prusa_test_cube_with_concave_hole_enlarged_standing.obj",
+      "prusa_test_ipadstand.obj",
+      "prusa_test_overhang.obj",
+      "prusa_test_sloping_hole.obj",
+      "prusa_test_two_hollow_squares.obj",
+      "prusa_test_u_overhang.obj",
+      "prusa_test_v.obj",
+      "trimesh_20mm-xyz-cube.stl",
+      "trimesh_angle_block.stl",
+      "trimesh_boolean.glb",
+      "trimesh_busted.stl",
+      "trimesh_cesiummilktruck.glb",
+      "trimesh_cylinder.stl",
+      "trimesh_duck.glb",
+      "trimesh_fandisk.obj",
+      "trimesh_featuretype.stl",
+      "trimesh_fuze.obj",
+      "trimesh_groups.obj",
+      "trimesh_ico4.obj",
+      "trimesh_ico4uv.obj",
+      "trimesh_idler_riser.stl",
+      "trimesh_monkey.glb",
+      "trimesh_multibody.stl",
+      "trimesh_nested.glb",
+      "trimesh_no_indices_3storybuilding.glb",
+      "trimesh_noimg.obj",
+      "trimesh_not_convex.obj",
+      "trimesh_octagonal_pocket.stl",
+      "trimesh_origin_inside.stl",
+      "trimesh_pins.glb",
+      "trimesh_plate_holes.stl",
+      "trimesh_rabbit.obj",
+      "trimesh_reference.obj",
+      "trimesh_round.stl",
+      "trimesh_shared.stl",
+      "trimesh_simple_pole.glb"
+    ],
+    "held_out_figures": [
+      "common3d_alligator.obj",
+      "common3d_beetle.obj",
+      "common3d_cheburashka.obj",
+      "common3d_cow.obj",
+      "common3d_homer.obj",
+      "common3d_spot.obj",
+      "common3d_suzanne.obj",
+      "common3d_woody.obj",
+      "trimesh_duck.glb",
+      "trimesh_monkey.glb",
+      "trimesh_rabbit.obj"
+    ]
+  },
+  "metrics": {
+    "external": {
+      "thin_wall": {
+        "positive_meshes": 30,
+        "meshes": 62,
+        "bootstrap_clusters": 28,
+        "mixed_views": 401,
+        "visible_positive_views": 583,
+        "audit_positive_views": 768,
+        "foreground_tokens": 52341,
+        "positive_tokens": 8211,
+        "pooled_prevalence": 0.15687510746833266,
+        "mean_view_prevalence": 0.3370259351172601,
+        "random_ranking_macro_ap": 0.42571364125533845,
+        "models": {
+          "position": {
+            "mesh_macro_ap": 0.402983429219977,
+            "ap_ci95": [
+              0.2896209641493277,
+              0.5296861097802169
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.11195301806419865,
+              -0.019487419225593557
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.04117362251445816,
+              0.03152813374675266
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.06174708767620318,
+              0.02024123051464222
+            ],
+            "pointing": 0.270814825271347,
+            "pooled_ap": 0.18216079060767984
+          },
+          "pixels_edges": {
+            "mesh_macro_ap": 0.46997984368062734,
+            "ap_ci95": [
+              0.3528074513231807,
+              0.5912392122335252
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              0.021578793612101247,
+              0.09837110138935592
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.007415803053428009,
+              0.07455360872767192
+            ],
+            "pointing": 0.4314523600393166,
+            "pooled_ap": 0.21450354799372848
+          },
+          "untrained": {
+            "mesh_macro_ap": 0.41797307313539633,
+            "ap_ci95": [
+              0.3105963825814323,
+              0.5380342123976598
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.08519429003243179,
+              -0.020594736736705064
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.013513108225716062,
+              0.025230451101992072
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.031053735050443745,
+              0.01271689405516998
+            ],
+            "pointing": 0.35824398226572135,
+            "pooled_ap": 0.13873593144004973
+          },
+          "orbit": {
+            "mesh_macro_ap": 0.41154143458341785,
+            "ap_ci95": [
+              0.31264159498268657,
+              0.5235311284874554
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.09837110138935594,
+              -0.02157879361210126
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.04372283910748287,
+              0.012541581225179434
+            ],
+            "pointing": 0.3181241504067591,
+            "pooled_ap": 0.17708140257756066
+          },
+          "morph_patch": {
+            "mesh_macro_ap": 0.4391184502050649,
+            "ap_ci95": [
+              0.3321216046042509,
+              0.55903342645132
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.06800320221515709,
+              0.005712769520602964
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.0016938451674232973,
+              0.058276709055215245
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.018169677158657905,
+              0.041068659791165224
+            ],
+            "pointing": 0.36499017085973606,
+            "pooled_ap": 0.24013530687068763
+          },
+          "dino": {
+            "mesh_macro_ap": 0.4275274394225612,
+            "ap_ci95": [
+              0.32551543121583515,
+              0.5419748669815874
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.07455360872767193,
+              -0.007415803053428026
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.01254158122517945,
+              0.04372283910748287
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.0,
+              0.0
+            ],
+            "pointing": 0.36168569755526275,
+            "pooled_ap": 0.23723019444265472
+          }
+        }
+      },
+      "unsupported_span": {
+        "positive_meshes": 49,
+        "meshes": 62,
+        "bootstrap_clusters": 41,
+        "mixed_views": 257,
+        "visible_positive_views": 261,
+        "audit_positive_views": 927,
+        "foreground_tokens": 52341,
+        "positive_tokens": 2402,
+        "pooled_prevalence": 0.04589136623297224,
+        "mean_view_prevalence": 0.2527268737859119,
+        "random_ranking_macro_ap": 0.33806171494220444,
+        "models": {
+          "position": {
+            "mesh_macro_ap": 0.3419532946248552,
+            "ap_ci95": [
+              0.27617154118490184,
+              0.4099057460933569
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.1697676410977244,
+              -0.09004043489361323
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.14833071889866087,
+              -0.048242651436792905
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.20303038977912138,
+              -0.0977459542319801
+            ],
+            "pointing": 0.2252996436669906,
+            "pooled_ap": 0.04952928004917867
+          },
+          "pixels_edges": {
+            "mesh_macro_ap": 0.47074541932606667,
+            "ap_ci95": [
+              0.4029203271581266,
+              0.5433515348808411
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.01795175437353286,
+              0.07622488345627916
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.0730882963170021,
+              0.02598778909027154
+            ],
+            "pointing": 0.4344428247489472,
+            "pooled_ap": 0.11158585623868618
+          },
+          "untrained": {
+            "mesh_macro_ap": 0.440681159339614,
+            "ap_ci95": [
+              0.3745098247189025,
+              0.5080319939542425
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.0704800641432104,
+              0.007952450255351982
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.024709976502696195,
+              0.020023754727646177
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.11379806865414115,
+              0.005286261090022999
+            ],
+            "pointing": 0.37948655652737284,
+            "pooled_ap": 0.09982829068887089
+          },
+          "orbit": {
+            "mesh_macro_ap": 0.4417867163112961,
+            "ap_ci95": [
+              0.3811006946381031,
+              0.5064229429691034
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.07622488345627916,
+              0.017951754373532837
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.11625954154917727,
+              0.014017228414490572
+            ],
+            "pointing": 0.3738986070618723,
+            "pooled_ap": 0.11278351782440384
+          },
+          "morph_patch": {
+            "mesh_macro_ap": 0.44071616160486515,
+            "ap_ci95": [
+              0.37009759092925015,
+              0.5114753380928353
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.09397223256237619,
+              0.04753915795893369
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.03737930893335995,
+              0.04435129194775515
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.13583413030535063,
+              0.04127507338501376
+            ],
+            "pointing": 0.3556203433754454,
+            "pooled_ap": 0.11139128322127612
+          },
+          "dino": {
+            "mesh_macro_ap": 0.4914570765224484,
+            "ap_ci95": [
+              0.42954421170849344,
+              0.5520702054360387
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.025987789090271544,
+              0.07308829631700209
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.014017228414490579,
+              0.11625954154917723
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.0,
+              0.0
+            ],
+            "pointing": 0.41830255911888564,
+            "pooled_ap": 0.14075652119581683
+          }
+        }
+      }
+    },
+    "held_out_figures": {
+      "thin_wall": {
+        "positive_meshes": 9,
+        "meshes": 11,
+        "bootstrap_clusters": 8,
+        "mixed_views": 141,
+        "visible_positive_views": 141,
+        "audit_positive_views": 204,
+        "foreground_tokens": 6394,
+        "positive_tokens": 553,
+        "pooled_prevalence": 0.08648733187363153,
+        "mean_view_prevalence": 0.15050293263030184,
+        "random_ranking_macro_ap": 0.2681080555499632,
+        "models": {
+          "position": {
+            "mesh_macro_ap": 0.1860293822763933,
+            "ap_ci95": [
+              0.11926028611677832,
+              0.2479533301723104
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.12897595611427384,
+              -0.01079544900313289
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.12143268994441957,
+              -0.057227752061924694
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.0799234108093966,
+              -0.007896215043127739
+            ],
+            "pointing": 0.04034391534391534,
+            "pooled_ap": 0.07680211792970579
+          },
+          "pixels_edges": {
+            "mesh_macro_ap": 0.25838583347585486,
+            "ap_ci95": [
+              0.1551676340344935,
+              0.3464304619598546
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.07336197708105752,
+              0.038665302792365096
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.027888510028841955,
+              0.07023652509830142
+            ],
+            "pointing": 0.20721396156178767,
+            "pooled_ap": 0.12671787348126032
+          },
+          "untrained": {
+            "mesh_macro_ap": 0.25191896824786436,
+            "ap_ci95": [
+              0.1739102862849386,
+              0.33110427045351104
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.05535568065194562,
+              0.04399740696267624
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.06373152325437205,
+              0.01093442871092011
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.019125283611207213,
+              0.06587590887613988
+            ],
+            "pointing": 0.13724982746721878,
+            "pooled_ap": 0.08076390290601253
+          },
+          "orbit": {
+            "mesh_macro_ap": 0.27409159235375946,
+            "ap_ci95": [
+              0.21323201626231256,
+              0.34680839382206463
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.0386653027923651,
+              0.07336197708105745
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.0038800193158346936,
+              0.08696295523535444
+            ],
+            "pointing": 0.15402785620176926,
+            "pooled_ap": 0.08243863706225549
+          },
+          "morph_patch": {
+            "mesh_macro_ap": 0.27007652248078073,
+            "ap_ci95": [
+              0.19238093279863736,
+              0.334980256634418
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.061631021863131866,
+              0.11535877700547288
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.05019814362289467,
+              0.04870274349279065
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.011234589021895256,
+              0.10339899348408371
+            ],
+            "pointing": 0.1592137733442081,
+            "pooled_ap": 0.08009950078305068
+          },
+          "dino": {
+            "mesh_macro_ap": 0.23271538805845227,
+            "ap_ci95": [
+              0.1498140875072037,
+              0.3054009947349812
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.07023652509830146,
+              0.027888510028841938
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.08696295523535447,
+              -0.0038800193158347544
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.0,
+              0.0
+            ],
+            "pointing": 0.13941432963172093,
+            "pooled_ap": 0.07792733827209333
+          }
+        }
+      },
+      "unsupported_span": {
+        "positive_meshes": 9,
+        "meshes": 11,
+        "bootstrap_clusters": 8,
+        "mixed_views": 65,
+        "visible_positive_views": 65,
+        "audit_positive_views": 198,
+        "foreground_tokens": 6394,
+        "positive_tokens": 296,
+        "pooled_prevalence": 0.04629340006255865,
+        "mean_view_prevalence": 0.17939211033343017,
+        "random_ranking_macro_ap": 0.28140113059413263,
+        "models": {
+          "position": {
+            "mesh_macro_ap": 0.23284873630410344,
+            "ap_ci95": [
+              0.16975936433421732,
+              0.3074975161170881
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.1673255380957183,
+              -0.04558575099369146
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.20939301957217535,
+              -0.11199121267114893
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.21554612860329275,
+              -0.03839714356589483
+            ],
+            "pointing": 0.11552028218694886,
+            "pooled_ap": 0.04194242360140284
+          },
+          "pixels_edges": {
+            "mesh_macro_ap": 0.3436772721769987,
+            "ap_ci95": [
+              0.28851438627758,
+              0.4178293501417338
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.12158402196030904,
+              0.011165961242994987
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.08299830954182916,
+              0.07411781448187311
+            ],
+            "pointing": 0.16596119929453262,
+            "pooled_ap": 0.07308944616128495
+          },
+          "untrained": {
+            "mesh_macro_ap": 0.3811746064297192,
+            "ap_ci95": [
+              0.316828140869256,
+              0.46223008566145724
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.014408395802042569,
+              0.09387367474457066
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.04748839384331157,
+              0.021085834773541118
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.05332911820958836,
+              0.09997862189177684
+            ],
+            "pointing": 0.23897707231040563,
+            "pooled_ap": 0.08605795999034457
+          },
+          "orbit": {
+            "mesh_macro_ap": 0.389539423712501,
+            "ap_ci95": [
+              0.30622610215997154,
+              0.5038178844473694
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.011165961242995013,
+              0.12158402196030904
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              0.0,
+              0.0
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.0548638868192312,
+              0.13097580002455633
+            ],
+            "pointing": 0.29188712522045857,
+            "pooled_ap": 0.07475227826050006
+          },
+          "morph_patch": {
+            "mesh_macro_ap": 0.413247672664854,
+            "ap_ci95": [
+              0.3433610092346121,
+              0.5099402870868336
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              0.007653563807341619,
+              0.1501948197836746
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.028607343614312896,
+              0.06366592251216602
+            ],
+            "paired_ap_minus_dino_ci95": [
+              -0.020203785082132462,
+              0.152876388998699
+            ],
+            "pointing": 0.30374779541446206,
+            "pooled_ap": 0.07807621496358777
+          },
+          "dino": {
+            "mesh_macro_ap": 0.3586300904528615,
+            "ap_ci95": [
+              0.2631702596624462,
+              0.43154227778230925
+            ],
+            "paired_ap_minus_pixels_ci95": [
+              -0.07411781448187316,
+              0.08299830954182913
+            ],
+            "paired_ap_minus_orbit_ci95": [
+              -0.13097580002455636,
+              0.0548638868192312
+            ],
+            "paired_ap_minus_dino_ci95": [
+              0.0,
+              0.0
+            ],
+            "pointing": 0.363668430335097,
+            "pooled_ap": 0.12925463336720805
+          }
+        }
+      }
+    }
+  },
+  "by_mesh": {
+    "common3d_alligator.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "common3d_beetle.obj": {
+      "thin_wall": {
+        "mixed_views": 14,
+        "audit_positive_views": 24,
+        "visible_positive_views": 14,
+        "chance": 0.06319881535922112,
+        "random_ap": 0.17223257192519387,
+        "ap": {
+          "position": 0.15812527441721527,
+          "pixels_edges": 0.18965375844820956,
+          "untrained": 0.2656641409059634,
+          "orbit": 0.18748456131885236,
+          "morph_patch": 0.194533303249964,
+          "dino": 0.12726223688033583
+        },
+        "pointing": {
+          "position": 0.07142857142857142,
+          "pixels_edges": 0.14285714285714285,
+          "untrained": 0.14285714285714285,
+          "orbit": 0.07142857142857142,
+          "morph_patch": 0.07142857142857142,
+          "dino": 0.07142857142857142
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 9,
+        "audit_positive_views": 18,
+        "visible_positive_views": 9,
+        "chance": 0.1427052918796985,
+        "random_ap": 0.25185746817521637,
+        "ap": {
+          "position": 0.15356190851741322,
+          "pixels_edges": 0.19894799439206493,
+          "untrained": 0.29788937212217365,
+          "orbit": 0.2258028371170979,
+          "morph_patch": 0.3219496164978621,
+          "dino": 0.2233794743111505
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.1111111111111111,
+          "untrained": 0.1111111111111111,
+          "orbit": 0.1111111111111111,
+          "morph_patch": 0.2222222222222222,
+          "dino": 0.2222222222222222
+        }
+      }
+    },
+    "common3d_cheburashka.obj": {
+      "thin_wall": {
+        "mixed_views": 15,
+        "audit_positive_views": 24,
+        "visible_positive_views": 15,
+        "chance": 0.048155608869880955,
+        "random_ap": 0.1524023233771028,
+        "ap": {
+          "position": 0.08250989809845367,
+          "pixels_edges": 0.19168674353968468,
+          "untrained": 0.11858866901187813,
+          "orbit": 0.18483425566400563,
+          "morph_patch": 0.1009896453162707,
+          "dino": 0.07851505193467438
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.2,
+          "untrained": 0.0,
+          "orbit": 0.13333333333333333,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 9,
+        "audit_positive_views": 24,
+        "visible_positive_views": 9,
+        "chance": 0.23351577001404555,
+        "random_ap": 0.32954027600600894,
+        "ap": {
+          "position": 0.3015277937682063,
+          "pixels_edges": 0.3733300234365222,
+          "untrained": 0.48358896643806365,
+          "orbit": 0.47731482559787825,
+          "morph_patch": 0.41330088317983804,
+          "dino": 0.40541597415846214
+        },
+        "pointing": {
+          "position": 0.1111111111111111,
+          "pixels_edges": 0.1111111111111111,
+          "untrained": 0.1111111111111111,
+          "orbit": 0.4444444444444444,
+          "morph_patch": 0.2222222222222222,
+          "dino": 0.2222222222222222
+        }
+      }
+    },
+    "common3d_cow.obj": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.3597524007372974,
+        "random_ap": 0.45122699979218295,
+        "ap": {
+          "position": 0.32197570325748553,
+          "pixels_edges": 0.478896526440402,
+          "untrained": 0.4822093612983043,
+          "orbit": 0.49236462698043254,
+          "morph_patch": 0.38636644895714206,
+          "dino": 0.3895816897387438
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.4166666666666667,
+          "untrained": 0.5416666666666666,
+          "orbit": 0.4583333333333333,
+          "morph_patch": 0.16666666666666666,
+          "dino": 0.3333333333333333
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.3361789753979907,
+        "random_ap": 0.4250563809797212,
+        "ap": {
+          "position": 0.37641510784618454,
+          "pixels_edges": 0.5724474640840702,
+          "untrained": 0.5461615116949053,
+          "orbit": 0.5876442608058018,
+          "morph_patch": 0.5241717109962225,
+          "dino": 0.46780195906998134
+        },
+        "pointing": {
+          "position": 0.42857142857142855,
+          "pixels_edges": 0.42857142857142855,
+          "untrained": 0.42857142857142855,
+          "orbit": 0.5714285714285714,
+          "morph_patch": 0.5714285714285714,
+          "dino": 0.42857142857142855
+        }
+      }
+    },
+    "common3d_fandisk.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 18,
+        "visible_positive_views": 6,
+        "chance": 0.5145276349533524,
+        "random_ap": 0.5679836669702824,
+        "ap": {
+          "position": 0.4896283644537516,
+          "pixels_edges": 0.6599542974010663,
+          "untrained": 0.6397990451042385,
+          "orbit": 0.6790046568176856,
+          "morph_patch": 0.6501410529872985,
+          "dino": 0.7369300603526324
+        },
+        "pointing": {
+          "position": 0.16666666666666666,
+          "pixels_edges": 0.5,
+          "untrained": 0.6666666666666666,
+          "orbit": 0.6666666666666666,
+          "morph_patch": 0.5,
+          "dino": 0.6666666666666666
+        }
+      }
+    },
+    "common3d_homer.obj": {
+      "thin_wall": {
+        "mixed_views": 11,
+        "audit_positive_views": 24,
+        "visible_positive_views": 11,
+        "chance": 0.11300063572790847,
+        "random_ap": 0.28723571167781187,
+        "ap": {
+          "position": 0.20043999986791752,
+          "pixels_edges": 0.23429556554556552,
+          "untrained": 0.21122782446311855,
+          "orbit": 0.28497949419002044,
+          "morph_patch": 0.3244457562639381,
+          "dino": 0.1914497640986669
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.09090909090909091,
+          "untrained": 0.0,
+          "orbit": 0.09090909090909091,
+          "morph_patch": 0.2727272727272727,
+          "dino": 0.09090909090909091
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.2607323232323232,
+        "random_ap": 0.3791926468093174,
+        "ap": {
+          "position": 0.3084643339278889,
+          "pixels_edges": 0.3767007998612325,
+          "untrained": 0.4939650444584655,
+          "orbit": 0.6137751061681982,
+          "morph_patch": 0.6744880051865346,
+          "dino": 0.3868448544024201
+        },
+        "pointing": {
+          "position": 0.25,
+          "pixels_edges": 0.125,
+          "untrained": 0.5,
+          "orbit": 0.75,
+          "morph_patch": 0.875,
+          "dino": 0.25
+        }
+      }
+    },
+    "common3d_spot.obj": {
+      "thin_wall": {
+        "mixed_views": 3,
+        "audit_positive_views": 12,
+        "visible_positive_views": 3,
+        "chance": 0.06796906796906797,
+        "random_ap": 0.22368426546001421,
+        "ap": {
+          "position": 0.0846153846153846,
+          "pixels_edges": 0.08952991452991453,
+          "untrained": 0.10251322751322751,
+          "orbit": 0.2253968253968254,
+          "morph_patch": 0.38446969696969696,
+          "dino": 0.1619047619047619
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.3333333333333333,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.1653149240465417,
+        "random_ap": 0.26302539745149855,
+        "ap": {
+          "position": 0.29712564431176536,
+          "pixels_edges": 0.2923201222645681,
+          "untrained": 0.41318049313005484,
+          "orbit": 0.4201887379368997,
+          "morph_patch": 0.47261865480204446,
+          "dino": 0.47590950129281406
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.0,
+          "untrained": 0.375,
+          "orbit": 0.375,
+          "morph_patch": 0.375,
+          "dino": 0.625
+        }
+      }
+    },
+    "common3d_suzanne.obj": {
+      "thin_wall": {
+        "mixed_views": 23,
+        "audit_positive_views": 24,
+        "visible_positive_views": 23,
+        "chance": 0.19268864943922154,
+        "random_ap": 0.29754835642474,
+        "ap": {
+          "position": 0.20587483362621128,
+          "pixels_edges": 0.3707946645078693,
+          "untrained": 0.29520874118372886,
+          "orbit": 0.27230447018975845,
+          "morph_patch": 0.26563346461945164,
+          "dino": 0.3103985228765107
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.34782608695652173,
+          "untrained": 0.21739130434782608,
+          "orbit": 0.17391304347826086,
+          "morph_patch": 0.13043478260869565,
+          "dino": 0.21739130434782608
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.14623466810966812,
+        "random_ap": 0.2586880419261326,
+        "ap": {
+          "position": 0.16184616804552765,
+          "pixels_edges": 0.3679797596969051,
+          "untrained": 0.3655601868670051,
+          "orbit": 0.33099931463296184,
+          "morph_patch": 0.4115490888575436,
+          "dino": 0.4546278561780044
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.375,
+          "untrained": 0.125,
+          "orbit": 0.125,
+          "morph_patch": 0.125,
+          "dino": 0.625
+        }
+      }
+    },
+    "common3d_teapot.obj": {
+      "thin_wall": {
+        "mixed_views": 22,
+        "audit_positive_views": 24,
+        "visible_positive_views": 22,
+        "chance": 0.15731276730903843,
+        "random_ap": 0.28205365896089307,
+        "ap": {
+          "position": 0.20711178890051263,
+          "pixels_edges": 0.29280597311924655,
+          "untrained": 0.28189693886696304,
+          "orbit": 0.282964998526467,
+          "morph_patch": 0.1888903268170514,
+          "dino": 0.3953303546451957
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.13636363636363635,
+          "untrained": 0.09090909090909091,
+          "orbit": 0.13636363636363635,
+          "morph_patch": 0.045454545454545456,
+          "dino": 0.3181818181818182
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 24,
+        "visible_positive_views": 4,
+        "chance": 0.22736378205128205,
+        "random_ap": 0.31161765724988105,
+        "ap": {
+          "position": 0.2256048348777419,
+          "pixels_edges": 0.35839230500392705,
+          "untrained": 0.45773572937034473,
+          "orbit": 0.44959501800534407,
+          "morph_patch": 0.4420934464735175,
+          "dino": 0.42621925345058825
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.25,
+          "untrained": 0.5,
+          "orbit": 0.5,
+          "morph_patch": 0.5,
+          "dino": 0.0
+        }
+      }
+    },
+    "common3d_woody.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "cura_artillery_hornet.stl": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.6363133285215085,
+        "random_ap": 0.6656209533806098,
+        "ap": {
+          "position": 0.7463979849925187,
+          "pixels_edges": 0.845935238831483,
+          "untrained": 0.6770104146666521,
+          "orbit": 0.685070124543855,
+          "morph_patch": 0.6483099102823137,
+          "dino": 0.660237848427197
+        },
+        "pointing": {
+          "position": 0.7916666666666666,
+          "pixels_edges": 0.9166666666666666,
+          "untrained": 0.5416666666666666,
+          "orbit": 0.7916666666666666,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.6666666666666666
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.6136395199699368,
+        "random_ap": 0.6491859392159558,
+        "ap": {
+          "position": 0.7640249406247499,
+          "pixels_edges": 0.8706004582673463,
+          "untrained": 0.7652197590092448,
+          "orbit": 0.7709773090526331,
+          "morph_patch": 0.7917031220254234,
+          "dino": 0.8759380912747452
+        },
+        "pointing": {
+          "position": 0.625,
+          "pixels_edges": 0.875,
+          "untrained": 0.875,
+          "orbit": 0.875,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      }
+    },
+    "cura_biqu_bx_plate.stl": {
+      "thin_wall": {
+        "mixed_views": 23,
+        "audit_positive_views": 24,
+        "visible_positive_views": 23,
+        "chance": 0.4779075428612152,
+        "random_ap": 0.5351444953909822,
+        "ap": {
+          "position": 0.6140248393784595,
+          "pixels_edges": 0.6181025341703765,
+          "untrained": 0.5456352222818756,
+          "orbit": 0.5522371734183268,
+          "morph_patch": 0.5592828852615047,
+          "dino": 0.499997153572616
+        },
+        "pointing": {
+          "position": 0.5217391304347826,
+          "pixels_edges": 0.6086956521739131,
+          "untrained": 0.5217391304347826,
+          "orbit": 0.43478260869565216,
+          "morph_patch": 0.43478260869565216,
+          "dino": 0.34782608695652173
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 3,
+        "audit_positive_views": 15,
+        "visible_positive_views": 3,
+        "chance": 0.1638888888888889,
+        "random_ap": 0.24536750374398064,
+        "ap": {
+          "position": 0.23251979849304136,
+          "pixels_edges": 0.3220845389437827,
+          "untrained": 0.27139956163500667,
+          "orbit": 0.2978412099611672,
+          "morph_patch": 0.24244374131147728,
+          "dino": 0.29838577389210097
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.3333333333333333,
+          "untrained": 0.6666666666666666,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.3333333333333333
+        }
+      }
+    },
+    "cura_biqu_sss.stl": {
+      "thin_wall": {
+        "mixed_views": 21,
+        "audit_positive_views": 24,
+        "visible_positive_views": 21,
+        "chance": 0.2662755680270149,
+        "random_ap": 0.34912496716646724,
+        "ap": {
+          "position": 0.34404152547694655,
+          "pixels_edges": 0.3357113617068014,
+          "untrained": 0.3082772978335608,
+          "orbit": 0.3571643356128121,
+          "morph_patch": 0.35542419452477336,
+          "dino": 0.37921748880930045
+        },
+        "pointing": {
+          "position": 0.23809523809523808,
+          "pixels_edges": 0.3333333333333333,
+          "untrained": 0.14285714285714285,
+          "orbit": 0.23809523809523808,
+          "morph_patch": 0.14285714285714285,
+          "dino": 0.42857142857142855
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 3,
+        "audit_positive_views": 12,
+        "visible_positive_views": 3,
+        "chance": 0.12322472848788639,
+        "random_ap": 0.22252927542724285,
+        "ap": {
+          "position": 0.28111921651153854,
+          "pixels_edges": 0.7244943957115009,
+          "untrained": 0.3177516990674885,
+          "orbit": 0.30908464342674874,
+          "morph_patch": 0.4290643527712494,
+          "dino": 0.5265129566463468
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.6666666666666666,
+          "untrained": 0.3333333333333333,
+          "orbit": 0.0,
+          "morph_patch": 0.3333333333333333,
+          "dino": 0.3333333333333333
+        }
+      }
+    },
+    "cura_creality_ender3max.stl": {
+      "thin_wall": {
+        "mixed_views": 1,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.8970588235294118,
+        "random_ap": 0.9029035136145971,
+        "ap": {
+          "position": 0.9836408682698202,
+          "pixels_edges": 0.9968221267642675,
+          "untrained": 0.9997355896351137,
+          "orbit": 0.97218771937626,
+          "morph_patch": 1.0,
+          "dino": 0.9050816417193116
+        },
+        "pointing": {
+          "position": 1.0,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 1.0,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 12,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "cura_dagoma_pro430.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.17766191842590695,
+        "random_ap": 0.28789348803778614,
+        "ap": {
+          "position": 0.1566468705277482,
+          "pixels_edges": 0.8069196428571428,
+          "untrained": 0.6575220140757225,
+          "orbit": 0.6166737808430355,
+          "morph_patch": 0.595971558634602,
+          "dino": 0.1732857247153456
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 0.5,
+          "morph_patch": 1.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "cura_dagoma_sigma_pro.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 3,
+        "audit_positive_views": 18,
+        "visible_positive_views": 3,
+        "chance": 0.5383877995642702,
+        "random_ap": 0.5887294831813851,
+        "ap": {
+          "position": 0.5600733717148637,
+          "pixels_edges": 0.6161798665834867,
+          "untrained": 0.6039868725843928,
+          "orbit": 0.5631157732960452,
+          "morph_patch": 0.629888140739912,
+          "dino": 0.8229983887413015
+        },
+        "pointing": {
+          "position": 0.6666666666666666,
+          "pixels_edges": 0.6666666666666666,
+          "untrained": 0.6666666666666666,
+          "orbit": 0.6666666666666666,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.6666666666666666
+        }
+      }
+    },
+    "cura_deltacomb_dc20.stl": {
+      "thin_wall": {
+        "mixed_views": 10,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.8984705811429949,
+        "random_ap": 0.912457890214703,
+        "ap": {
+          "position": 0.9159416412208715,
+          "pixels_edges": 0.9665147315139959,
+          "untrained": 0.939521720531553,
+          "orbit": 0.8595563047112824,
+          "morph_patch": 0.9285948172068537,
+          "dino": 0.9206214506816627
+        },
+        "pointing": {
+          "position": 0.8,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 0.8,
+          "morph_patch": 1.0,
+          "dino": 0.9
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.5139867413720148,
+        "random_ap": 0.5730380030477528,
+        "ap": {
+          "position": 0.5819853232167217,
+          "pixels_edges": 0.5791586941371614,
+          "untrained": 0.601835378006154,
+          "orbit": 0.5991975134858329,
+          "morph_patch": 0.5671153774029373,
+          "dino": 0.4450703823995739
+        },
+        "pointing": {
+          "position": 0.5714285714285714,
+          "pixels_edges": 0.5714285714285714,
+          "untrained": 0.5714285714285714,
+          "orbit": 0.5714285714285714,
+          "morph_patch": 0.5714285714285714,
+          "dino": 0.0
+        }
+      }
+    },
+    "cura_deltacomb_dc30.stl": {
+      "thin_wall": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.9389831459191215,
+        "random_ap": 0.9486842932365114,
+        "ap": {
+          "position": 0.9267319357895674,
+          "pixels_edges": 0.9842622806999832,
+          "untrained": 0.9614838732930127,
+          "orbit": 0.9010409721639786,
+          "morph_patch": 0.9629781726663219,
+          "dino": 0.9417703062747006
+        },
+        "pointing": {
+          "position": 0.75,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 0.75,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 24,
+        "visible_positive_views": 6,
+        "chance": 0.5929188501556922,
+        "random_ap": 0.6321601141501221,
+        "ap": {
+          "position": 0.6650389453710989,
+          "pixels_edges": 0.6531068984933441,
+          "untrained": 0.6895130287512217,
+          "orbit": 0.7014022705507877,
+          "morph_patch": 0.7204900684452165,
+          "dino": 0.504692121415381
+        },
+        "pointing": {
+          "position": 0.6666666666666666,
+          "pixels_edges": 0.6666666666666666,
+          "untrained": 0.6666666666666666,
+          "orbit": 0.6666666666666666,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.0
+        }
+      }
+    },
+    "cura_eryone_er20_plateform.stl": {
+      "thin_wall": {
+        "mixed_views": 1,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.9761904761904762,
+        "random_ap": 0.978122382582258,
+        "ap": {
+          "position": 0.9949138337511487,
+          "pixels_edges": 0.9956106978626469,
+          "untrained": 0.9949138337511487,
+          "orbit": 0.931055053496382,
+          "morph_patch": 0.9926951802143459,
+          "dino": 0.9975892489426099
+        },
+        "pointing": {
+          "position": 1.0,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 1.0,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 12,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "cura_flashforge_dreamernx.obj": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.5442907303932679,
+        "random_ap": 0.5905500191729441,
+        "ap": {
+          "position": 0.575949607322536,
+          "pixels_edges": 0.8398758147331665,
+          "untrained": 0.6365012442029558,
+          "orbit": 0.6401070673624386,
+          "morph_patch": 0.5992988592854483,
+          "dino": 0.6139298778175186
+        },
+        "pointing": {
+          "position": 0.4166666666666667,
+          "pixels_edges": 0.9166666666666666,
+          "untrained": 0.8333333333333334,
+          "orbit": 0.6666666666666666,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.6666666666666666
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.44657803436873206,
+        "random_ap": 0.5137270496812261,
+        "ap": {
+          "position": 0.4509039344400685,
+          "pixels_edges": 0.7267289808972947,
+          "untrained": 0.612967527533486,
+          "orbit": 0.6159158370236846,
+          "morph_patch": 0.587977099514131,
+          "dino": 0.6835815775552498
+        },
+        "pointing": {
+          "position": 0.5,
+          "pixels_edges": 0.75,
+          "untrained": 0.75,
+          "orbit": 0.75,
+          "morph_patch": 0.75,
+          "dino": 0.75
+        }
+      }
+    },
+    "cura_hellbot_hidra.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 6,
+        "visible_positive_views": 2,
+        "chance": 0.07179487179487179,
+        "random_ap": 0.19165319553721555,
+        "ap": {
+          "position": 0.07223744723744724,
+          "pixels_edges": 0.2395690834473324,
+          "untrained": 0.2802266854592436,
+          "orbit": 0.258578431372549,
+          "morph_patch": 0.6032945736434109,
+          "dino": 0.09242155777039499
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.5,
+          "dino": 0.0
+        }
+      }
+    },
+    "cura_hellbot_hidra_plus.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 1,
+        "audit_positive_views": 6,
+        "visible_positive_views": 1,
+        "chance": 0.043478260869565216,
+        "random_ap": 0.11610349701612974,
+        "ap": {
+          "position": 0.03525264394829612,
+          "pixels_edges": 0.03393425238600212,
+          "untrained": 0.10263157894736842,
+          "orbit": 0.5,
+          "morph_patch": 1.0,
+          "dino": 0.04145299145299146
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 1.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "prusa_test_a.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "prusa_test_a_upsidedown.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 6,
+        "visible_positive_views": 2,
+        "chance": 0.14125,
+        "random_ap": 0.24349859903735452,
+        "ap": {
+          "position": 0.16444923884672893,
+          "pixels_edges": 0.3602161319073084,
+          "untrained": 0.2397311821983207,
+          "orbit": 0.18406246531246534,
+          "morph_patch": 0.14132268311389895,
+          "dino": 0.2387364828154302
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.5,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "prusa_test_cube_with_concave_hole.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.10413165266106442,
+        "random_ap": 0.17374606615623645,
+        "ap": {
+          "position": 0.3762368220689374,
+          "pixels_edges": 0.33671204499155205,
+          "untrained": 0.21653451557794323,
+          "orbit": 0.2568219417666415,
+          "morph_patch": 0.12804769141310118,
+          "dino": 0.26018698993232275
+        },
+        "pointing": {
+          "position": 0.25,
+          "pixels_edges": 0.5,
+          "untrained": 0.25,
+          "orbit": 0.25,
+          "morph_patch": 0.0,
+          "dino": 0.25
+        }
+      }
+    },
+    "prusa_test_cube_with_concave_hole_enlarged.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.06466026557795189,
+        "random_ap": 0.13470309694478066,
+        "ap": {
+          "position": 0.21158099414733963,
+          "pixels_edges": 0.49266520013802617,
+          "untrained": 0.19164637291073353,
+          "orbit": 0.21857229823747681,
+          "morph_patch": 0.165241060288184,
+          "dino": 0.5693055555555555
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.5,
+          "untrained": 0.0,
+          "orbit": 0.25,
+          "morph_patch": 0.0,
+          "dino": 0.5
+        }
+      }
+    },
+    "prusa_test_cube_with_concave_hole_enlarged_standing.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 18,
+        "visible_positive_views": 6,
+        "chance": 0.09840470514094801,
+        "random_ap": 0.16520713964380104,
+        "ap": {
+          "position": 0.3621241692143819,
+          "pixels_edges": 0.36989406652639945,
+          "untrained": 0.29000638209840507,
+          "orbit": 0.2236510167267565,
+          "morph_patch": 0.2346574546015371,
+          "dino": 0.7293617721862011
+        },
+        "pointing": {
+          "position": 0.3333333333333333,
+          "pixels_edges": 0.3333333333333333,
+          "untrained": 0.16666666666666666,
+          "orbit": 0.16666666666666666,
+          "morph_patch": 0.0,
+          "dino": 0.8333333333333334
+        }
+      }
+    },
+    "prusa_test_ipadstand.obj": {
+      "thin_wall": {
+        "mixed_views": 9,
+        "audit_positive_views": 24,
+        "visible_positive_views": 9,
+        "chance": 0.09312744421440074,
+        "random_ap": 0.2469776504265703,
+        "ap": {
+          "position": 0.10915982137344366,
+          "pixels_edges": 0.4176406926406926,
+          "untrained": 0.2617318358864253,
+          "orbit": 0.19606695549932263,
+          "morph_patch": 0.19916287416287415,
+          "dino": 0.21512365630012686
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.2222222222222222,
+          "untrained": 0.1111111111111111,
+          "orbit": 0.1111111111111111,
+          "morph_patch": 0.1111111111111111,
+          "dino": 0.1111111111111111
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 6,
+        "visible_positive_views": 2,
+        "chance": 0.5208333333333334,
+        "random_ap": 0.6020497321417277,
+        "ap": {
+          "position": 0.47053300734129244,
+          "pixels_edges": 0.7766369047619047,
+          "untrained": 0.8564636752136752,
+          "orbit": 0.645672268907563,
+          "morph_patch": 0.7565344622697563,
+          "dino": 0.7476851442331318
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 1.0,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      }
+    },
+    "prusa_test_overhang.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 12,
+        "visible_positive_views": 2,
+        "chance": 0.5911392405063292,
+        "random_ap": 0.6251904593525225,
+        "ap": {
+          "position": 0.8615696536294766,
+          "pixels_edges": 0.7025807170587561,
+          "untrained": 0.7260483997733196,
+          "orbit": 0.6449688888292067,
+          "morph_patch": 0.7143449683389445,
+          "dino": 0.6809065561535252
+        },
+        "pointing": {
+          "position": 1.0,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 1.0,
+          "morph_patch": 0.5,
+          "dino": 1.0
+        }
+      }
+    },
+    "prusa_test_sloping_hole.obj": {
+      "thin_wall": {
+        "mixed_views": 22,
+        "audit_positive_views": 24,
+        "visible_positive_views": 22,
+        "chance": 0.07385780126977991,
+        "random_ap": 0.15485820162379837,
+        "ap": {
+          "position": 0.5122100647608993,
+          "pixels_edges": 0.30194491968594966,
+          "untrained": 0.17314875208927114,
+          "orbit": 0.15712634066416908,
+          "morph_patch": 0.15878299087116077,
+          "dino": 0.22994354304133457
+        },
+        "pointing": {
+          "position": 0.3181818181818182,
+          "pixels_edges": 0.13636363636363635,
+          "untrained": 0.045454545454545456,
+          "orbit": 0.045454545454545456,
+          "morph_patch": 0.09090909090909091,
+          "dino": 0.18181818181818182
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "prusa_test_two_hollow_squares.obj": {
+      "thin_wall": {
+        "mixed_views": 2,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.8875,
+        "random_ap": 0.9135545005039052,
+        "ap": {
+          "position": 0.847511967750063,
+          "pixels_edges": 0.9280675233056186,
+          "untrained": 0.9080939783320736,
+          "orbit": 0.8058453010833964,
+          "morph_patch": 0.9542579994960948,
+          "dino": 0.9691389518770472
+        },
+        "pointing": {
+          "position": 0.5,
+          "pixels_edges": 1.0,
+          "untrained": 1.0,
+          "orbit": 0.5,
+          "morph_patch": 1.0,
+          "dino": 1.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "prusa_test_u_overhang.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.2967479674796748,
+        "random_ap": 0.34030336330260647,
+        "ap": {
+          "position": 0.468973634426642,
+          "pixels_edges": 0.6621499064512287,
+          "untrained": 0.3942518269262306,
+          "orbit": 0.38146930653487066,
+          "morph_patch": 0.41335884769094233,
+          "dino": 0.7675139564919955
+        },
+        "pointing": {
+          "position": 0.25,
+          "pixels_edges": 0.75,
+          "untrained": 0.5,
+          "orbit": 0.5,
+          "morph_patch": 0.5,
+          "dino": 1.0
+        }
+      }
+    },
+    "prusa_test_v.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_20mm-xyz-cube.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 12,
+        "visible_positive_views": 2,
+        "chance": 0.006756756756756757,
+        "random_ap": 0.0376878548147381,
+        "ap": {
+          "position": 0.033028455284552845,
+          "pixels_edges": 0.29545454545454547,
+          "untrained": 0.008782021782481976,
+          "orbit": 0.016194331983805668,
+          "morph_patch": 0.007882882882882882,
+          "dino": 0.6666666666666666
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.5
+        }
+      }
+    },
+    "trimesh_angle_block.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.20664906415079487,
+        "random_ap": 0.2624868266232574,
+        "ap": {
+          "position": 0.3245573491068279,
+          "pixels_edges": 0.4724980723000173,
+          "untrained": 0.3238144025770227,
+          "orbit": 0.37188830144898355,
+          "morph_patch": 0.3106045479185478,
+          "dino": 0.6475316016759705
+        },
+        "pointing": {
+          "position": 0.25,
+          "pixels_edges": 0.5,
+          "untrained": 0.25,
+          "orbit": 0.25,
+          "morph_patch": 0.25,
+          "dino": 1.0
+        }
+      }
+    },
+    "trimesh_boolean.glb": {
+      "thin_wall": {
+        "mixed_views": 12,
+        "audit_positive_views": 24,
+        "visible_positive_views": 12,
+        "chance": 0.07682133129634912,
+        "random_ap": 0.16340140098947695,
+        "ap": {
+          "position": 0.14451031724527266,
+          "pixels_edges": 0.23097451213561684,
+          "untrained": 0.2375712336536522,
+          "orbit": 0.2055366557906413,
+          "morph_patch": 0.21005351322490448,
+          "dino": 0.25667476172337717
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.16666666666666666,
+          "untrained": 0.25,
+          "orbit": 0.08333333333333333,
+          "morph_patch": 0.25,
+          "dino": 0.08333333333333333
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.2904766082569391,
+        "random_ap": 0.360431724422826,
+        "ap": {
+          "position": 0.3419520204510279,
+          "pixels_edges": 0.6324362041849039,
+          "untrained": 0.4722723689476682,
+          "orbit": 0.42631294829770217,
+          "morph_patch": 0.5414317467706053,
+          "dino": 0.5878356250327946
+        },
+        "pointing": {
+          "position": 0.25,
+          "pixels_edges": 0.75,
+          "untrained": 0.5,
+          "orbit": 0.5,
+          "morph_patch": 0.5,
+          "dino": 0.625
+        }
+      }
+    },
+    "trimesh_busted.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.08413925109096135,
+        "random_ap": 0.16566495013945076,
+        "ap": {
+          "position": 0.15683267529226289,
+          "pixels_edges": 0.16391874150914856,
+          "untrained": 0.2776563691474919,
+          "orbit": 0.35613969752625213,
+          "morph_patch": 0.3382998473333999,
+          "dino": 0.275316924960401
+        },
+        "pointing": {
+          "position": 0.14285714285714285,
+          "pixels_edges": 0.0,
+          "untrained": 0.14285714285714285,
+          "orbit": 0.2857142857142857,
+          "morph_patch": 0.14285714285714285,
+          "dino": 0.14285714285714285
+        }
+      }
+    },
+    "trimesh_cesiummilktruck.glb": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.32669486264362446,
+        "random_ap": 0.395295576973374,
+        "ap": {
+          "position": 0.3553222933689187,
+          "pixels_edges": 0.5361540120198983,
+          "untrained": 0.40912094731144744,
+          "orbit": 0.4026205845607458,
+          "morph_patch": 0.4158558076592671,
+          "dino": 0.4830162311700275
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.7083333333333334,
+          "untrained": 0.4166666666666667,
+          "orbit": 0.375,
+          "morph_patch": 0.3333333333333333,
+          "dino": 0.4583333333333333
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.37376188736355853,
+        "random_ap": 0.44094244818535744,
+        "ap": {
+          "position": 0.3575792802429917,
+          "pixels_edges": 0.5773690783256784,
+          "untrained": 0.5535964337642051,
+          "orbit": 0.6315745887097809,
+          "morph_patch": 0.6449536334523187,
+          "dino": 0.4901695526026526
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.5,
+          "untrained": 0.5,
+          "orbit": 0.625,
+          "morph_patch": 0.75,
+          "dino": 0.375
+        }
+      }
+    },
+    "trimesh_cylinder.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_duck.glb": {
+      "thin_wall": {
+        "mixed_views": 3,
+        "audit_positive_views": 24,
+        "visible_positive_views": 3,
+        "chance": 0.04782608695652174,
+        "random_ap": 0.17404482206546823,
+        "ap": {
+          "position": 0.06455026455026454,
+          "pixels_edges": 0.05730994152046783,
+          "untrained": 0.15416666666666665,
+          "orbit": 0.16666666666666666,
+          "morph_patch": 0.11008403361344539,
+          "dino": 0.1111111111111111
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.039727974591782074,
+        "random_ap": 0.12821196262719073,
+        "ap": {
+          "position": 0.11939614229530195,
+          "pixels_edges": 0.30559081312775893,
+          "untrained": 0.22811355311355316,
+          "orbit": 0.2291862899005756,
+          "morph_patch": 0.31047972495340914,
+          "dino": 0.08761248671962955
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.14285714285714285,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.14285714285714285,
+          "dino": 0.0
+        }
+      }
+    },
+    "trimesh_fandisk.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 18,
+        "visible_positive_views": 6,
+        "chance": 0.3168567449563384,
+        "random_ap": 0.39374677300605726,
+        "ap": {
+          "position": 0.253792274273372,
+          "pixels_edges": 0.5505025835971489,
+          "untrained": 0.6595928635249513,
+          "orbit": 0.5892199955383659,
+          "morph_patch": 0.633488316577832,
+          "dino": 0.4768835461096364
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.6666666666666666,
+          "untrained": 0.5,
+          "orbit": 0.6666666666666666,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.3333333333333333
+        }
+      }
+    },
+    "trimesh_featuretype.stl": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.24910186580648927,
+        "random_ap": 0.3391593877553838,
+        "ap": {
+          "position": 0.3143103045669537,
+          "pixels_edges": 0.367881829760294,
+          "untrained": 0.32697491053240596,
+          "orbit": 0.329256816009653,
+          "morph_patch": 0.37908881554688345,
+          "dino": 0.3235843081387348
+        },
+        "pointing": {
+          "position": 0.3333333333333333,
+          "pixels_edges": 0.3333333333333333,
+          "untrained": 0.2916666666666667,
+          "orbit": 0.2916666666666667,
+          "morph_patch": 0.375,
+          "dino": 0.16666666666666666
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.37398883025964047,
+        "random_ap": 0.4492048522343482,
+        "ap": {
+          "position": 0.4598021797986033,
+          "pixels_edges": 0.6266753007974567,
+          "untrained": 0.5259563965239961,
+          "orbit": 0.505268452886714,
+          "morph_patch": 0.4696346082480439,
+          "dino": 0.6857457980166217
+        },
+        "pointing": {
+          "position": 0.2857142857142857,
+          "pixels_edges": 0.7142857142857143,
+          "untrained": 0.5714285714285714,
+          "orbit": 0.42857142857142855,
+          "morph_patch": 0.2857142857142857,
+          "dino": 0.7142857142857143
+        }
+      }
+    },
+    "trimesh_fuze.obj": {
+      "thin_wall": {
+        "mixed_views": 1,
+        "audit_positive_views": 24,
+        "visible_positive_views": 1,
+        "chance": 0.03333333333333333,
+        "random_ap": 0.13316623769734637,
+        "ap": {
+          "position": 0.034482758620689655,
+          "pixels_edges": 0.034482758620689655,
+          "untrained": 0.05,
+          "orbit": 0.038461538461538464,
+          "morph_patch": 0.1111111111111111,
+          "dino": 0.125
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 5,
+        "audit_positive_views": 15,
+        "visible_positive_views": 5,
+        "chance": 0.14840664711632454,
+        "random_ap": 0.2734543951432502,
+        "ap": {
+          "position": 0.19863029785416889,
+          "pixels_edges": 0.42058536235006827,
+          "untrained": 0.548939393939394,
+          "orbit": 0.5748986101617681,
+          "morph_patch": 0.31822383498854084,
+          "dino": 0.6079170257846729
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.4,
+          "untrained": 0.6,
+          "orbit": 0.6,
+          "morph_patch": 0.2,
+          "dino": 0.6
+        }
+      }
+    },
+    "trimesh_groups.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 12,
+        "visible_positive_views": 2,
+        "chance": 0.1363031914893617,
+        "random_ap": 0.23497008550180754,
+        "ap": {
+          "position": 0.1732116080800291,
+          "pixels_edges": 0.2305735930735931,
+          "untrained": 0.33095238095238094,
+          "orbit": 0.37481962481962483,
+          "morph_patch": 0.25060331825037707,
+          "dino": 0.2743551587301587
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "trimesh_ico4.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.06578947368421052,
+        "random_ap": 0.1414600436175291,
+        "ap": {
+          "position": 0.07797142798681787,
+          "pixels_edges": 0.12572990640659812,
+          "untrained": 0.27441019181565396,
+          "orbit": 0.20310681346312706,
+          "morph_patch": 0.18025200756293192,
+          "dino": 0.28522548851768353
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "trimesh_ico4uv.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 7,
+        "audit_positive_views": 24,
+        "visible_positive_views": 7,
+        "chance": 0.06578947368421052,
+        "random_ap": 0.1414600436175291,
+        "ap": {
+          "position": 0.07797142798681787,
+          "pixels_edges": 0.12572990640659812,
+          "untrained": 0.27441019181565396,
+          "orbit": 0.20310681346312706,
+          "morph_patch": 0.17846629327721764,
+          "dino": 0.28522548851768353
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "trimesh_idler_riser.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 24,
+        "visible_positive_views": 6,
+        "chance": 0.42941110102542107,
+        "random_ap": 0.4957881419964789,
+        "ap": {
+          "position": 0.5405723804802793,
+          "pixels_edges": 0.6468985717266676,
+          "untrained": 0.6526097050842612,
+          "orbit": 0.7455201236547868,
+          "morph_patch": 0.710462190665272,
+          "dino": 0.5341551079911778
+        },
+        "pointing": {
+          "position": 0.5,
+          "pixels_edges": 0.5,
+          "untrained": 0.5,
+          "orbit": 1.0,
+          "morph_patch": 0.6666666666666666,
+          "dino": 0.16666666666666666
+        }
+      }
+    },
+    "trimesh_monkey.glb": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.24312736943112423,
+        "random_ap": 0.33953924203557645,
+        "ap": {
+          "position": 0.2259262524142527,
+          "pixels_edges": 0.4225424794043214,
+          "untrained": 0.30543600724464964,
+          "orbit": 0.32297552030780063,
+          "morph_patch": 0.336805293738405,
+          "dino": 0.3452144939470146
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.5,
+          "untrained": 0.041666666666666664,
+          "orbit": 0.16666666666666666,
+          "morph_patch": 0.25,
+          "dino": 0.3333333333333333
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 5,
+        "audit_positive_views": 24,
+        "visible_positive_views": 5,
+        "chance": 0.10586998147973756,
+        "random_ap": 0.21175730326368375,
+        "ap": {
+          "position": 0.09412837044460257,
+          "pixels_edges": 0.3057256791501274,
+          "untrained": 0.24170327333485225,
+          "orbit": 0.27103018800844886,
+          "morph_patch": 0.33056935817805383,
+          "dino": 0.4397973137973138
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.2,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.2,
+          "dino": 0.4
+        }
+      }
+    },
+    "trimesh_multibody.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 2,
+        "audit_positive_views": 6,
+        "visible_positive_views": 2,
+        "chance": 0.225,
+        "random_ap": 0.4250336973632428,
+        "ap": {
+          "position": 0.6527777777777777,
+          "pixels_edges": 0.6666666666666667,
+          "untrained": 0.5444444444444445,
+          "orbit": 0.33531746031746035,
+          "morph_patch": 0.3055555555555555,
+          "dino": 0.4888888888888888
+        },
+        "pointing": {
+          "position": 0.5,
+          "pixels_edges": 0.5,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      }
+    },
+    "trimesh_nested.glb": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.3071460980036298,
+        "random_ap": 0.4386419254095158,
+        "ap": {
+          "position": 0.3125349648378744,
+          "pixels_edges": 0.5443727560042845,
+          "untrained": 0.500317963153641,
+          "orbit": 0.5583574664249006,
+          "morph_patch": 0.5246105038692436,
+          "dino": 0.6757502737562261
+        },
+        "pointing": {
+          "position": 0.125,
+          "pixels_edges": 0.5,
+          "untrained": 0.5,
+          "orbit": 0.625,
+          "morph_patch": 0.625,
+          "dino": 0.625
+        }
+      }
+    },
+    "trimesh_no_indices_3storybuilding.glb": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 6,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_noimg.obj": {
+      "thin_wall": {
+        "mixed_views": 1,
+        "audit_positive_views": 24,
+        "visible_positive_views": 1,
+        "chance": 0.03333333333333333,
+        "random_ap": 0.13316623769734637,
+        "ap": {
+          "position": 0.034482758620689655,
+          "pixels_edges": 0.034482758620689655,
+          "untrained": 0.05,
+          "orbit": 0.038461538461538464,
+          "morph_patch": 0.1111111111111111,
+          "dino": 0.125
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 5,
+        "audit_positive_views": 15,
+        "visible_positive_views": 5,
+        "chance": 0.14840664711632454,
+        "random_ap": 0.2734543951432502,
+        "ap": {
+          "position": 0.19863029785416889,
+          "pixels_edges": 0.42058536235006827,
+          "untrained": 0.548939393939394,
+          "orbit": 0.5748986101617681,
+          "morph_patch": 0.31822383498854084,
+          "dino": 0.6079170257846729
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.4,
+          "untrained": 0.6,
+          "orbit": 0.6,
+          "morph_patch": 0.2,
+          "dino": 0.6
+        }
+      }
+    },
+    "trimesh_not_convex.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 12,
+        "visible_positive_views": 12,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 6,
+        "audit_positive_views": 18,
+        "visible_positive_views": 6,
+        "chance": 0.29370471014492755,
+        "random_ap": 0.34369263403722067,
+        "ap": {
+          "position": 0.5694891099176651,
+          "pixels_edges": 0.6833474970902027,
+          "untrained": 0.41698267472963907,
+          "orbit": 0.37947968306345153,
+          "morph_patch": 0.40082538660921724,
+          "dino": 0.6280196425890016
+        },
+        "pointing": {
+          "position": 0.6666666666666666,
+          "pixels_edges": 1.0,
+          "untrained": 0.16666666666666666,
+          "orbit": 0.0,
+          "morph_patch": 0.16666666666666666,
+          "dino": 0.6666666666666666
+        }
+      }
+    },
+    "trimesh_octagonal_pocket.stl": {
+      "thin_wall": {
+        "mixed_views": 12,
+        "audit_positive_views": 12,
+        "visible_positive_views": 12,
+        "chance": 0.23028718966218967,
+        "random_ap": 0.377157359979837,
+        "ap": {
+          "position": 0.1940737503237503,
+          "pixels_edges": 0.3993854525104525,
+          "untrained": 0.3589831464831465,
+          "orbit": 0.279207597957598,
+          "morph_patch": 0.4182708495208496,
+          "dino": 0.42048946423946415
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.25,
+          "untrained": 0.16666666666666666,
+          "orbit": 0.0,
+          "morph_patch": 0.25,
+          "dino": 0.25
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.37092911877394635,
+        "random_ap": 0.47439000001050924,
+        "ap": {
+          "position": 0.7403529925240452,
+          "pixels_edges": 0.6540063755688755,
+          "untrained": 0.5903038929669364,
+          "orbit": 0.6096800833967911,
+          "morph_patch": 0.43192830974009466,
+          "dino": 0.5796520146520147
+        },
+        "pointing": {
+          "position": 0.75,
+          "pixels_edges": 0.75,
+          "untrained": 0.5,
+          "orbit": 0.5,
+          "morph_patch": 0.0,
+          "dino": 0.25
+        }
+      }
+    },
+    "trimesh_origin_inside.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_pins.glb": {
+      "thin_wall": {
+        "mixed_views": 2,
+        "audit_positive_views": 24,
+        "visible_positive_views": 2,
+        "chance": 0.07738095238095238,
+        "random_ap": 0.2153496823679883,
+        "ap": {
+          "position": 0.22499999999999998,
+          "pixels_edges": 0.26346153846153847,
+          "untrained": 0.1092948717948718,
+          "orbit": 0.13923076923076924,
+          "morph_patch": 0.18333333333333335,
+          "dino": 0.19605475040257647
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.0
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 18,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_plate_holes.stl": {
+      "thin_wall": {
+        "mixed_views": 5,
+        "audit_positive_views": 12,
+        "visible_positive_views": 5,
+        "chance": 0.4847222222222222,
+        "random_ap": 0.5754646780216831,
+        "ap": {
+          "position": 0.7924474907808241,
+          "pixels_edges": 0.567602348269015,
+          "untrained": 0.5594777189495327,
+          "orbit": 0.6522195366362032,
+          "morph_patch": 0.5913785859202525,
+          "dino": 0.4978809407277545
+        },
+        "pointing": {
+          "position": 0.8,
+          "pixels_edges": 0.6,
+          "untrained": 0.6,
+          "orbit": 0.6,
+          "morph_patch": 0.4,
+          "dino": 0.6
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 0,
+        "audit_positive_views": 18,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      }
+    },
+    "trimesh_rabbit.obj": {
+      "thin_wall": {
+        "mixed_views": 24,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": 0.21880775918247317,
+        "random_ap": 0.3150582071915781,
+        "ap": {
+          "position": 0.3302468296403543,
+          "pixels_edges": 0.2907629073462592,
+          "untrained": 0.3322560759432425,
+          "orbit": 0.32981791046947356,
+          "morph_patch": 0.32736105959871303,
+          "dino": 0.37900086003425115
+        },
+        "pointing": {
+          "position": 0.16666666666666666,
+          "pixels_edges": 0.16666666666666666,
+          "untrained": 0.2916666666666667,
+          "orbit": 0.2916666666666667,
+          "morph_patch": 0.20833333333333334,
+          "dino": 0.20833333333333334
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.18424908424908423,
+        "random_ap": 0.285280698108424,
+        "ap": {
+          "position": 0.2831731575800403,
+          "pixels_edges": 0.3000527935797394,
+          "untrained": 0.3604090567083988,
+          "orbit": 0.3499132532446467,
+          "morph_patch": 0.2601020113321777,
+          "dino": 0.2862813941459775
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.5,
+          "orbit": 0.25,
+          "morph_patch": 0.0,
+          "dino": 0.5
+        }
+      }
+    },
+    "trimesh_reference.obj": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 18,
+        "visible_positive_views": 8,
+        "chance": 0.09254311899786039,
+        "random_ap": 0.18764601100160125,
+        "ap": {
+          "position": 0.12548828321982036,
+          "pixels_edges": 0.18470982047997575,
+          "untrained": 0.18735205568204577,
+          "orbit": 0.21825471285334178,
+          "morph_patch": 0.14430204591866236,
+          "dino": 0.22364445921545956
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.125,
+          "orbit": 0.125,
+          "morph_patch": 0.0,
+          "dino": 0.125
+        }
+      }
+    },
+    "trimesh_round.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 24,
+        "visible_positive_views": 24,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 3,
+        "audit_positive_views": 12,
+        "visible_positive_views": 3,
+        "chance": 0.10019841269841269,
+        "random_ap": 0.28396111576915145,
+        "ap": {
+          "position": 0.22261072261072265,
+          "pixels_edges": 0.1111111111111111,
+          "untrained": 0.18333333333333335,
+          "orbit": 0.21666666666666667,
+          "morph_patch": 0.22222222222222224,
+          "dino": 0.75
+        },
+        "pointing": {
+          "position": 0.0,
+          "pixels_edges": 0.0,
+          "untrained": 0.0,
+          "orbit": 0.0,
+          "morph_patch": 0.0,
+          "dino": 0.6666666666666666
+        }
+      }
+    },
+    "trimesh_shared.stl": {
+      "thin_wall": {
+        "mixed_views": 0,
+        "audit_positive_views": 0,
+        "visible_positive_views": 0,
+        "chance": null,
+        "random_ap": null,
+        "ap": {},
+        "pointing": {}
+      },
+      "unsupported_span": {
+        "mixed_views": 4,
+        "audit_positive_views": 12,
+        "visible_positive_views": 4,
+        "chance": 0.31633749133749134,
+        "random_ap": 0.3739955066103946,
+        "ap": {
+          "position": 0.72997760998506,
+          "pixels_edges": 0.6830039833336803,
+          "untrained": 0.5472517495157745,
+          "orbit": 0.5429813975186698,
+          "morph_patch": 0.47565959744085806,
+          "dino": 0.7495520395036211
+        },
+        "pointing": {
+          "position": 0.75,
+          "pixels_edges": 0.75,
+          "untrained": 0.5,
+          "orbit": 0.25,
+          "morph_patch": 0.25,
+          "dino": 1.0
+        }
+      }
+    },
+    "trimesh_simple_pole.glb": {
+      "thin_wall": {
+        "mixed_views": 12,
+        "audit_positive_views": 24,
+        "visible_positive_views": 12,
+        "chance": 0.3972883597883598,
+        "random_ap": 0.5462236499538086,
+        "ap": {
+          "position": 0.5429728835978835,
+          "pixels_edges": 0.8162037037037037,
+          "untrained": 0.48254794973544973,
+          "orbit": 0.4540013227513228,
+          "morph_patch": 0.7749834656084656,
+          "dino": 0.5757027116402116
+        },
+        "pointing": {
+          "position": 0.16666666666666666,
+          "pixels_edges": 0.75,
+          "untrained": 0.5,
+          "orbit": 0.3333333333333333,
+          "morph_patch": 0.75,
+          "dino": 0.4166666666666667
+        }
+      },
+      "unsupported_span": {
+        "mixed_views": 8,
+        "audit_positive_views": 24,
+        "visible_positive_views": 8,
+        "chance": 0.571875,
+        "random_ap": 0.6496131023353177,
+        "ap": {
+          "position": 0.6818064632242195,
+          "pixels_edges": 0.8652762726824259,
+          "untrained": 0.8256158878907041,
+          "orbit": 0.7914032733334204,
+          "morph_patch": 0.6545424787168029,
+          "dino": 0.7120882694934034
+        },
+        "pointing": {
+          "position": 0.625,
+          "pixels_edges": 1.0,
+          "untrained": 0.875,
+          "orbit": 0.875,
+          "morph_patch": 0.5,
+          "dino": 0.5
+        }
+      }
+    }
+  }
+}

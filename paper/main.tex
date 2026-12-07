@@ -1,0 +1,580 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{natbib}
+\usepackage{enumitem}
+\usepackage{tcolorbox}
+\usepackage{placeins}
+\emergencystretch=2.5em
+
+\newtheorem{principle}{Empirical Law}
+\newtheorem{finding}{Finding}
+
+\newcommand{\forma}{\textsc{Sculta}}
+\newcommand{\formajepa}{\textsc{Sculta-JEPA}}
+\newcommand{\formart}{\texttt{forma-jepa-rt}}
+\newcommand{\cleanjepa}{\textsc{CleanJepa}}
+\newcommand{\levjepa}{\textsc{LeVJEPA~1.6}}
+\newcommand{\dinov}{\textsc{DINOv2-Small}}
+\newcommand{\intact}{\textsc{INTACT}}
+\newcommand{\splitjepa}{\textsc{SplitJEPA}}
+\newcommand{\tomo}{\texttt{tomo12}}
+
+\title{\textbf{The Action-Equivariance Law for 3D Self-Supervised World Models:\\
+Infinite Pure-Rust CAD Streaming, Zero-Shot Manufacturing Screening,\\
+and Zero-Python Contact-Rich Control}}
+
+\author{
+  WrongNebula \\
+  \url{https://github.com/wrong-nebula/action-equivariance-3d} \\
+  \textsc{Sculta} Engine: \url{https://github.com/wrong-nebula/sculta}
+}
+\date{December 2026\vspace{-1.2em}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Self-supervised Joint-Embedding Predictive Architectures (JEPA) promise label-free 3D geometric understanding from pixels, yet standard multi-view pretraining relies on \emph{rigid camera orbits} around static objects. Pairing \forma{}---a pure-Rust headless CAD, CSG, and BVH physics engine streaming watertight 3D episodes at up to \textbf{41,166~FPS} on an 8-core CPU---with \cleanjepa{} (\levjepa{}: Muon + $\mathrm{SIGReg}=0.06$), we causally prove an \textbf{Action-Equivariance Law} for 3D world models: \emph{what an action-conditioned JEPA predicts determines what its representations preserve}. Rigid camera orbits drive $\mathrm{rMSE}_1=0.0129$ via an \emph{Orbit-Invariance Shortcut} that \textbf{collapses patch spatial coherence $4.3\times$} ($+0.361 \to +0.084$) and erases local geometry ($\text{Min Wall } R^2=0.024$; real-STL AUROC $0.541 < 0.637$ untrained). Under strictly identical architecture, init, framing, and compute ($192\text{k}$ fresh frames), replacing rigid orbits with \textbf{4D geometry-morphing actions + EMA spatial patch masking} preserves \textbf{$3.9\times$ higher coherence} ($+0.328$), scales held-out $\text{Min Wall } R^2$ to \textbf{0.988} at $1.024\text{M}$ fresh frames, and restores zero-shot real-STL transfer ($0.769$ AUROC).
+
+We further show that \emph{physical observability} rivals scale: a pure-geometry 12-height tomographic Z-sweep (\tomo{}, zero oracle leakage) lifts zero-shot \texttt{RealSTL-DFM-88} AUROC across 88 unseen meshes (\texttt{thin\_wall} $+0.0653$, \texttt{printable} $+0.0388$, mean $+0.0259$, all $p=0.002$). Red-teaming honestly against $22.1\text{M}$ frozen \dinov{} maps a crisp \textbf{domain-complementarity boundary}: (1)~on open-world real STLs, frozen \dinov{} leads overall AUROC ($0.785$), a Hybrid Top-2/3 Cascade captures \textbf{97.0\% ($32/33$)} of the 24-pose oracle with \textbf{0.0\% false passes} ($3.7\times$--$8.4\times$ faster), and direct frozen-teacher distillation (\textsc{Sculta-DFM-Tiny-v2}, $3.65\text{M}$, \textbf{1.12~ms} \texttt{fp16}) beats its teacher on \texttt{thin\_wall} ($0.661$ vs.\ $0.588$, $p=0.008$) and transfers zero-shot to 3-axis CNC machining ($0.882$ AUROC, $p=0.008$); (2)~on metric 3D BVH contact physics (\texttt{dock3d}), $5.5\text{M}$ \formajepa{} \textbf{statistically beats $22.1\text{M}$ \dinov{}} ($95.0\%$ vs.\ $92.8\%$ contact Acc, $p=0.002$; $+8.5$~pp Macro-F1, $p=0.004$) at \textbf{$7.2\times$ throughput}. Finally, we close the autonomy loop: visual CEM auto-repairs \textbf{88.6\%} of failing multi-family parts and \textbf{80.0\%} of handwritten \texttt{.forma} scripts with \textbf{0.000~mm} \texttt{\#@pin} drift; search-free \intact{} solves pixel-only cross-barrier \texttt{dock3d} at \textbf{100.0\% ($30/30$) strict seating, $0/720$ collisions, 7.01~ms/step CPU} ($38.4\times$ faster than MPPI); and on 6-DoF domain-randomized keyed assembly (\texttt{dock3d-6dof}), adding an \textbf{eye-in-hand wrist camera} + $2\times 2$ spatial pooling breaks the single-view $\mathrm{SO}(3)$ wall ($-27.2^\circ$ Clean to $30.7^\circ$, $-33.5^\circ$ DR-OOD to $35.9^\circ$, $p=0.002$), lifts \dinov{}~2v \intact{} + DAgger to \textbf{20.0\% strict seating / 36.7\% Clean / 20.0\% DR-OOD docking with 0.0\% collisions ($0/3{,}600$)}, and runs compiled inside our \textbf{0.778--0.984~MB zero-Python pure-Rust runtime} (\formart{}) at $6.71\times 10^{-7}$--$3.40\times 10^{-6}$ parity, $27.4\times$ faster cold start, and \textbf{45.0~Hz} end-to-end dual-view 6-DoF control against live Rust BVH physics.
+\end{abstract}
+
+% ============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Learning 3D geometric, physical, and manufacturability world models purely from pixels is a central challenge spanning autonomous mechanical design, industrial non-destructive inspection, and contact-rich robotic manipulation. Joint-Embedding Predictive Architectures (JEPA) \citep{lecun2022path,assran2023ijepa,bardes2024vjepa,assran2025vjepa2} avoid pixel-reconstruction waste by predicting latent representations of future or masked observations. Recent scaling studies for end-to-end latent world models (\levjepa{}, \citealp{levjepa2026scaling}) further demonstrate that \emph{fresh, non-repeated} experience scales substantially steeper ($\beta = 0.514$) than repeated epochs ($\beta = 0.326$), and that pairing orthogonalized matrix updates (Muon, \citealp{jordan2024muon}) with Sketched Isotropic Gaussian Regularization (SIGReg) stabilizes non-collapse without stop-gradient heuristics.
+
+Applying this paradigm to 3D engineering geometry and contact-rich assembly, however, exposes three foundational bottlenecks that remain poorly understood:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+    \item \textbf{Simulator throughput and data repetition.} Generating fresh, guaranteed-watertight Constructive Solid Geometry (CSG) parts, exact Bounding Volume Hierarchy (BVH) signed clearances, and physical manufacturing audits in Python/GPU pipelines is orders of magnitude slower than GPU consumption, forcing researchers back into small repeated datasets.
+    \item \textbf{The Orbit-Invariance Shortcut.} Standard 3D self-supervised pretraining uses \emph{rigid camera orbits} around static objects as the action pretext task. We show that an action-conditioned latent world model can solve camera-orbit dynamics almost perfectly while \emph{actively erasing} the fine local surface geometry (sub-millimetre walls, bridges, and overhangs) needed for downstream physics and manufacturing tasks.
+    \item \textbf{Physical observability and deployment friction.} Elevated exterior RGB renders cannot physically observe occluded internal cavities or sub-millimetre ribs hidden between sparse slice planes; meanwhile, deploying learned world models into real-time CAD tools and embedded robotic controllers is bottlenecked by multi-gigabyte Python/PyTorch runtimes.
+\end{enumerate}
+
+To study and resolve all three bottlenecks rigorously---and to avoid self-referential synthetic metrics---we couple \forma{}\footnote{\forma{} was formerly developed under the codename \textsc{Forma}; crate, CLI, and file identifiers (\texttt{forma-core}, \texttt{forma-jepa}, \texttt{forma-jepa-rt}, \texttt{.forma}) and figure labels retain their original artifact names for exact reproducibility.} \citep{sculta2026} (a pure-Rust headless polyhedral CAD engine with deterministic outside judges for FDM printing, 3-axis CNC machining, and exact BVH collision/clearance) with \cleanjepa{} \citep{cleanjepa2026} (\texttt{v0.3.1}), and red-team every model against frozen $22.1\text{M}$ \dinov{} \citep{oquab2024dinov2} using clustered paired bootstrap significance tests.
+
+\paragraph{Contributions.} Our work makes five verifiable contributions:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+    \item \textbf{Infinite Pure-Rust 3D Streaming \& Empirical \levjepa{} Scaling Laws (Section~\ref{sec:scaling}).} We build \texttt{forma-jepa}, streaming fresh watertight 3D scenes on CPU at up to \textbf{41,166~FPS} (\texttt{pose3d}), \textbf{11,014~FPS} (\texttt{dock3d} with dual BVH queries), and \textbf{6,878~FPS} (\texttt{cad3d} live CSG booleans) with only $+2.4\%$ to $+10.7\%$ online overhead. A matched $2\times 2$ factorial ablation ($n=3$ seeds, LR-tuned) proves Muon drives $\sim 78\%$ of pose $R^2$ and $100\%$ of yaw/rank/drift gains; 1-pass fresh streaming cuts held-out rollout MSE by $-46.5\%$ (\texttt{pose3d}) and $-21.2\%$ (\texttt{cad3d}), scaling held-out $\text{Min Wall } R^2$ to \textbf{0.988} at $1.024\text{M}$ fresh frames.
+    \item \textbf{Causal Proof of the Action-Equivariance Law (Section~\ref{sec:equivariance}).} We diagnose the \emph{Static Orbit-Invariance Shortcut} and prove causally---under identical architecture, initialization, calibrated framing, and $192\text{k}$ compute---that rigid camera orbits collapse patch spatial coherence $4.3\times$, whereas 4D geometry-morphing actions plus EMA spatial patch masking preserve $3.9\times$ higher spatial coherence and restore zero-shot transfer to unseen real STLs.
+    \item \textbf{Physical Observability (\tomo{}) \& Domain Complementarity vs.\ \dinov{} (Section~\ref{sec:redteam}).} We introduce the 4-View Pure-Geometry NDT Quartet and 12-height tomographic Z-sweep (\tomo{}, zero oracle leakage), improving zero-shot real-STL \texttt{thin\_wall} AUROC by $+0.0653$ ($p=0.002$) on \texttt{RealSTL-DFM-88}. We map an honest domain boundary: frozen \dinov{} wins open-world static STLs ($0.785$ AUROC; Hybrid Top-2/3 Cascade captures \textbf{97.0\%} of the 24-pose oracle with \textbf{0\%} false passes), direct frozen-teacher distillation (\textsc{Sculta-DFM-Tiny-v2}, \textbf{1.12~ms} \texttt{fp16}) beats its $22.1\text{M}$ teacher on \texttt{thin\_wall} ($0.661$, $p=0.008$) and transfers zero-shot to never-seen 3-axis CNC physics ($0.882$ AUROC, $p=0.008$), whereas on metric 3D BVH contact physics (\texttt{dock3d}), our $5.5\text{M}$-encoder \formajepa{} \textbf{statistically beats $22.1\text{M}$ frozen \dinov{}} ($+8.5$~pp Macro-F1, $p=0.004$) at $7.2\times$ higher batched throughput.
+    \item \textbf{Closed-Loop Autonomous CAD Repair \& Search-Free Pixel-Only Control (Section~\ref{sec:control}).} Zero-oracle visual CEM auto-repairs \textbf{88.6\%} of failing multi-family parts and \textbf{80.0\%} of arbitrary handwritten \texttt{.forma} scripts with \textbf{0.000~mm} drift on 29 locked \texttt{\#@pin} mating dimensions. On strictly cross-barrier \texttt{dock3d} assembly, Hierarchical + Clearance MPPI jumps from $3.3\% \to 100.0\%$ docking ($96.7\%$ strict seated), and \cleanjepa{} \intact{} amortizes planning to \textbf{100.0\% ($30/30$) strict seating with $0/720$ collisions at 7.01~ms/step CPU} ($38.4\times$ faster than MPPI). \splitjepa{} boosts zero-shot real-STL \texttt{printable} AUROC by $+0.082$ ($0.808 \to 0.890$) at $18\times$ smaller embedding dimension.
+    \item \textbf{Zero-Python Pure-Rust Edge Runtime (\formart{}, Section~\ref{sec:rust_rt}).} Compiling CleanJepa \texttt{safetensors} exports into a 5-crate, \textbf{0.778--0.984~MB} native Rust binary achieves $6.71\times 10^{-7}$--$3.40\times 10^{-6}$ parity ($100\%$ verdict and trajectory match), \textbf{$27.4\times$ faster cold start}, $6.4\times$ lower peak RAM, $24.8\times$ smaller disk footprint, and \textbf{45.0~Hz} end-to-end zero-Python dual-view spatial $2\times 2$ 6-DoF closed-loop control against live Rust BVH physics.
+\end{enumerate}
+
+% ============================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Joint-Embedding Predictive Architectures and Latent World Models.}
+Following \citet{lecun2022path}, I-JEPA \citep{assran2023ijepa} and V-JEPA / V-JEPA~2 \citep{bardes2024vjepa,assran2025vjepa2} demonstrated that predicting masked spatiotemporal latents with an EMA target encoder yields strong semantic and physical representations without pixel reconstruction. \citet{garrido2024worldmodels} analyzed action-conditioned world-model prediction as a representation learning objective, while \levjepa{} \citep{levjepa2026scaling} replaced EMA stop-gradients with Muon \citep{jordan2024muon} and isotropic Gaussian regularization (SIGReg), uncovering steep fresh-data scaling exponents. Parallel pixel-based model-based RL systems such as DreamerV3 \citep{hafner2023dreamerv3} and TD-MPC2 \citep{hansen2024tdmpc2} learn latent dynamics for control via reward/reconstruction losses. Our work complements these lines by (i)~providing a zero-GPU, pure-Rust exact CAD/BVH streaming engine that realizes 1-pass fresh streaming at tens of thousands of FPS, (ii)~proving causally when action-conditioned prediction \emph{destroys} rather than builds local 3D geometry (the Action-Equivariance Law), and (iii)~evaluating amortized JEPA planning (\intact{}) and subspace disentanglement (\splitjepa{}) directly against exact geometric outside judges.
+
+\paragraph{Foundation Visual Priors vs.\ Domain-Specific 3D World Models.}
+Self-supervised web-scale vision transformers such as \dinov{} \citep{oquab2024dinov2} ($142\text{M}$ curated images) set an extraordinarily strong zero-shot baseline for 3D geometry and part correspondence. Rather than avoiding this baseline, we treat frozen \dinov{} as our primary red-team adversary across both open-world CAD meshes (\texttt{RealSTL-DFM-88}) and metric BVH contact robotics (\texttt{dock3d}, \texttt{dock3d-6dof}), identifying precisely where internet priors dominate, where adapting them fails, where direct distillation succeeds, and where physics-grounded 3D JEPA surpasses them.
+
+% ============================================================================
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Pure-Rust Infinite 3D Streaming (\texttt{forma-jepa}) and Deterministic Outside Judges}
+\label{sec:forma_engine}
+We extend \forma{}'s headless polyhedral kernel (\texttt{forma-core}) with a fixed-world-bounds, label-free software rasterizer (\texttt{render\_camera\_rgb} with analytical shading and screen-space ambient occlusion) and build a multi-threaded streaming crate (\texttt{crates/forma-jepa}) supporting six distinct environments:
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+    \item \texttt{pose3d}: Rigid 3D mechanical part undergoing continuous $\mathrm{SE}(2)$ workbench motion $(x, y, \theta)$.
+    \item \texttt{dock3d}: 3-DoF peg-in-socket assembly across a tall non-convex central obstacle barrier, computing exact dual BVH \texttt{clearance()} and 4-way \texttt{classify\_contact()} (\texttt{free}, \texttt{obstacle\_contact}, \texttt{socket\_contact}, \texttt{seated}) at every step.
+    \item \texttt{cad3d}: Parametric plate with live, guaranteed-watertight (\texttt{WT=ok, NM=0, B=0}) CSG boolean edits $(\Delta w, \Delta d, \Delta r_{\text{bore}}, \Delta h)$ that cross topological Euler genus transitions ($g=0$ blind pocket $\leftrightarrow g=1$ through-hole).
+    \item \texttt{multifam} / \texttt{multifam-v2}: Seven parametric mechanical CAD families in real millimetres (\texttt{flange}, \texttt{l\_bracket}, \texttt{enclosure}, \texttt{arch\_pipe}, \texttt{spur\_gear}, \texttt{revolve\_tower}, \texttt{multi\_part\_\allowbreak defect}) supporting both static camera orbits $(\Delta\mathrm{az}, \Delta\mathrm{el})$ and continuous 4D geometry morphing $[\Delta p_0, \Delta p_1, \Delta p_2, \Delta p_3, \Delta\mathrm{az}, \Delta\mathrm{el}]$.
+    \item \texttt{dual-dfm}: Simultaneous FDM additive (\texttt{forma\_print::\allowbreak audit\_mesh}) and 3-axis VMC CNC subtractive (\texttt{forma\_cad::\allowbreak audit\_cnc\_mesh}, Al-6061) dual-process manufacturing environments.
+    \item \texttt{dock6d}: 6-DoF tight-tolerance keyed T-peg and CSG-cut keyed socket collar (\texttt{SOCKET\_GOAL} flush at $+0.0200$ clearance; $\pm 20^\circ$--$25^\circ$ roll/pitch/yaw triggers real BVH \texttt{Intersecting}) with 3 domain-randomization regimes (\texttt{clean}, \texttt{dr} 12 hue-diverse palettes + $\pm 8^\circ$ cam, \texttt{dr\_ood} 6 unseen palettes + $\pm 12^\circ$ cam), streaming at $4{,}243$~FPS local / $6{,}267$--$8{,}195$~FPS on 24 cloud vCPUs.
+\end{itemize}
+Crucially, every evaluation in this paper uses \textbf{deterministic geometric outside judges} that are strictly withheld from neural encoders and planners at inference time: exact \texttt{forma\_print::\allowbreak audit\_mesh} (6 FDM DFM checks: \texttt{printable}, \texttt{thin\_wall}, \texttt{overhangs}, \texttt{bridges}, \texttt{bed\_adhesion}, \texttt{floating\_islands}), exact \texttt{forma\_cad::\allowbreak audit\_cnc\_mesh} (3-axis CNC machinability checks), and exact BVH \texttt{clearance()} / \texttt{classify\_contact()} in live server rollouts (\texttt{forma-jepa server}).
+
+\subsection{Action-Conditioned \levjepa{}, Stability Criterion, \intact{}, and \splitjepa{}}
+Given a clip of RGB observations $(x_0, \dots, x_{T-1})$ and continuous actions $(a_0, \dots, a_{T-2})$, an encoder $E_\theta$ maps each frame to global and patch tokens $z_t = E_\theta(x_t)$, and an action-conditioned predictor $P_\phi$ predicts future latents $\hat{z}_{t+1} = P_\phi(z_{\le t}, a_{\le t})$. Under \levjepa{} \citep{levjepa2026scaling}, we minimize:
+\begin{equation}
+    \mathcal{L}_{\text{LeVJEPA}} = \frac{1}{T-1}\sum_{t=0}^{T-2} \|\hat{z}_{t+1} - z_{t+1}\|_2^2 + \lambda_{\text{SIG}} \,\mathcal{L}_{\text{SIGReg}}(Z), \qquad \lambda_{\text{SIG}} = 0.06,
+\end{equation}
+optimizing hidden 2D matrix weights with \textbf{Muon} \citep{jordan2024muon} and scalar/embedding parameters with AdamW.
+
+\paragraph{Empirical Precision Stability Criterion.} On Tesla T4 GPUs, training 12-layer ViT-Tiny world models with mixed-precision \texttt{fp16} and $50\%$ patch token dropping (\texttt{drop\_ratio=0.50}) induced small-feature collapse on CAD bores and thin walls. Fixing training to \texttt{fp32} with \texttt{drop\_ratio=0.0} eliminated collapse completely across all subsequent GPU scaling runs (307k--1.024M frames).
+
+\paragraph{Amortized Planning (\intact{}) and Subspace Disentanglement (\splitjepa{}).}
+To eliminate slow online trajectory optimization (CEM/MPPI), we adopt \cleanjepa{}~\texttt{v0.3.1} \intact{} (\texttt{IntentActionActor} / \texttt{DirectPlanner}), which amortizes goal-conditioned action selection $a_t = \pi_\psi(z_t, z_g)$ directly in the frozen world-model latent space, optionally guarded by a 1-step learned obstacle-clearance safety filter. For CAD factor disentanglement, \splitjepa{} (\texttt{SplitProjector}) partitions the encoder representation into view-invariant geometric content $z_{\text{inv}}$ and nuisance view/pose variation $z_{\text{var}}$.
+
+\subsection{The Action-Equivariance Law for 3D World Models}
+\label{sec:law_theory}
+
+\begin{tcolorbox}[colback=blue!3!white,colframe=blue!55!black,title=\textbf{Empirical Law 1 (Action-Equivariance Law for 3D JEPA)}]
+In an action-conditioned 3D latent world model trained without pixel reconstruction, the action manifold $\mathcal{A}$ acts as an information bottleneck on the encoder $E_\theta$. When $\mathcal{A}$ consists solely of \emph{rigid camera orbits} around static objects, minimizing latent prediction error admits an \textbf{Orbit-Invariance Shortcut}: $E_\theta$ discards high-frequency local surface geometry (collapsing spatial patch coherence) while retaining only low-frequency view-invariant bulk silhouettes. Conversely, when $\mathcal{A}$ includes \emph{direct geometric morphing actions} paired with \emph{spatial patch masking}, predicting $\hat{z}_{t+1}$ requires equivariant tracking of local thickness, cavities, and contact boundaries, preserving dense spatial coherence and zero-shot geometric transfer.
+\end{tcolorbox}
+
+To quantify spatial geometry directly in ViT token space, we adopt the final-layer \textbf{Patch-Token Spatial Coherence} metric \citep{levjepa2026scaling}: the mean cosine similarity between adjacent patch tokens across the $H_p \times W_p$ grid relative to non-adjacent background pairs, alongside patch spatial standard deviation and 2D FFT high-to-low spatial frequency ratio.
+
+\subsection{Physical Observability: 4-View NDT Quartet and \tomo{} Tomographic Z-Sweep}
+\label{sec:tomo12}
+Elevated exterior RGB renders suffer two physical failure modes for 3D manufacturability: (i)~upside-down hollow cavities appear indistinguishable from solid blocks, and (ii)~sub-millimetre walls ($< 0.8$~mm) hide between sparse cross-section heights (\texttt{3\% / 25\% / 65\% H}). We construct a \textbf{4-View Pure-Geometry Non-Destructive Testing (NDT) Quartet} with zero DFM oracle leakage:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+    \item \textbf{View 0 (Front-Left Iso)} on a tight-cropped calibrated $10\text{ mm} \times 10\text{ mm}$ checkerboard metric plate ($0.579$~mm/px at $128\text{px}$; $0.331$~mm/px at $224\text{px}$).
+    \item \textbf{View 1 (Low-Angle $+12^\circ$)} exposing acute build-plate overhangs.
+    \item \textbf{View 2 (Underside $-35^\circ$, plate hidden)} exposing internal roofs, cavities, and bed contact footprints.
+    \item \textbf{View 3 (\tomo{} Tomographic Z-Sweep)} computed in pure Rust (\texttt{881 FPS} on 8 vCPU): slicing the mesh at 12 uniform heights ($4\%\text{--}96\%~H$) and applying 2-pass Chamfer morphological disk opening to encode purely geometric channels $\text{R} = \min\text{ local 2D thickness}$, $\text{G} = 12\text{-height } Z\text{ occupancy}$, and $\text{B} = \text{bed vs.\ upper overhang shadow}$.
+\end{enumerate}
+
+\subsection{Zero-Python Pure-Rust \texttt{safetensors} Runtime (\formart{})}
+To remove the Python/PyTorch deployment tax ($\sim 400$~MB RAM, $\sim 3.9$~s cold start, $0.6\text{--}2.65$~GB disk), we export trained \cleanjepa{} encoders, DFM probes, and \intact{} actors via \cleanjepa{}~\texttt{v0.3.1} \texttt{safetensors} + \texttt{config.json} and implement a zero-dependency-bloat pure-Rust inference binary (\formart{}, 5 crates: \texttt{safetensors}, \texttt{serde}, \texttt{serde\_json}, \texttt{matrixmultiply}, \texttt{rayon}; \textbf{0.778~MB} stripped release binary, zero \texttt{clippy -D warnings}).
+
+% ============================================================================
+\section{Experimental Protocol and Benchmarks}
+\label{sec:setup}
+
+\paragraph{Strictly Unseen Real-World Outside-Judge Benchmark (\texttt{RealSTL-DFM-88}).}
+Every real-world manufacturing claim is evaluated strictly \emph{zero-shot}: probes are fitted solely on $2{,}000$ procedural 7-family CAD parts and tested on \textbf{88 unseen real-world \texttt{.stl}/\texttt{.glb}/\texttt{.obj} meshes} collected from \forma{} launch parts (40), \texttt{trimesh} (35), PrusaSlicer (11), Ultimaker Cura (12), and standard 3D test models (10) (deduplicated to 88 valid watertight/auditable meshes). Across 2 physical scales ($32$~mm, $62$~mm) and 4 canonical orientations ($0^\circ, 90^\circ X, 90^\circ Y, 180^\circ$) this yields \textbf{704 4-pose configurations} ($19.6\%$ printable); across 24 candidate orientations it yields \textbf{2,112 24-pose configurations} ($37.5\%$ omniscient-oracle printable).
+
+\paragraph{Statistical Rigor.}
+All head-to-head comparisons report 95\% confidence intervals and two-sided $p$-values computed via \textbf{500-resample cluster-paired bootstrap}---resampling at the \emph{mesh} level ($n=88$) on \texttt{RealSTL-DFM-88} and at the \emph{episode} level ($n=60$) on \texttt{dock3d} so correlated views/frames never inflate significance.
+
+\paragraph{Compute Hardware.}
+CPU streaming, ablations, arbitrary \texttt{.forma} auto-repair, \intact{} control, and \formart{} benchmarks run on an 8-core Apple M1 CPU. GPU scaling runs (\texttt{307k}--\texttt{1.024M} frames, Exp~7a/7b/8, Track~1/3, and \texttt{dock3d-6dof}) run on NVIDIA Tesla T4 GPUs (16~GB VRAM, 8~vCPU).
+
+% ============================================================================
+\section{Results I: Infinite Streaming, \levjepa{} Scaling, and the Action-Equivariance Law}
+\label{sec:scaling}
+
+\subsection{Zero-GPU Pure-Rust Throughput (\texttt{forma-jepa})}
+Table~\ref{tab:throughput} summarizes end-to-end Rust generation and rasterization throughput. Even with live watertight CSG booleans (\texttt{cad3d}) or dual BVH clearance queries (\texttt{dock3d}), an 8-core CPU produces $3{,}926\text{--}41{,}166$~FPS---faster than a T4 GPU consumes training batches, eliminating dataset repetition completely.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pure-Rust \texttt{forma-jepa} streaming throughput} (frames per second, 1-thread / 8-thread on Apple M1 CPU, plus 8-vCPU cloud throughput). All scenes include fixed-bounds RGB rasterization with SSAO and exact geometric metadata.}
+\label{tab:throughput}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Environment} & \textbf{Per-Frame Physics / Geometry} & \textbf{$64\times 64$ (8T)} & \textbf{$128\times 128$ (8T)} & \textbf{$224\times 224$ (8T)} \\
+\midrule
+\texttt{pose3d} & Rigid 3D $\mathrm{SE}(2)$ workbench & 41,166 FPS & 27,647 FPS & 15,367 FPS \\
+\texttt{dock3d} & Rigid physics + $2\times$ BVH \texttt{clearance}/\texttt{contact} & 11,014 FPS & 12,082 FPS & 11,853 FPS \\
+\texttt{cad3d} & Live watertight CSG boolean + \texttt{section\_z} & 6,878 FPS & 4,987 FPS & 3,926 FPS \\
+\texttt{multifam-v2} & 7 CAD families (orbit / 4D morph, 8-vCPU cloud) & --- & 3,099 / 1,418 FPS & --- \\
+\texttt{tomo12} & 12-height tomographic Z-sweep (8-vCPU cloud) & --- & --- & 881 FPS \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Matched $2\times 2$ Factorial Ablation (Muon $\times$ SIGReg) and Fresh-Data Scaling}
+To isolate optimizer and regularizer effects on \texttt{pose3d} (\texttt{ViT-4L, D=96}), we first tuned learning rates per optimizer (every Muon LR $\in \{6\text{e-}3, 1.2\text{e-}2, 2.2\text{e-}2\}$ yielded $\text{XY } R^2 = 0.912\text{--}0.916$, outperforming every AdamW LR $\in \{8\text{e-}4, 1.5\text{e-}3, 3.0\text{e-}3\}$ at $0.744\text{--}0.766$), then ran a matched $2\times 2$ factorial matrix across 3 seeds (Table~\ref{tab:factorial}). \textbf{Main-effect decomposition} shows Muon accounts for $+0.125$ XY $R^2$ ($\sim 78\%$ of total gain), $+0.064$ Yaw $R^2$, $+5.45$ effective rank, and $-0.182$ 5-step rollout drift; lowering $\lambda_{\text{SIG}}$ from $0.09 \to 0.06$ tightens cross-seed variance $9\times$ ($\pm 0.020$ vs.\ $\pm 0.181$) \emph{only} when paired with Muon.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Matched $2\times 2$ factorial ablation on \texttt{pose3d}} ($n=3$ seeds, 260 steps, per-optimizer tuned LR). Muon drives the dominant main effect across pose geometry, effective rank, and multi-step stability.}
+\label{tab:factorial}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{2$\times$2 Cell ($n=3$ seeds)} & \textbf{XY $R^2$ ($\uparrow$)} & \textbf{Yaw $R^2$ ($\uparrow$)} & \textbf{Yaw MAE ($\downarrow$)} & \textbf{Eff.\ Rank ($\uparrow$)} & \textbf{5-Step Rel-rMSE ($\downarrow$)} \\
+\midrule
+AdamW + SIGReg 0.09 & $0.792 \pm 0.134$ & $0.602 \pm 0.055$ & $29.6^\circ \pm 4.6^\circ$ & 8.33 & $0.437 \pm 0.134$ \\
+AdamW + SIGReg 0.06 & $0.837 \pm 0.181$ & $0.621 \pm 0.219$ & $29.4^\circ \pm 13.5^\circ$ & 6.77 & $0.522 \pm 0.573$ \\
+Muon + SIGReg 0.09  & $0.927 \pm 0.069$ & $\mathbf{0.688 \pm 0.116}$ & $\mathbf{24.1^\circ \pm 7.4^\circ}$ & \textbf{13.87} & $0.319 \pm 0.065$ \\
+\textbf{Muon + SIGReg 0.06 (\levjepa{})} & $\mathbf{0.951 \pm 0.020}$ & $0.663 \pm 0.082$ & $26.4^\circ \pm 4.9^\circ$ & 12.10 & $\mathbf{0.276 \pm 0.056}$ \\
+\midrule
+\emph{Main effect (Muon $-$ AdamW)} & \emph{$+0.125$} & \emph{$+0.064$} & \emph{$-4.24^\circ$} & \emph{$+5.45$} & \emph{$-0.182$} \\
+\emph{Main effect (0.06 $-$ 0.09)} & \emph{$+0.034$} & \emph{$-0.003$} & \emph{$+1.04^\circ$} & \emph{$-1.66$} & \emph{$+0.021$} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Streaming 69,120 brand-new 1-pass frames directly from Rust (\texttt{+2.4\%} CPU overhead on \texttt{pose3d}, \texttt{+10.7\%} on CSG \texttt{cad3d}) confirmed \citet{levjepa2026scaling}'s scaling law in 3D: relative to $10\text{--}12\times$ repeated HDF5 datasets, 1-pass fresh streaming achieved steepest compute scaling ($\gamma = 0.79$ vs.\ $0.54$ on \texttt{pose3d}; $\gamma = 0.83$ vs.\ $0.69$ on \texttt{cad3d}) and cut held-out test rollout MSE by \textbf{$-46.5\%$} (\texttt{0.140} vs.\ \texttt{0.262}) on \texttt{pose3d} and \textbf{$-21.2\%$} (\texttt{0.157} vs.\ \texttt{0.200}) on \texttt{cad3d}.
+
+Scaling \texttt{12L ViT-Tiny} ($7.91\text{M}$ WM, $128\times 128$, \texttt{fp32}, \texttt{drop=0.0}) to \textbf{1.024M fresh frames} on a single Tesla T4 (26.2~min total, $0\%$ repeats; Table~\ref{tab:scale1m}) drove continuous 3D geometric probes near ceiling: \texttt{cad3d} \textbf{Min Wall Thickness $R^2$ rose from $0.442 \to 0.938\ (307\text{k}) \to \mathbf{0.988}\ (1.024\text{M})$}, patch spatial coherence expanded \textbf{$5.9\times$} ($+0.047 \to +0.279$), and \texttt{dock3d} 3D Pose / Socket Clearance / Obstacle Clearance $R^2$ reached \textbf{0.967 / 0.964 / 0.918}. Across 8 analytical 3D invariants at laptop scale (Exp~4), \texttt{LeWM-Muon (1.6)} ranked \#1 on every single invariant ($0.923$ mean vs.\ $0.890$ AdamW, $0.865$ VICReg, $0.858$ LpWM, $0.786$ I-JEPA, $0.779$ Untrained).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Fresh-data GPU scaling (\texttt{12L ViT-Tiny}, $128\times 128$, \texttt{fp32}, \texttt{drop=0.0}, Tesla T4).} Zero repeated clips across 307k and 1.024M frames.}
+\label{tab:scale1m}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+\textbf{Environment} & \textbf{Held-Out Geometric Metric} & \textbf{Untrained} & \textbf{307k Fresh} & \textbf{1.024M Fresh} \\
+\midrule
+\texttt{cad3d} & Dynamics \texttt{rMSE1} ($\downarrow$) / \texttt{eff\_rank} & 0.087 / 18.7 & 0.044 / 14.5 & \textbf{0.015 / 27.0} \\
+\texttt{cad3d} & \textbf{Min Wall Thickness $R^2$} ($\uparrow$) & 0.442 & 0.938 & \textbf{0.988} \\
+\texttt{cad3d} & Vol / Bore $r$ / Section Area $R^2$ ($\uparrow$) & 0.971 / 0.986 / 0.810 & 0.995 / 0.999 / 0.922 & \textbf{0.992 / 0.999 / 0.924} \\
+\texttt{cad3d} & \textbf{Patch-Token Spatial Coherence} ($\uparrow$) & $+0.047$ & $+0.181$ & \textbf{$+0.279$ ($5.9\times$)} \\
+\texttt{dock3d} & \textbf{3D Pose / Socket Clr / Obst.\ Clr $R^2$} & 0.705 / 0.705 / 0.402 & 0.939 / 0.933 / 0.863 & \textbf{0.967 / 0.964 / 0.918} \\
+\texttt{dock3d} & 4-Way BVH Contact Acc / Macro-F1 & 88.4\% / 0.641 & \textbf{96.2\% / 0.838} & 95.0\% / 0.788 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig4_action_equivariance_law.png}
+\caption{\textbf{Causal proof of the Action-Equivariance Law (Experiment~7b).} Starting from identical weights (\texttt{coh = +0.3611}) under calibrated tight-cropped framing and matched 192k-frame compute, \textbf{Model~A (Static Orbit)} collapses spatial patch coherence $4.3\times$ (\texttt{+0.0839}), whereas \textbf{Model~B (4D Geometry-Morph + EMA Spatial Patch JEPA)} preserves $3.9\times$ higher coherence (\texttt{+0.3278}), outperforms Model~A on ID parametric recovery and zero-shot real-STL linear AUROC, and saves the most overhang area (\texttt{+103.0 mm$^2$}).}
+\label{fig:equivariance}
+\end{figure}
+
+\subsection{Causal Proof of the Action-Equivariance Law}
+\label{sec:equivariance}
+
+\paragraph{Diagnostic Negative Result (Experiment~7a).}
+When we transferred the exact \levjepa{} recipe ($12\text{L ViT-Tiny}$, $409{,}600$ fresh $128\text{px}$ frames) to 7 static CAD families under \emph{rigid camera-orbit actions} $(\Delta\mathrm{az}, \Delta\mathrm{el})$, view-invariant bulk geometry emerged cleanly (\texttt{Bed Contact R$^2$: 0.349 $\to$ 0.577}, \texttt{Print Time R$^2$: 0.244 $\to$ 0.502}, \texttt{Volume R$^2$: 0.175 $\to$ 0.339}, \texttt{7-Way Family Acc: 23.6\% $\to$ 35.2\%}), yet \textbf{fine local DFM collapsed below an untrained ViT}: \texttt{Min Wall R$^2$ = 0.024}, ID DFM AUROC fell $0.609 \to 0.565$, and zero-shot real-STL AUROC plunged $0.637 \to 0.541$---even as $\mathrm{pred\_loss}$ dropped to $0.0102$ ($\mathrm{rMSE}_1 = 0.0073$) and patch coherence dropped $-74\%$ ($+0.0292 \to +0.0076$).
+
+\paragraph{Controlled 2-Arm Causal Intervention (Experiment~7b).}
+To prove this collapse is caused by the action space rather than framing or resolution, we held architecture (\texttt{ViT-Tiny-p8}, $128\text{px}, p=8 \to 16\times 16=256$ patches, $3.65\text{M}$ encoder), exact random initialization (\texttt{coh = +0.3611}), tight-cropped $10\text{ mm}$ metric framing ($0.579$~mm/px), and compute ($192{,}000$ fresh frames/arm) strictly identical across two arms:
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+    \item \textbf{Model~A (Control --- Static Orbit):} Rigid CAD part, camera orbits $(\Delta\mathrm{az}, \Delta\mathrm{el})$.
+    \item \textbf{Model~B (Treatment --- 4D Geometry-Morph + Spatial Patch JEPA):} Continuous 4D CAD morphing $[\Delta p_0, \Delta p_1, \Delta p_2, \Delta p_3, \Delta\mathrm{az}, \Delta\mathrm{el}]$ plus EMA spatial patch masking ($35\%$ block mask).
+\end{itemize}
+Table~\ref{tab:causal_law} and Figure~\ref{fig:equivariance} confirm Law~1 directly in token space: by step~200, Model~A loses $69\%$ of its spatial coherence ($+0.3611 \to +0.1110 \to +0.0839$, $-4.3\times$), whereas Model~B sustains \textbf{$+0.3278$ ($3.9\times$ higher)}, improves ID 4D parametric recovery ($0.627 \to 0.691$) and 5-metric $R^2$ ($0.777 \to 0.810$), achieves \textbf{$0.769$} zero-shot Real-STL linear AUROC (beating $22.1\text{M}$ \dinov{} on \texttt{printable} $0.846$ vs.\ $0.834$ and \texttt{bridges} $0.731$ vs.\ $0.650$), and saves the largest overhang area ($+103.0\text{ mm}^2$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Controlled causal proof in ViT patch-token space (Experiment~7b).} Identical init, tight-cropped framing, and 192k fresh frames/arm; only the action/masking pretext differs.}
+\label{tab:causal_law}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{rcccccc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Model A (Control: Static Orbit)}} & \multicolumn{3}{c}{\textbf{Model B (Treatment: 4D Morph + Patch JEPA)}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Step} & \textbf{Patch Coh.} & \textbf{Spatial Std} & \textbf{FFT HF:LF} & \textbf{Patch Coh.} & \textbf{Spatial Std} & \textbf{FFT HF:LF} \\
+\midrule
+0 (identical) & $+0.3611$ & 0.645 & 0.388 & $+0.3611$ & 0.645 & 0.388 \\
+200 & $+0.1110$ & 0.333 & 0.315 & \textbf{$+0.3003$} & 0.543 & 0.235 \\
+600 & $+0.0728$ & 0.282 & 0.368 & \textbf{$+0.3067$} & 0.560 & 0.239 \\
+\textbf{1000} & $+0.0839$ ($-4.3\times$) & 0.306 & 0.372 & \textbf{$+0.3278$ ($3.9\times$ higher)} & 0.578 & 0.238 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+% ============================================================================
+\section{Results II: Physical Observability, Red-Teaming vs.\ \dinov{}, and Domain Complementarity}
+\label{sec:redteam}
+
+\subsection{Pure-Geometry Observability: 4-View NDT Quartet and \tomo{} A/B Proof}
+Adding View~3 (\texttt{section\_z}) to the three exterior/underside views boosted every model zero-shot on \texttt{RealSTL-DFM-88} (Model~B linear AUROC $0.664 \to 0.769$, $+0.105$; \texttt{printable} MLP $+0.223$). Yet scaling resolution alone from $128\text{px} \to 224\text{px}$ ($0.331$~mm/px) with 3 fixed slice heights (\texttt{3\% / 25\% / 65\% H}) left real-STL \texttt{thin\_wall} flat ($0.590$ vs.\ $0.606$) because thin ribs hide between slice heights.
+
+Replacing the 3-height slice with our pure-geometry 12-height tomographic Z-sweep (\tomo{}, zero oracle calls; Table~\ref{tab:tomo12}, Figure~\ref{fig:tomo}) delivered statistically significant zero-shot gains across all 88 unseen real STLs (frozen \dinov{}, 500-resample mesh-clustered paired bootstrap): \textbf{\texttt{thin\_wall} $+0.0653$ ($p=0.002$)}, \textbf{\texttt{printable} $+0.0388$ ($p=0.002$)}, \textbf{\texttt{bridges} $+0.0235$ ($p=0.028$)}, and \textbf{Mean 6-Check AUROC $+0.0259$ ($p=0.002$)}.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pure-geometry \tomo{} A/B proof on \texttt{RealSTL-DFM-88}} (88 unseen meshes / 704 configs, frozen \dinov{}, 500-resample mesh-clustered paired bootstrap).}
+\label{tab:tomo12}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Zero-Shot Real-STL Check} & \textbf{\texttt{3height} (95\% CI)} & \textbf{\tomo{} (95\% CI)} & \textbf{Paired $\Delta$ (95\% CI)} & \textbf{$p$-value} \\
+\midrule
+\textbf{\texttt{thin\_wall} (Target)} & $0.5248\ [0.403, 0.635]$ & $\mathbf{0.5882}\ [0.483, 0.683]$ & $\mathbf{+0.0653}\ [+0.017, +0.114]$ & \textbf{0.002} \\
+\textbf{\texttt{printable}} & $0.8337\ [0.786, 0.877]$ & $\mathbf{0.8719}\ [0.820, 0.916]$ & $\mathbf{+0.0388}\ [+0.012, +0.068]$ & \textbf{0.002} \\
+\textbf{\texttt{bridges}} & $0.7077\ [0.637, 0.782]$ & $\mathbf{0.7319}\ [0.664, 0.804]$ & $\mathbf{+0.0235}\ [+0.003, +0.044]$ & \textbf{0.028} \\
+\texttt{overhangs} / \texttt{bed} / \texttt{float} & $0.862 / 0.940 / 0.688$ & $0.862 / 0.943 / 0.716$ & $-0.001 / +0.002 / +0.027$ & n.s. \\
+\midrule
+\textbf{Mean 6-Check AUROC} & $0.7594\ [0.727, 0.789]$ & $\mathbf{0.7853}\ [0.750, 0.817]$ & $\mathbf{+0.0259}\ [+0.010, +0.040]$ & \textbf{0.002} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig6_tomo_distill_cascade.png}
+\caption{\textbf{\tomo{} A/B significance, $<1.2$~ms direct frozen-\dinov{} distillation (\textsc{Sculta-DFM-Tiny-v2}), and Hybrid 24-Pose Neural$\to$Exact Cascade} across 88 unseen real STLs (2,112 orientations).}
+\label{fig:tomo}
+\end{figure}
+
+\subsection{Domain 1: Open-World Real STLs, Direct Distillation, Hybrid 24-Pose Cascade, and Zero-Shot CNC Transfer}
+\label{sec:domain1}
+
+\paragraph{Honest Finding on Unfreezing vs.\ Direct Distillation.}
+On open-world unseen real STLs (\texttt{RealSTL-DFM-88}), frozen $22.1\text{M}$ \dinov{} ($142\text{M}$ web images) retains the highest overall zero-shot mean AUROC ($0.785$). Crucially, unfreezing \dinov{}'s top 4 blocks on $57.6\text{k}$ narrow procedural morphs (Exp~8 Model~C) \emph{degraded} OOD real-STL AUROC ($0.782 \to 0.736$, $p=0.002$). Instead, \textbf{direct self-supervised distillation from \emph{frozen} \dinov{}} into our $3.65\text{M}$ \texttt{ViT-Tiny-p8} (\textsc{Sculta-DFM-Tiny-v2}, $800$ steps fresh \tomo{}, \texttt{val\_cls\_cos=0.969}, \texttt{val\_patch\_cos=0.949}, \texttt{coh=+0.327}) achieved two breakthroughs:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+    \item \textbf{Breaking the real-STL \texttt{thin\_wall} ceiling at $<1.2$~ms:} \textsc{Sculta-DFM-Tiny-v2} reached \textbf{0.6614} on real-STL \texttt{thin\_wall}---statistically beating its own $22.1\text{M}$ frozen \dinov{} teacher ($0.5882$, $\Delta = +0.0723$, $p=0.008$)---and \textbf{0.9536} on \texttt{bed\_adhesion} at \textbf{1.119~ms/part batched \texttt{fp16}} and \textbf{1.456~ms single-part CUDA Graph \texttt{fp16}} ($3.3\times$ faster than \dinov{}, $16\times$ faster than Rust CPU \texttt{audit\_mesh}). Overall mean OOD AUROC ($0.747$) still trailed $224\text{px}$ frozen \dinov{} ($0.785$, $p=0.002$) due to procedural-only distillation coverage.
+    \item \textbf{Zero-shot transfer to never-seen 3-axis CNC machining physics:} Evaluating frozen \textsc{Sculta-DFM-Tiny-v2} on \texttt{forma-cad}'s Al-6061 3-axis VMC oracle (\texttt{generate-dual-dfm}, \texttt{132.9 parts/s}, median \texttt{audit\_cnc = 0.70 ms}) yielded \textbf{0.8823 CNC Mean AUROC} ($+0.0263$ over untrained, $p=0.008$; \texttt{thin\_wall\_chatter = 0.990}, \texttt{setup\_accessibility = 0.984}, \texttt{bore\_depth\_ratio = 0.979}) and \textbf{71.0\% 4-way FDM/CNC process routing} ($+7.7$~pp, $p=0.004$) alongside $0.9738$ FDM AUROC. On unseen tessellated real meshes (160 configs), \texttt{thin\_wall\_chatter} reached $0.784$ and FDM AUROC $0.741$ ($p=0.008$), while composite \texttt{cnc\_machinable} ($0.294$) exposed an analytic sharp-edge calibration mismatch on organic \texttt{.glb} assets.
+\end{enumerate}
+
+\paragraph{Hybrid 24-Pose Neural$\to$Exact Cascade (97.0\% Oracle Capture, 0\% False Passes).}
+Brute-force auditing 24 candidate orientations per mesh on CPU costs median $494.4$~ms and mean $2{,}559.0$~ms/mesh. Running our neural screener over all 24 poses and invoking exact \texttt{forma\_print::audit\_mesh} strictly on the Top-$K$ neural picks (Table~\ref{tab:cascade}) yields zero false passes by construction: frozen \dinov{} Hybrid Top-2/3 captures \textbf{97.0\% ($32/33$) of the 24-pose omniscient oracle}, cuts mean overhangs by \textbf{$-46.4\%$ to $-48.8\%$}, and accelerates throughput \textbf{$3.7\times$ median / $8.4\times$ mean}. \textsc{Sculta-DFM-Tiny-v2} Hybrid Top-3 captures $81.8\%$ of the oracle ($-45.0\%$ overhangs) at \textbf{$5.4\times$ median / $7.2\times$ mean speedup}.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Hybrid 24-Pose Neural$\to$Exact Cascade on \texttt{RealSTL-DFM-88}} (88 unseen real STLs $\times$ 24 poses = 2,112 configs). Exact \texttt{forma\_print::audit\_mesh} runs only on Top-$K$ neural picks.}
+\label{tab:cascade}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Policy (88 Real STLs $\times$ 24 Poses)} & \textbf{Pass Rate} & \textbf{Oracle Cap.} & \textbf{False Pass} & \textbf{Overhang ($\Delta$)} & \textbf{Med / Mean Lat.} & \textbf{Speedup} \\
+\midrule
+As-Imported (\texttt{upright\_0}) & 26.1\% (23/88) & 69.7\% & --- & $297.3\text{ mm}^2$ ($0\%$) & --- & --- \\
+Random 24-Pose & 4.6\% (4/88) & 12.1\% & --- & $666.3\text{ mm}^2$ ($+124\%$) & --- & --- \\
+\textsc{Tiny-v2} Hybrid Top-2 & 28.4\% (25/88) & 75.8\% & \textbf{0.0\%} & $195.1\text{ mm}^2$ ($-34.4\%$) & 64.6 / 245.5 ms & \textbf{7.7$\times$ / 10.4$\times$} \\
+\textsc{Tiny-v2} Hybrid Top-3 & 30.7\% (27/88) & 81.8\% & \textbf{0.0\%} & $163.6\text{ mm}^2$ ($-45.0\%$) & 92.1 / 355.1 ms & 5.4$\times$ / 7.2$\times$ \\
+\textbf{\dinov{} Hybrid Top-2} & \textbf{36.4\% (32/88)} & \textbf{97.0\%} & \textbf{0.0\%} & $159.2\text{ mm}^2$ ($-46.4\%$) & 133.9 / 303.6 ms & \textbf{3.7$\times$ / 8.4$\times$} \\
+\textbf{\dinov{} Hybrid Top-3} & \textbf{36.4\% (32/88)} & \textbf{97.0\%} & \textbf{0.0\%} & $\mathbf{152.3\text{ mm}^2\ (-48.8\%)}$ & 153.6 / 405.5 ms & 3.2$\times$ / 6.3$\times$ \\
+\midrule
+\emph{24-Pose Omniscient Oracle} & \emph{37.5\% (33/88)} & \emph{100.0\%} & \emph{0.0\%} & \emph{$103.4\text{ mm}^2$ ($-65.2\%$)} & \emph{494.4 / 2,559 ms} & \emph{1.0$\times$} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Domain 2: Metric 3D Contact Physics (\texttt{dock3d} \& \texttt{dock3d-6dof}) --- Where \formajepa{} Beats \dinov{}}
+\label{sec:domain2}
+
+When the task shifts from open-world static silhouettes to \textbf{millimetre-scale 3D BVH contact physics}, the winner reverses decisively (Table~\ref{tab:dock3d_dinov2}, Figure~\ref{fig:dock_dinov2}). Across 60 disjoint test episodes ($1{,}200$ frames, 500-resample episode-clustered paired bootstrap), our $5.5\text{M}$-encoder ($7.91\text{M}$ WM) \formajepa{} trained on $1.024\text{M}$ fresh frames \textbf{statistically beats $22.1\text{M}$ frozen \dinov{}} on 4-Way BVH Contact Accuracy ($95.00\%$ vs.\ $92.75\%$, $+2.34$~pp, $p=0.002$) and Macro-F1 ($0.8307$ vs.\ $0.7497$, \textbf{$+8.48$~pp, $p=0.004$}), while matching or exceeding pose/clearance $R^2$ at \textbf{$7.2\times$ higher batched throughput} ($0.134$~ms vs.\ $0.967$~ms/frame) and $4.0\times$ fewer encoder parameters.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Metric 3D BVH contact physics showdown (\texttt{dock3d}, 60 disjoint test episodes = 1,200 frames).} Episode-clustered 500-resample paired bootstrap against $22.1\text{M}$ frozen \dinov{}.}
+\label{tab:dock3d_dinov2}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Metric (\texttt{dock3d}, 60 Episodes)} & \textbf{Untrained ViT} & \textbf{Frozen \dinov{}} & \textbf{\formajepa{} 1M} & \textbf{Paired $\Delta$ ($p$)} \\
+\midrule
+Encoder Params / Input Res & 5.5M / $128\text{px}$ & 22.1M / $224\text{px}$ & \textbf{5.5M / $128\text{px}$} & $4.0\times$ smaller \\
+3D Peg Pose $(x,y,z)$ $R^2$ & 0.8402 & 0.9391 & \textbf{0.9427} & $+0.0034$ ($0.580$) \\
+BVH Socket Clearance $R^2$ & 0.8208 & 0.9271 & 0.9248 & $-0.0028$ ($0.708$) \\
+BVH Obstacle Clearance $R^2$ & 0.7183 & 0.8678 & \textbf{0.8792} & $+0.0110$ ($0.220$) \\
+\textbf{4-Way BVH Contact Acc} & 90.33\% & 92.75\% & \textbf{95.00\%} & $\mathbf{+2.34\text{ pp}\ (p=0.002)}$ \\
+\textbf{4-Way BVH Contact Macro-F1} & 0.6873 & 0.7497 & \textbf{0.8307} & $\mathbf{+0.0848\ (p=0.004)}$ \\
+\textbf{FP16 Latency ($B=1$ / $B=32$)} & 4.42 / 0.132 ms & 5.25 / 0.967 ms & \textbf{4.38 / 0.134 ms} & \textbf{7.2$\times$ faster batched} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.94\linewidth]{figures/fig7_dock3d_vs_dinov2.png}
+\caption{\textbf{Domain-complementarity reversal on \texttt{dock3d}.} On metric 3D BVH contact physics, $5.5\text{M}$-encoder \formajepa{} statistically outperforms $22.1\text{M}$ frozen \dinov{} ($+8.5$~pp Macro-F1, $p=0.004$) at $7.2\times$ faster batched GPU speed.}
+\label{fig:dock_dinov2}
+\end{figure}
+
+\paragraph{Extension to 6-DoF Keyed Contact-Rich Assembly and Domain-Randomization Boundaries (\texttt{dock3d-6dof}).}
+Scaling from 3-DoF canonical \texttt{dock3d} to 6-DoF domain-randomized keyed insertion (\texttt{dock6d}) across 7 controlled Modal Tesla T4 runs ($>2.2\text{M}$ fresh frames) reveals two fundamental boundaries that unify our robotics and manufacturing findings (Figure~\ref{fig:dock6d}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+    \item \textbf{Four pure-SSL 6-DoF DR failure modes:} (i)~episode-constant DR induces a \emph{Static-Style Shortcut} ($\mathrm{pred\_loss}=0.0041$, $\text{Clean pos } R^2=-0.464$); (ii)~cold per-frame DR suffers \emph{Gradient Starvation} ($\mathrm{pred\_loss}=0.4715 \approx \mathrm{emb\_std}^2$); (iii)~2-phase Clean$\to$DR learns 3D translation ($\text{Clean pos } R^2=+0.656$, $0.0\%$ \intact{} barrier collisions) but ignores $\mathrm{SO}(3)$ ($\text{rot6D } R^2=-0.203$) via \emph{Translation-Subspace Dominance}; and (iv)~adding Action-IDM + cross-style prediction remains dominated by DR palette variance ($\mathrm{std}_{\text{clean}}=0.080$).
+    \item \textbf{Single-view 6-DoF orientation observability wall:} Adding training-only linear geometric auxiliary heads strictly on \texttt{dr} (zero \texttt{dr\_ood} exposure; discarded before probing/control) lets $5.5\text{M}$ \texttt{12L ViT-Tiny} beat $22.1\text{M}$ frozen \dinov{} on Clean \texttt{pos\_err} ($0.356$ vs.\ $0.376$), Clean BVH \texttt{sock\_clr} $R^2$ ($0.922$ vs.\ $0.882$), and unseen \texttt{dr\_ood} 4-Way Keyed-Contact F1/Acc ($0.512 / 78.1\%$ vs.\ $0.469 / 71.9\%$) at $9.5\times$ FP16 speed ($0.12$~ms/fr). Yet even $22.1\text{M}$ frozen \dinov{} at $224\text{px}$ caps at $\text{rot6D } R^2 = 0.241$ ($\mathrm{SO}(3) = 57.9^\circ$) Clean and $0.083$ ($69.4^\circ$) DR-OOD from a single global $128\text{px}$ camera (vs.\ $81.6^\circ / 95.2^\circ$ for $3.65\text{M}$ \texttt{8L ViT-p8}, $p=0.002$)---proving that tight $<12^\circ$ keyed insertion requires eye-in-hand wrist-camera observability, directly paralleling our 4-View NDT Quartet + \tomo{} discovery in CAD manufacturing.
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig13_dock6d_dinov2_showdown.png}
+\caption{\textbf{6-DoF domain-randomized perception showdown (\texttt{dock3d-6dof}).} Even $22.1\text{M}$ frozen \dinov{} caps at $57.9^\circ$ Clean / $69.4^\circ$ DR-OOD $\mathrm{SO}(3)$ error from a single global $128\text{px}$ view, exposing a hard single-view orientation observability wall.}
+\label{fig:dock6d}
+\end{figure}
+
+\paragraph{Causal Eye-in-Hand Wrist Camera A/B Proof (Breaking the Single-View $\mathrm{SO}(3)$ Wall at $p=0.002$).}
+Mirroring our \tomo{} A/B proof in CAD manufacturing, we added a peg-centered eye-in-hand wrist macro camera (\texttt{--wrist} in \texttt{dock6d.rs}, $4.5\times$ finer linear resolution $= 20\times$ more pixels on the peg and socket keyway, $4{,}947$~FPS dual-view Rust stream) and evaluated $1\text{-View Global}$ vs.\ $2\text{-View Global+Wrist}$ across the exact same $60$ Clean + $60$ unseen DR-OOD episodes (Table~\ref{tab:wrist_ab}, Figure~\ref{fig:dock6d_wrist}). On frozen \dinov{} (zero retraining), adding the wrist view + $2\times 2$ spatial quadrant pooling causally cuts $\mathrm{SO}(3)$ error by \textbf{$-27.2^\circ$ Clean ($57.9^\circ \to 30.7^\circ$, $p=0.002$)} and \textbf{$-33.5^\circ$ on unseen DR-OOD ($69.4^\circ \to 35.9^\circ$, $5.94\times$ higher $\text{rot6D } R^2$: $0.083 \to 0.493$, $p=0.002$)}, while boosting DR-OOD 3D Pos $R^2$ $0.731 \to 0.930$, BVH Obs Clr $R^2$ $0.415 \to 0.865$, and 4-Way Acc $71.9\% \to 83.7\%$ (all $p=0.002$). On our $5.5\text{M}$ 100\%-SSL distilled \formajepa{} ($0.248$~ms/step FP16, $9.6\times$ faster than \dinov{} 2v), adding the wrist view lifts Clean Pos $R^2$ $0.289 \to 0.857$, Clean BVH Sock Clr $R^2$ $0.252 \to 0.959$ (beating $22.1\text{M}$ \dinov{} 1v's $0.882$), and DR-OOD Pos $R^2$ $-0.339 \to +0.458$ (all $p=0.002$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Causal 1-View vs.\ 2-View Eye-in-Hand Wrist Camera A/B Proof on \texttt{dock3d-6dof}} (60 Clean / 60 Unseen DR-OOD episodes, 500-resample episode-clustered paired bootstrap).}
+\label{tab:wrist_ab}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Arm (Clean / Unseen DR-OOD)} & \textbf{Pos $R^2$} & \textbf{6D Rot $R^2$} & \textbf{$\mathrm{SO}(3)$ Err ($\downarrow$)} & \textbf{Sock Clr $R^2$} & \textbf{4-Way Acc} \\
+\midrule
+Untrained 12L ViT (2v) & 0.474 / 0.147 & $-0.021$ / $-0.414$ & $85.5^\circ$ / $93.9^\circ$ & 0.721 / 0.491 & 59.1\% / 54.2\% \\
+Frozen \dinov{} (1v Global) & 0.802 / 0.731 & 0.241 / 0.083 & $57.9^\circ$ / $69.4^\circ$ & 0.882 / 0.895 & 83.1\% / 71.9\% \\
+Frozen \dinov{} (2v Wrist [m,M]) & 0.952 / 0.922 & 0.497 / 0.392 & $40.0^\circ$ / $51.0^\circ$ & 0.976 / 0.957 & 87.7\% / 82.2\% \\
+\textbf{Frozen \dinov{} (2v Spatial $2\times 2$)} & \textbf{0.962 / 0.930} & \textbf{0.558 / 0.493} & $\mathbf{30.7^\circ / 35.9^\circ}$ & \textbf{0.981 / 0.962} & \textbf{87.4\% / 83.7\%} \\
+\emph{Paired $\Delta$ (2v Spatial $-$ 1v)} & \emph{$+0.160/+0.199$ ($p=.002$)} & \emph{$+0.318/+0.410$ ($p=.002$)} & \emph{$-27.2^\circ/-33.5^\circ$ ($p=.002$)} & \emph{$+0.098/+0.067$} & \emph{$+4.3/+11.8$~pp} \\
+\midrule
+\formajepa{} 1v (5.5M SSL) & 0.289 / $-0.339$ & $-0.068$ / $-0.414$ & $86.0^\circ$ / $91.6^\circ$ & 0.252 / 0.099 & 32.4\% / 56.2\% \\
+\textbf{\formajepa{} 2v Spatial (5.5M, $9.6\times$)} & \textbf{0.857 / 0.458} & 0.093 / $-0.395$ & $73.7^\circ$ / $87.5^\circ$ & \textbf{0.959 / 0.829} & \textbf{70.1\% / 69.0\%} \\
+\textbf{\formajepa{} 2v Spatial-Contrast (+128k)} & \textbf{0.923 / 0.829} & 0.110 / $-0.424$ & $67.4^\circ$ / $81.1^\circ$ & \textbf{0.982 / 0.886} & \textbf{84.3\% / 73.3\%} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig16_dock6d_wrist_causal_ab.png}
+\caption{\textbf{Causal eye-in-hand wrist camera A/B proof, spatial $2\times 2$ \intact{} + DAgger, and 45.0~Hz zero-Python dual-view pure-Rust control.} Top: dual-view \formart{} rollout clearing the barrier with 0 collisions and seating at \texttt{pos=0.11, SO3=9.0$^\circ$}. Bottom: (a)--(b) statistically significant ($p=0.002$) $\mathrm{SO}(3)$ wall break; (c) spatial $2\times 2$ \intact{} + DAgger lifts \dinov{}~2v to $20.0\%$ strict seated / $36.7\%$ docked with $0.0\%$ collisions, while pure-Rust \formart{} runs at $45.0$~Hz CPU with $1.85\times 10^{-6}$ FP32 parity.}
+\label{fig:dock6d_wrist}
+\end{figure}
+
+% ============================================================================
+\section{Results III: Closed-Loop Autonomous CAD Design, Search-Free Pixel Control, and Zero-Python Rust Execution}
+\label{sec:control}
+
+\subsection{Zero-Oracle Visual-Critic CAD Auto-Repair (Multi-Family \& Arbitrary \texttt{.forma} Scripts)}
+We first test zero-oracle closed-loop visual CEM repair ($5\times 12 = 60$ parametric mutations, zero \texttt{forma-print} calls inside the optimization loop) on 35 failing multi-family parts (Exp~8 Rung~3B): \textsc{DINOv2-Sculta-JEPA} flipped \textbf{88.6\% ($31/35$)} from \texttt{FAIL $\to$ PASS} ($1.66$~s/part, shrinking median part volume $-18.9\%$ rather than bloating geometry into bricks) and \textsc{Sculta-DFM-Tiny} flipped \textbf{82.9\% ($29/35$)} ($1.05$~s/part) vs.\ $28.6\%$ random mutation.
+
+To prove generality beyond fixed parametric templates, we built a general \texttt{Forma-Pipe} parser and auto-repair engine that operates on \textbf{arbitrary handwritten \texttt{.forma} scripts}, enforces \textbf{0.000~mm drift} on all user-declared \texttt{\#@pin} functional mating dimensions, rejects non-manifold candidates via \texttt{forma eval --strict}, and emits unified \texttt{.diff} patches (Table~\ref{tab:repair}, Figure~\ref{fig:repair}). On 10 handwritten engineering scripts (29 \texttt{\#@pin} locked dimensions, $10/10$ initially failing), Zero-Oracle Top-1 CEM reached \textbf{70.0\% ($7/10$)} and Hybrid Top-2 reached \textbf{80.0\% ($8/10$)} vs.\ $50.0\%$ random mutation ($5.4$~s/script CPU), eliminating $100\%$ of overhang, thin-wall, and bed-adhesion defects while preserving $100\%$ watertightness and $0.000$~mm pin drift. Two honest remaining misses occurred on \texttt{05\_stepped\_gear.forma} (clean gear teeth triggered a bridge false positive) and \texttt{08\_standoff\_plate.forma} (thicker plate visually occluded a residual boss gap).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{General arbitrary \texttt{Forma-Pipe} (\texttt{.forma}) script auto-repair} (10 handwritten engineering scripts, 29 \texttt{\#@pin} locked mating dims, 50 evals/script on CPU).}
+\label{tab:repair}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Method} & \textbf{Exact PASS} & \textbf{Watertight} & \textbf{\texttt{\#@pin} Drift} & \textbf{OH / Wall / Bed Elim.} & \textbf{Mean Wall / OH $\Delta$} & \textbf{CPU Time} \\
+\midrule
+Initial Scripts & 0/10 (0\%) & 100\% & 0.000 mm & --- & --- & --- \\
+Random Mutation & 5/10 (50\%) & 100\% & 0.000 mm & 67\% / 56\% / 67\% & $+1.90$~mm / $-322\text{ mm}^2$ & 1.23 s \\
+\textbf{Visual CEM (Top-1)} & \textbf{7/10 (70\%)} & \textbf{100\%} & \textbf{0.000 mm} & \textbf{100\% / 89\% / 100\%} & $+2.03$~mm / $-530\text{ mm}^2$ & 5.36 s \\
+\textbf{Visual CEM + Hybrid Top-2} & \textbf{8/10 (80\%)} & \textbf{100\%} & \textbf{0.000 mm} & \textbf{100\% / 100\% / 100\%} & $\mathbf{+2.13\text{ mm} / -530\text{ mm}^2}$ & 5.41 s \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig8_formapipe_autorepair.png}
+\caption{\textbf{General \texttt{Forma-Pipe} auto-repair on handwritten \texttt{.forma} scripts.} Visual CEM repairs 80\% of failing scripts to exact \texttt{forma-print} PASS with 100\% watertightness and 0.000~mm drift on all 29 \texttt{\#@pin} mating dimensions.}
+\label{fig:repair}
+\end{figure}
+
+\subsection{Pixel-Only Contact-Rich 3D Assembly (\texttt{dock3d}): From 3.3\% CEM to 100.0\% Search-Free \intact{}}
+In Experiment~2, short-horizon vanilla L2 CEM achieved only $3.3\%$ docking on strictly cross-barrier \texttt{dock3d} tasks because greedy L2 goal attraction pins the peg against the central obstacle wall ($54.3\%$ barrier collision steps). Freezing our $1.024\text{M}$-frame \texttt{dock3d\_levjepa16} world model, we first verified that lightweight latent probes recover 3D Pose at $R^2=0.9881$ (\texttt{0.066} 3D err), Socket Clearance at $R^2=0.9840$, Obstacle Clearance at $R^2=0.9662$, and 4-Way Contact at $97.2\%$---and maintain Pose $R^2=0.951$ and Socket Clearance $R^2=0.940$ across $H=12$ open-loop imagined rollout steps without pixel feedback.
+
+Table~\ref{tab:intact} and Figure~\ref{fig:intact} compare pixel-only controllers across 30 strictly cross-barrier tasks ($T=24$ steps, live Rust BVH outside judge, zero state leakage):
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
+    \item \textbf{Hierarchical Subgoal + Clearance-Potential MPPI} jumped from $3.3\% \to \mathbf{100.0\%\ (30/30)}$ docking and \textbf{96.7\% ($29/30$)} strict collision-free seating, cutting barrier collisions $32.5\times$ ($54.31\% \to 1.67\%$) at $269.0$~ms/step CPU.
+    \item \textbf{\cleanjepa{}~\texttt{v0.3.1} \intact{} (\texttt{DirectPlanner})} amortized planning into a single forward pass: \textbf{100.0\% ($30/30$) strict seated docking with $0/720$ ($0.00\%$) barrier collisions at 7.01~ms/step CPU---$38.4\times$ faster than MPPI}. (By contrast, adding unconstrained latent-L2 gradient refinement in \texttt{LeWAMPlanner} (\texttt{grad=2}) hurt strict seating $73.3\% \to 40.0\%$ by pulling the peg against the socket rim without a rim-clearance penalty.)
+    \item \textbf{Typed Rigid-Assembly Handoff:} Passing $10/10$ pixel-only cross-barrier trajectories through \forma{}'s \texttt{examples/rigid-stack} verification contract yielded \textbf{10/10 (100\%) PASS} (strictly watertight \texttt{WT=ok}, SHA-256 + unit-quaternion integrity, $0/250$ barrier collisions).
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pixel-only cross-barrier 3D assembly on \texttt{dock3d}} (30 strictly cross-barrier tasks $\times$ 24 steps, zero ground-truth state at test time, judged live by Rust \forma{} BVH).}
+\label{tab:intact}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Pixel-Only Planner} & \textbf{Dock ($d<0.38$)} & \textbf{Strict Seated} & \textbf{Zero-Col Dock} & \textbf{Barrier Col \%} & \textbf{CPU ms/step} & \textbf{Speedup} \\
+\midrule
+Random Policy & 0.0\% & 0.0\% & 0.0\% & 8.33\% & --- & --- \\
+Vanilla L2 CEM (Exp~2) & 3.3\% (1/30) & 0.0\% & 0.0\% & 54.31\% & 194.9 ms & 1.4$\times$ \\
+Clearance-Potential MPPI & 33.3\% (10/30) & 0.0\% & 10.0\% & 14.03\% & 246.9 ms & 1.1$\times$ \\
+Hierarchical + Clearance MPPI & \textbf{100.0\% (30/30)} & 96.7\% (29/30) & 63.3\% & 1.67\% & 269.0 ms & 1.0$\times$ \\
+\cleanjepa{} \texttt{LeWAM} (\texttt{grad=0}) & \textbf{100.0\% (30/30)} & 73.3\% (22/30) & \textbf{100.0\%} & \textbf{0.00\%} & 35.24 ms & 7.6$\times$ \\
+\cleanjepa{} \texttt{LeWAM} (\texttt{grad=2}) & \textbf{100.0\% (30/30)} & 40.0\% (12/30) & \textbf{100.0\%} & \textbf{0.00\%} & 201.5 ms & 1.3$\times$ \\
+\textbf{\cleanjepa{} \intact{} (\texttt{DirectPlanner})} & \textbf{100.0\% (30/30)} & \textbf{100.0\% (30/30)} & \textbf{100.0\%} & \textbf{0.00\%} & \textbf{7.01 ms} & \textbf{38.4$\times$} \\
+\textbf{\intact{} + 1-Step Safety Filter} & \textbf{100.0\% (30/30)} & \textbf{100.0\% (30/30)} & \textbf{100.0\%} & \textbf{0.00\%} & \textbf{17.97 ms} & \textbf{15.0$\times$} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\paragraph{\splitjepa{} View-Invariant Subspace Transfer.}
+On 1,000 multi-family CAD parts and 20 unseen real STLs (160 configs; Figure~\ref{fig:intact}), \cleanjepa{}~\texttt{v0.3.1} \splitjepa{} boosted Physical CAD6 \texttt{MCC} $+32.5\%$ ($0.1901 \to 0.2519$), achieved $12.5\times$ stronger view invariance ($0.0612 \to 0.0049$), and raised zero-shot real-STL \texttt{printable} AUROC on frozen Model~B from \textbf{$0.8085 \to 0.8901$ ($+0.0816$) at $18\times$ smaller feature dimension ($128\text{d}$ vs.\ $2{,}304\text{d}$)} (mean 5-check AUROC $0.7295 \to 0.7563$, while the nuisance negative-control subspace $z_{\text{var}}$ dropped to $0.6611$). By contrast, \texttt{DSReg} reduced local pixel-Jacobian $L_1$ by $-5.33\%$ but did not improve semantic CAD \texttt{MCC} ($0.1345$) because single-view pixel variance is dominated by camera elevation ($R^2(\text{el})=0.968$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig9_intact_splitjepa.png}
+\caption{\textbf{\cleanjepa{}~\texttt{v0.3.1} \intact{} search-free control and \splitjepa{} subspace transfer.} \intact{} hits 100\% strict seated cross-barrier docking with 0 collisions at 7.01~ms/step CPU ($38.4\times$ faster than MPPI), while \splitjepa{} lifts zero-shot real-STL \texttt{printable} AUROC $+0.082$ at $18\times$ smaller dimension.}
+\label{fig:intact}
+\end{figure}
+
+\subsection{Zero-Python Pure-Rust \texttt{safetensors} Edge Runtime (\formart{})}
+\label{sec:rust_rt}
+Table~\ref{tab:rust_rt} and Figure~\ref{fig:rust_rt} benchmark our \textbf{0.778~MB} standalone pure-Rust runtime (\formart{}) against PyTorch~2.8.0 CPU on the exact same Apple M1 ARM64 machine. \formart{} reproduces PyTorch \texttt{fp32} logits to $3.40\times 10^{-6}$ max error ($100\%$ PASS/FAIL verdict parity on \texttt{Sculta-DFM-Tiny-v2}; $7.15\times 10^{-7}$ max CLS error on \texttt{12L dock3d\_levjepa16}), cuts cold-start latency \textbf{$27.4\times$} ($3{,}935\text{ ms} \to 143.6\text{ ms}$), lowers peak RSS RAM \textbf{$6.4\times$} ($399.6\text{ MB} \to 62.4\text{ MB}$), runs \textbf{$1.61\times$ faster} steady-state on \texttt{dock3d} ($19.7$~ms vs.\ $31.6$~ms), and shrinks deployment disk footprint \textbf{$24.8\times$} ($25.1$~MB vs.\ $622.9$~MB CPU / $>2.65$~GB CUDA).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Zero-Python pure-Rust \formart{} vs.\ PyTorch 2.8.0 CPU} on identical macOS ARM64 hardware.}
+\label{tab:rust_rt}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Metric} & \textbf{PyTorch 2.8.0 CPU} & \textbf{Pure-Rust \formart{}} & \textbf{Improvement} \\
+\midrule
+Parity (\textsc{Sculta-DFM-Tiny-v2}, 32 fr) & Reference (\texttt{fp32}) & Max err $3.40\times 10^{-6}$, cos $>0.999999999999$ & \textbf{100\% verdict match} \\
+Parity (\texttt{dock3d\_levjepa16}, 12L) & Reference (\texttt{fp32}) & Max CLS err $7.15\times 10^{-7}$ & Exact match \\
+\textbf{Cold Start} (spawn $\to$ 1 part $\to$ JSON) & 3,935.0 ms & \textbf{143.6 ms} (10.2 ms load) & \textbf{27.4$\times$ faster} \\
+Steady-State CPU (DFM-4v / \texttt{dock3d}) & 111.7 ms / 31.6 ms & \textbf{101.8 ms / 19.7 ms} & \textbf{1.10$\times$ / 1.61$\times$} \\
+\textbf{Peak RAM (RSS)} & 399.6 MB & \textbf{62.4 MB} & \textbf{6.4$\times$ lower} \\
+\textbf{Disk Footprint} & 622.9 MB ($\sim 2.65$ GB CUDA) & \textbf{25.1 MB} (0.778 MB bin) & \textbf{24.8$\times$ ($>100\times$)} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig11_rust_safetensors_rt.png}
+\caption{\textbf{Zero-Python pure-Rust \formart{} deployment benchmark.} Exact numerical parity ($3.4\times 10^{-6}$) with $27.4\times$ faster cold start, $6.4\times$ lower RAM, and $24.8\times$ smaller footprint.}
+\label{fig:rust_rt}
+\end{figure}
+
+\paragraph{Zero-Python Pure-Rust Closed-Loop 6-DoF \intact{} Control (\texttt{dock3d-6dof}, 20.6--45.0~Hz CPU).}
+Extending \formart{} (\texttt{src/intact.rs} \& \texttt{src/vit.rs}, $0.961$--$0.984$~MB stripped binary, $16.7$--$47.9$~ms cold load) with \texttt{MLPProjector}, \texttt{ActionEncoder}, native dual-view (\texttt{num\_views=2}) \texttt{IntentActionActor}, zero-parameter exact $2\times 2$ spatial quadrant pooling, and \texttt{rayon::join} parallel dual-view encoding achieves exact FP32 action parity against PyTorch across 8 Clean + DR-OOD pairs (\texttt{action\_raw\_max\_abs\_err} $= 2.65\times 10^{-6}$ on 1v \texttt{8L ViT-p8}, $6.71\times 10^{-7}$ on 2v CLS \texttt{12L ViT-p16}, and \textbf{$1.85\times 10^{-6}$} on 2v Spatial $2\times 2$ \texttt{12L ViT-p16}; $\cos \ge 0.999999999992$). Across $60$ cross-barrier 6-DoF tasks ($1{,}800$ live BVH steps with \emph{zero Python process}; Figures~\ref{fig:dock6d_rust}--\ref{fig:dock6d_wrist}): (i)~feeding exact $2\times 2$ spatial wrist+global tokens into \intact{} + 1-round on-policy DAgger breaks the $0\%$ strict keyed-seating barrier on \dinov{}~2v---lifting Clean strict $<12^\circ$ \texttt{keyed\_seated} from \textbf{0.0\% $\to$ 20.0\% ($6/30$)}, \texttt{docked} from $10.0\% \to \mathbf{36.7\%}$ Clean and $3.3\% \to \mathbf{20.0\%}$ unseen DR-OOD, tightening \texttt{pos\_err} $5.3\times$--$5.6\times$ ($1.043 \to 0.196$ Clean; $1.296 \to 0.232$ DR-OOD), and lowering $\mathrm{SO}(3)$ to \textbf{$30.9^\circ$ Clean} (matching its $30.7^\circ$ probe observability ceiling) and $41.4^\circ$ DR-OOD with \textbf{0.0\% ($0/3{,}600$) barrier collisions}; (ii)~upgrading $5.5\text{M}$ \formajepa{} with $+128\text{k}$ pure-SSL spatial-contrast distillation lifts unseen DR-OOD Pos $R^2$ $0.458 \to \mathbf{0.829}$ (surpassing $22.1\text{M}$ \dinov{}~1v's $0.731$), and its zero-Python pure-Rust spatial $2\times 2$ controller executes end-to-end at \textbf{45.0~Hz} ($22.2$~ms/step CPU; $49.3$~Hz neural), cutting \texttt{pos\_err} $3.1\times$--$4.5\times$ ($0.234$ Clean / $0.238$ DR-OOD), holding \textbf{0.0\% ($0/900$) Clean barrier collisions}, and slashing unseen DR-OOD barrier collisions $9.1\times$ ($28.3\% \to 3.1\%$, $59/60$ tasks collision-free) with exact PyTorch GPU $\leftrightarrow$ Pure-Rust CPU trajectory parity.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/fig14_dock6d_rust_closed_loop_6dof.png}
+\caption{\textbf{Zero-Python pure-Rust closed-loop 6-DoF control (\formart{} + \intact{}).} Exact $2.65\times 10^{-6}$ action parity and $20.6$~Hz end-to-end execution across $1{,}800$ live Rust BVH steps; clean rollouts clear the barrier collision-free to \texttt{pos\_err = 0.12}, isolating single-view $\mathrm{SO}(3)$ observability as the sole remaining bottleneck for tight keyed insertion.}
+\label{fig:dock6d_rust}
+\end{figure}
+
+\FloatBarrier
+% ============================================================================
+\section{Honest Limitations, Negative Findings, and Future Work}
+\label{sec:limitations}
+
+Reporting negative findings transparently is essential to making world-model research actionable:
+\begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
+    \item \textbf{Procedural diversity vs.\ web-scale priors:} Seven procedural CAD families cannot substitute for $142\text{M}$ curated web images on arbitrary organic STLs. Unfreezing \dinov{} on narrow procedural morphs degraded OOD AUROC ($0.782 \to 0.736$, $p=0.002$), and procedural-only distillation (\textsc{Tiny-v2}, $0.747$) still trailed $224\text{px}$ frozen \dinov{} ($0.785$) on overall mean AUROC despite beating it on \texttt{thin\_wall}. Mixing unlabeled real CAD repositories (Thingi10K/Objaverse) into direct frozen-teacher distillation is the cleanest next step.
+    \item \textbf{Precision/masking collapse on small 3D features:} Mixed-precision \texttt{fp16} combined with $50\%$ patch dropping collapsed fine CAD wall features on T4; \texttt{fp32} with \texttt{drop=0.0} was required for stability.
+    \item \textbf{Unconstrained latent gradient refinement:} In \texttt{dock3d} control, \texttt{LeWAMPlanner} (\texttt{grad=2}) degraded strict seating ($73.3\% \to 40.0\%$) because unconstrained L2 latent minimization pulls the peg against the socket rim unless paired with an explicit clearance potential.
+    \item \textbf{Analytic CNC checks on organic tessellated meshes:} Zero-shot CNC transfer succeeded strongly on machined CAD parts ($0.882$ AUROC) and \texttt{thin\_wall\_chatter} on real meshes ($0.784$), but composite \texttt{cnc\_machinable} ($0.294$) failed on organic \texttt{.glb} assets whose dense triangulation triggers sharp-corner warnings.
+    \item \textbf{Sim-to-real robotics gap:} Even with domain randomization (\texttt{dock3d-6dof}), closing the loop on physical robot wrist cameras with real contact compliance and force-torque sensing remains an open hardware validation step.
+\end{enumerate}
+
+% ============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+By pairing infinite pure-Rust 3D streaming (\forma{}) with \cleanjepa{} (\levjepa{}, \intact{}, \splitjepa{}) and deterministic geometric outside judges, we uncovered and causally proved the \textbf{Action-Equivariance Law} for 3D self-supervised world models: rigid camera orbits collapse spatial patch coherence $4.3\times$ via an Orbit-Invariance Shortcut, whereas geometry-morphing actions plus spatial patch masking preserve dense local geometry and scale held-out wall-thickness recovery to $R^2=0.988$. Pairing physical observability (\tomo{}) with honest red-teaming against $22.1\text{M}$ frozen \dinov{} mapped a crisp domain boundary---where hybrid cascades capture $97.0\%$ of the 24-pose manufacturing oracle with $0\%$ false passes, $<1.2$~ms distilled models transfer zero-shot to CNC machining, and $5.5\text{M}$-encoder physics-grounded \formajepa{} beats \dinov{} on metric 3D BVH contact physics at $7.2\times$ speed. Compiling the resulting world models and amortized \intact{} actors into a $0.778$~MB zero-Python pure-Rust binary completes an end-to-end, reproducible stack from exact 3D geometry to real-time autonomous design and contact-rich control.
+
+\FloatBarrier
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Model Architectures, Hyperparameters, and Outside-Judge Protocols}
+\label{app:details}
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+    \item \textbf{Laptop Ablations (Exps~1--6):} \texttt{ViT-4L} ($D=96$, $p=8$, $64\times 64$), \texttt{B=48, T=4}, Muon LR $1.2\times 10^{-2}$, AdamW LR $3.0\times 10^{-3}$, $\lambda_{\text{SIG}} \in \{0.06, 0.09\}$.
+    \item \textbf{GPU Scaled World Models (\texttt{cad3d}, \texttt{dock3d} 1.024M):} \texttt{12L ViT-Tiny} ($D=192$, $p=16$, $128\times 128$, $5.5\text{M}$ encoder / $7.91\text{M}$ WM), \texttt{fp32}, \texttt{drop\_ratio=0.0}, Muon + $\mathrm{SIGReg}=0.06$, \texttt{2,000} steps $\times B=64 \times T=4$ (\texttt{512k}/env).
+    \item \textbf{Causal Action-Equivariance \& Distillation (\texttt{Model A/B}, \texttt{Sculta-DFM-Tiny-v2}):} \texttt{8L ViT-Tiny-p8} ($D=192$, $p=8 \to 256$ patches, $128\times 128$, $3.65\text{M}$ encoder), \texttt{fp32}, Muon + $\mathrm{SIGReg}=0.06$. Direct distillation uses cosine loss on \texttt{[CLS]} + bilinearly aligned spatial patch maps against frozen \texttt{dinov2\_vits14} ($22.1\text{M}$, $224\times 224$).
+    \item \textbf{Zero-Shot Probe Protocol:} $L_2$-regularized cross-validated linear probes (and matched 2-layer MLPs where noted) fitted on concatenated 4-view \texttt{[CLS, mean, max]} embeddings of $2{,}000$ procedural parts; zero real-STL labels ever enter training or feature selection.
+\end{itemize}
+
+\end{document}

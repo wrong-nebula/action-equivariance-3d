@@ -1,0 +1,247 @@
+{
+  "fit": {
+    "independent_pairs": 128,
+    "pair_appearances": 256,
+    "min_first_floor_gap": 0.05583389977769555,
+    "min_exit_gap_all_cameras": 0.05999898819469412,
+    "first_exact_rgb_ties": 238,
+    "first_strong_changes": 0,
+    "first_highest_channel_delta": 12,
+    "geometric_best_counts": [
+      69,
+      64,
+      68,
+      55
+    ],
+    "visible_counts_per_action": [
+      117,
+      117,
+      117,
+      115
+    ],
+    "visible_action_count_histogram": [
+      0,
+      46,
+      210,
+      0,
+      0
+    ],
+    "mean_area_per_action": [
+      0.010296018846840045,
+      0.009696088534641075,
+      0.009317744492207087,
+      0.00934984600843896
+    ],
+    "mean_random_area": 0.009664924470531789,
+    "mean_oracle_area": 0.0316893219211262,
+    "mean_random_exposure": 0.455078125,
+    "any_visible": 256,
+    "any_strong_second": 224,
+    "strong_changes_among_geometrically_hidden_seconds": 0,
+    "geometrically_hidden_seconds": 558,
+    "strong_changes_at_max_area": 209,
+    "mean_random_utility": 115.15234375,
+    "mean_rgb_oracle_utility": 426.15234375,
+    "mean_utility_at_max_area": 405.05078125,
+    "rgb_and_geometric_best_match": 224,
+    "fit_selected_fixed_action": 0,
+    "visible_fit_fixed": 117,
+    "exactly_best_fit_fixed": 69
+  },
+  "validation": {
+    "independent_pairs": 64,
+    "pair_appearances": 64,
+    "min_first_floor_gap": 0.060545640978931316,
+    "min_exit_gap_all_cameras": 0.06932297323433377,
+    "first_exact_rgb_ties": 62,
+    "first_strong_changes": 0,
+    "first_highest_channel_delta": 1,
+    "geometric_best_counts": [
+      17,
+      18,
+      11,
+      18
+    ],
+    "visible_counts_per_action": [
+      29,
+      32,
+      28,
+      29
+    ],
+    "visible_action_count_histogram": [
+      0,
+      10,
+      54,
+      0,
+      0
+    ],
+    "mean_area_per_action": [
+      0.009476198332436889,
+      0.011470815335896233,
+      0.00844264825434522,
+      0.011196058795419371
+    ],
+    "mean_random_area": 0.010146430179524428,
+    "mean_oracle_area": 0.03147326475648564,
+    "mean_random_exposure": 0.4609375,
+    "any_visible": 64,
+    "any_strong_second": 58,
+    "strong_changes_among_geometrically_hidden_seconds": 0,
+    "geometrically_hidden_seconds": 138,
+    "strong_changes_at_max_area": 50,
+    "mean_random_utility": 98.8359375,
+    "mean_rgb_oracle_utility": 363.671875,
+    "mean_utility_at_max_area": 322.734375,
+    "rgb_and_geometric_best_match": 51,
+    "fit_selected_fixed_action": 0,
+    "visible_fit_fixed": 29,
+    "exactly_best_fit_fixed": 17
+  },
+  "test": {
+    "independent_pairs": 128,
+    "pair_appearances": 128,
+    "min_first_floor_gap": 0.05031904396054335,
+    "min_exit_gap_all_cameras": 0.06201687674821439,
+    "first_exact_rgb_ties": 120,
+    "first_strong_changes": 0,
+    "first_highest_channel_delta": 7,
+    "geometric_best_counts": [
+      32,
+      35,
+      29,
+      32
+    ],
+    "visible_counts_per_action": [
+      60,
+      61,
+      59,
+      61
+    ],
+    "visible_action_count_histogram": [
+      0,
+      15,
+      113,
+      0,
+      0
+    ],
+    "mean_area_per_action": [
+      0.010507562586003877,
+      0.010516039001316395,
+      0.008701276090443627,
+      0.010577471366901642
+    ],
+    "mean_random_area": 0.010075587261166384,
+    "mean_oracle_area": 0.031583376543079036,
+    "mean_random_exposure": 0.470703125,
+    "any_visible": 128,
+    "any_strong_second": 101,
+    "strong_changes_among_geometrically_hidden_seconds": 1,
+    "geometrically_hidden_seconds": 271,
+    "strong_changes_at_max_area": 91,
+    "mean_random_utility": 83.6328125,
+    "mean_rgb_oracle_utility": 301.234375,
+    "mean_utility_at_max_area": 279.015625,
+    "rgb_and_geometric_best_match": 104,
+    "fit_selected_fixed_action": 0,
+    "visible_fit_fixed": 60,
+    "exactly_best_fit_fixed": 32
+  },
+  "confirmation": {
+    "independent_pairs": 128,
+    "pair_appearances": 128,
+    "min_first_floor_gap": 0.07185384064086422,
+    "min_exit_gap_all_cameras": 0.07919899333100014,
+    "first_exact_rgb_ties": 122,
+    "first_strong_changes": 0,
+    "first_highest_channel_delta": 31,
+    "geometric_best_counts": [
+      35,
+      39,
+      27,
+      27
+    ],
+    "visible_counts_per_action": [
+      61,
+      62,
+      55,
+      62
+    ],
+    "visible_action_count_histogram": [
+      0,
+      16,
+      112,
+      0,
+      0
+    ],
+    "mean_area_per_action": [
+      0.010197912435307722,
+      0.012101587859949465,
+      0.00866658986759677,
+      0.0092206343877636
+    ],
+    "mean_random_area": 0.010046681137654391,
+    "mean_oracle_area": 0.031716106658591176,
+    "mean_random_exposure": 0.46875,
+    "any_visible": 128,
+    "any_strong_second": 118,
+    "strong_changes_among_geometrically_hidden_seconds": 0,
+    "geometrically_hidden_seconds": 272,
+    "strong_changes_at_max_area": 109,
+    "mean_random_utility": 152.91015625,
+    "mean_rgb_oracle_utility": 552.2890625,
+    "mean_utility_at_max_area": 501.9375,
+    "rgb_and_geometric_best_match": 102,
+    "fit_selected_fixed_action": 0,
+    "visible_fit_fixed": 61,
+    "exactly_best_fit_fixed": 35
+  },
+  "reconstruction": {
+    "independent_pairs": 32,
+    "pair_appearances": 32,
+    "min_first_floor_gap": 0.08379068789366956,
+    "min_exit_gap_all_cameras": 0.07030339038896867,
+    "first_exact_rgb_ties": 27,
+    "first_strong_changes": 0,
+    "first_highest_channel_delta": 11,
+    "geometric_best_counts": [
+      6,
+      9,
+      6,
+      11
+    ],
+    "visible_counts_per_action": [
+      13,
+      15,
+      13,
+      16
+    ],
+    "visible_action_count_histogram": [
+      0,
+      7,
+      25,
+      0,
+      0
+    ],
+    "mean_area_per_action": [
+      0.008249365195101444,
+      0.012122796943645568,
+      0.007138432370715424,
+      0.012344374574777973
+    ],
+    "mean_random_area": 0.009963742271060103,
+    "mean_oracle_area": 0.03471304507222437,
+    "mean_random_exposure": 0.4453125,
+    "any_visible": 32,
+    "any_strong_second": 26,
+    "strong_changes_among_geometrically_hidden_seconds": 0,
+    "geometrically_hidden_seconds": 71,
+    "strong_changes_at_max_area": 25,
+    "mean_random_utility": 135.546875,
+    "mean_rgb_oracle_utility": 522.0625,
+    "mean_utility_at_max_area": 490.90625,
+    "rgb_and_geometric_best_match": 28,
+    "fit_selected_fixed_action": 0,
+    "visible_fit_fixed": 13,
+    "exactly_best_fit_fixed": 6
+  }
+}

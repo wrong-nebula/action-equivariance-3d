@@ -1,0 +1,31 @@
+# 06_nozzle_duct.forma — Revolved Venturi Nozzle Duct
+# Defect: steep flared overhang (> 65 deg) + thin nozzle shell wall (0.65 mm)
+units("mm")
+
+inlet_r = 14.0   # @pin  bottom inlet bore radius (mm)
+duct_h = 56.0    # @pin  overall nozzle duct height (mm)
+
+wall_t = 0.65    # @range(0.5, 4.5)   nozzle wall thickness (mm)
+outlet_r = 28.0  # @range(14.5, 30.0) upper flare outlet radius (mm)
+flare_dz = 5.5   # @range(4.0, 36.0)  vertical transition height of flare (mm)
+base_h = 10.0    # @range(6.0, 16.0)  straight inlet collar height (mm)
+
+_z1 = base_h
+_z2 = base_h + flare_dz
+_r_in0 = inlet_r
+_r_out0 = inlet_r + wall_t
+_r_in1 = outlet_r
+_r_out1 = outlet_r + wall_t
+
+nozzle = revolve([
+  (_r_in0, 0.0),
+  (_r_out0, 0.0),
+  (_r_out0, _z1),
+  (_r_out1, _z2),
+  (_r_out1, duct_h),
+  (_r_in1, duct_h),
+  (_r_in1, _z2),
+  (_r_in0, _z1)
+], segs=48)
+  | align_z0(0.0)
+  | mat("nozzle_cobalt", color=(0.30, 0.48, 0.78), roughness=0.4)

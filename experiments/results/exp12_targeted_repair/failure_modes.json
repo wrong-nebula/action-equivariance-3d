@@ -1,0 +1,376 @@
+{
+  "0": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 93,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 18,
+      "bridge,thin_wall": 75
+    }
+  },
+  "1": {
+    "group": "Floating feature",
+    "baseline_flags": [
+      "floating",
+      "overhang"
+    ],
+    "persistent_flags": [
+      "floating",
+      "overhang"
+    ],
+    "exp11_unique_requests": 1,
+    "exp11_flag_combinations": {
+      "floating,overhang": 1
+    }
+  },
+  "2": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 83,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 51,
+      "bridge,thin_wall": 32
+    }
+  },
+  "3": {
+    "group": "Bed adhesion and overhang",
+    "baseline_flags": [
+      "bed_adhesion",
+      "overhang",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bed_adhesion",
+      "overhang",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 77,
+    "exp11_flag_combinations": {
+      "bed_adhesion,overhang,thin_wall": 77
+    }
+  },
+  "6": {
+    "group": "Floating feature",
+    "baseline_flags": [
+      "bridge",
+      "floating",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "floating",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 50,
+    "exp11_flag_combinations": {
+      "bridge,floating,thin_wall": 50
+    }
+  },
+  "7": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge"
+    ],
+    "persistent_flags": [
+      "bridge"
+    ],
+    "exp11_unique_requests": 90,
+    "exp11_flag_combinations": {
+      "bridge": 69,
+      "bridge,overhang": 18,
+      "bridge,overhang,thin_wall": 3
+    }
+  },
+  "9": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge"
+    ],
+    "persistent_flags": [
+      "bridge"
+    ],
+    "exp11_unique_requests": 95,
+    "exp11_flag_combinations": {
+      "bridge": 7,
+      "bridge,overhang": 2,
+      "bridge,overhang,thin_wall": 53,
+      "bridge,thin_wall": 33
+    }
+  },
+  "10": {
+    "group": "Bed adhesion and overhang",
+    "baseline_flags": [
+      "bed_adhesion",
+      "overhang"
+    ],
+    "persistent_flags": [
+      "bed_adhesion",
+      "overhang"
+    ],
+    "exp11_unique_requests": 84,
+    "exp11_flag_combinations": {
+      "bed_adhesion,overhang": 1,
+      "bed_adhesion,overhang,thin_wall": 83
+    }
+  },
+  "12": {
+    "group": "Flare overhang",
+    "baseline_flags": [
+      "overhang"
+    ],
+    "persistent_flags": [
+      "overhang"
+    ],
+    "exp11_unique_requests": 63,
+    "exp11_flag_combinations": {
+      "overhang": 63
+    }
+  },
+  "14": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge"
+    ],
+    "persistent_flags": [
+      "bridge"
+    ],
+    "exp11_unique_requests": 72,
+    "exp11_flag_combinations": {
+      "bridge": 63,
+      "bridge,overhang": 9
+    }
+  },
+  "16": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge"
+    ],
+    "persistent_flags": [
+      "bridge"
+    ],
+    "exp11_unique_requests": 73,
+    "exp11_flag_combinations": {
+      "bridge": 4,
+      "bridge,overhang,thin_wall": 34,
+      "bridge,thin_wall": 35
+    }
+  },
+  "17": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 74,
+    "exp11_flag_combinations": {
+      "bridge,thin_wall": 74
+    }
+  },
+  "19": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 93,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 31,
+      "bridge,thin_wall": 62
+    }
+  },
+  "21": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 76,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 33,
+      "bridge,thin_wall": 43
+    }
+  },
+  "22": {
+    "group": "Bed adhesion and overhang",
+    "baseline_flags": [
+      "bed_adhesion",
+      "overhang"
+    ],
+    "persistent_flags": [
+      "bed_adhesion",
+      "overhang"
+    ],
+    "exp11_unique_requests": 83,
+    "exp11_flag_combinations": {
+      "bed_adhesion,overhang": 83
+    }
+  },
+  "23": {
+    "group": "Floating feature",
+    "baseline_flags": [
+      "bridge",
+      "floating"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "floating"
+    ],
+    "exp11_unique_requests": 42,
+    "exp11_flag_combinations": {
+      "bridge,floating": 42
+    }
+  },
+  "24": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 99,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 39,
+      "bridge,thin_wall": 60
+    }
+  },
+  "26": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 79,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 6,
+      "bridge,thin_wall": 73
+    }
+  },
+  "27": {
+    "group": "Bed adhesion and overhang",
+    "baseline_flags": [
+      "bed_adhesion",
+      "overhang",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bed_adhesion",
+      "overhang",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 51,
+    "exp11_flag_combinations": {
+      "bed_adhesion,overhang,thin_wall": 51
+    }
+  },
+  "28": {
+    "group": "Floating feature",
+    "baseline_flags": [
+      "bridge",
+      "floating"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "floating"
+    ],
+    "exp11_unique_requests": 27,
+    "exp11_flag_combinations": {
+      "bridge,floating": 27
+    }
+  },
+  "29": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 32,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 20,
+      "bridge,thin_wall": 12
+    }
+  },
+  "31": {
+    "group": "Floating feature",
+    "baseline_flags": [
+      "bridge",
+      "floating",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "floating",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 30,
+    "exp11_flag_combinations": {
+      "bridge,floating,thin_wall": 30
+    }
+  },
+  "32": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge"
+    ],
+    "persistent_flags": [
+      "bridge"
+    ],
+    "exp11_unique_requests": 85,
+    "exp11_flag_combinations": {
+      "bridge": 66,
+      "bridge,overhang": 19
+    }
+  },
+  "34": {
+    "group": "Bridge",
+    "baseline_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "persistent_flags": [
+      "bridge",
+      "thin_wall"
+    ],
+    "exp11_unique_requests": 96,
+    "exp11_flag_combinations": {
+      "bridge,overhang,thin_wall": 46,
+      "bridge,thin_wall": 50
+    }
+  }
+}

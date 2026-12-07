@@ -1,0 +1,15 @@
+--- a/08_standoff_plate.forma
++++ b/08_standoff_plate.forma
+@@ -8,8 +8,8 @@
+ stand_dy = 24.0  # @pin  PCB standoff Y spacing (mm)
+ 
+-plate_t = 0.35   # @range(0.35, 5.5)  base plate thickness (mm)
+-boss_gap = 6.0   # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)
+-boss_r = 4.2     # @range(2.5, 6.5)   standoff outer radius (mm)
+-boss_h = 10.0    # @range(4.0, 15.0)  standoff boss height (mm)
++plate_t = 5.13   # @range(0.35, 5.5)  base plate thickness (mm)
++boss_gap = 5.15  # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)
++boss_r = 4.9     # @range(2.5, 6.5)   standoff outer radius (mm)
++boss_h = 8.88    # @range(4.0, 15.0)  standoff boss height (mm)
+ 
+ _z_boss = 0.5 * plate_t + boss_gap

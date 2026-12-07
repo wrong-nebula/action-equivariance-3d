@@ -1,0 +1,14 @@
+--- a/04_cable_arch.forma
++++ b/04_cable_arch.forma
+@@ -6,8 +6,8 @@
+ cable_h = 18.0   # @pin  inner cable pass-through vertical clearance (mm)
+ 
+-span_w = 36.0    # @range(5.0, 38.0)  horizontal bridge span width (mm)
++span_w = 9.09    # @range(5.0, 38.0)  horizontal bridge span width (mm)
+ cap_t = 0.35     # @range(0.35, 6.0)  top bridge cap thickness (mm)
+-arch_d = 22.0    # gantry depth along Y (mm) — auto-discovered tunable scalar
+-chamfer_h = 0.5  # @range(0.5, 14.0)  corbelled arch shoulder height (mm)
++arch_d = 43.19   # gantry depth along Y (mm) — auto-discovered tunable scalar
++chamfer_h = 5.41 # @range(0.5, 14.0)  corbelled arch shoulder height (mm)
+ 
+ def fmax(a, b) = 0.5 * (a + b + abs(a - b))

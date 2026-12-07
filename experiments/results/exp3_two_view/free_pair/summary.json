@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "upper_free": {
+      "bore_iou": 0.6603353010265456,
+      "correct_topology": 0.625,
+      "solid_iou": 0.9775246794357165,
+      "center_error": 0.024406707543492282,
+      "radius_error": 0.019175416005859668,
+      "depth_error": 0.15084356637401333,
+      "topology_count": 80,
+      "by_topology": {
+        "blind": {
+          "bore_iou": 0.7311972992658171,
+          "correct_topology": 0.984375,
+          "solid_iou": 0.9871362260986086,
+          "center_error": 0.0168147546317584,
+          "radius_error": 0.011914243327012537,
+          "depth_error": 0.09452802148797082
+        },
+        "through": {
+          "bore_iou": 0.5894733027872738,
+          "correct_topology": 0.265625,
+          "solid_iou": 0.967913132772825,
+          "center_error": 0.031998660455226154,
+          "radius_error": 0.026436588684706785,
+          "depth_error": 0.2071591112600558
+        }
+      }
+    },
+    "both_free": {
+      "bore_iou": 0.7023725462421159,
+      "correct_topology": 0.7890625,
+      "solid_iou": 0.9808594345265265,
+      "center_error": 0.024598974276995433,
+      "radius_error": 0.018159208247399146,
+      "depth_error": 0.12124809709542649,
+      "topology_count": 101,
+      "by_topology": {
+        "blind": {
+          "bore_iou": 0.7185840370618876,
+          "correct_topology": 1.0,
+          "solid_iou": 0.9868088491569301,
+          "center_error": 0.0197671160553778,
+          "radius_error": 0.013923609734621551,
+          "depth_error": 0.09619951129118312
+        },
+        "through": {
+          "bore_iou": 0.6861610554223438,
+          "correct_topology": 0.578125,
+          "solid_iou": 0.9749100198961235,
+          "center_error": 0.02943083249861306,
+          "radius_error": 0.022394806760176737,
+          "depth_error": 0.14629668289966988
+        }
+      }
+    }
+  },
+  "differences": {
+    "both_free minus upper_free": {
+      "bore_iou": [
+        0.04203724521557028,
+        0.019024360317705536,
+        0.0663697164484522
+      ],
+      "correct_topology": [
+        0.1640625,
+        0.1015625,
+        0.2265625
+      ],
+      "solid_iou": [
+        0.003334755090809943,
+        0.001275409221214251,
+        0.005465049668313948
+      ],
+      "center_error": [
+        0.00019226673350315325,
+        -0.002299571058879886,
+        0.002709873876520856
+      ],
+      "radius_error": [
+        -0.0010162077584605095,
+        -0.004165861094217241,
+        0.0016530177395974479
+      ],
+      "depth_error": [
+        -0.029595469278586826,
+        -0.04481685450133838,
+        -0.014636910175944574
+      ]
+    }
+  },
+  "mesh_audit": {
+    "unique_states": 293,
+    "max_solid_volume_difference": 3.552713678800501e-15
+  }
+}

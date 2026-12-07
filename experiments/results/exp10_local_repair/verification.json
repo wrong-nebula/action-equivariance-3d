@@ -1,0 +1,106 @@
+{
+  "random_mutation": {
+    "passing": [
+      4,
+      5,
+      11
+    ],
+    "gained": [
+      4,
+      11
+    ],
+    "lost": [],
+    "net": 2,
+    "initial_flags_of_new_passes": {
+      "4": [
+        "bridge_flag"
+      ],
+      "11": [
+        "bridge_flag"
+      ]
+    },
+    "unchanged_move_set_parts_with_different_final_parameters": [],
+    "target_parts_with_feasible_edits": 20,
+    "max_envelope_delta_mm": 4.137931034620124e-05,
+    "max_local_gauge_error_mm": 1.3322676295501878e-14
+  },
+  "forma_dfm_tiny": {
+    "passing": [
+      8,
+      11,
+      15,
+      18,
+      20,
+      25,
+      30,
+      33
+    ],
+    "gained": [
+      11
+    ],
+    "lost": [],
+    "net": 1,
+    "initial_flags_of_new_passes": {
+      "11": [
+        "bridge_flag"
+      ]
+    },
+    "unchanged_move_set_parts_with_different_final_parameters": [],
+    "target_parts_with_feasible_edits": 20,
+    "max_envelope_delta_mm": 8.965517240966392e-05,
+    "max_local_gauge_error_mm": 2.7886446608782478e-05
+  },
+  "dinov2_forma_jepa": {
+    "passing": [
+      8,
+      11,
+      13,
+      15,
+      18,
+      25,
+      30,
+      33
+    ],
+    "gained": [
+      11
+    ],
+    "lost": [],
+    "net": 1,
+    "initial_flags_of_new_passes": {
+      "11": [
+        "bridge_flag"
+      ]
+    },
+    "unchanged_move_set_parts_with_different_final_parameters": [],
+    "target_parts_with_feasible_edits": 20,
+    "max_envelope_delta_mm": 8.965517240966392e-05,
+    "max_local_gauge_error_mm": 1.5987211554602254e-14
+  },
+  "either_learned_critic": {
+    "exp9": [
+      8,
+      13,
+      15,
+      18,
+      20,
+      25,
+      30,
+      33
+    ],
+    "exp10": [
+      8,
+      11,
+      13,
+      15,
+      18,
+      20,
+      25,
+      30,
+      33
+    ],
+    "gained": [
+      11
+    ],
+    "lost": []
+  }
+}

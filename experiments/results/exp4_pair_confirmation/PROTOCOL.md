@@ -1,0 +1,7 @@
+# Matched breakthrough confirmation protocol
+
+The confirmation seed is 91023117. The panel has 512 independently drawn single-bore shape groups, each with one blind and one through bore. Two renderings per group reproduce the original reference condition and the combined camera-and-finish shift. The latter uses the four test cameras, a uniform grey finish and no backing plate. Test groups will be checked for overlap with all original development and test groups before evaluation.
+
+Readouts use frozen 192-dimensional image features. Each train and validation shape contributes both its original view and its designated calibration view. One ridge readout predicts the binary label per image. The second fits a unit margin to the difference between through and blind features within each matched pair, with zero difference intercept. Both receive identical training images. For either readout, each test image receives its own linear score. No paired image, geometry or camera metadata is used in inference.
+
+Select the penalty for each model and readout on validation pair win rate from 0.1, 1, 10, 100 and 1000, choosing the smallest in a tie. Set one decision threshold for all conditions using only single-image classification accuracy on validation. The primary comparison is pair win rate on the shifted confirmation views. Also report single-image accuracy and the two reference-view metrics. Paired uncertainty intervals resample confirmation shape groups, separately from fitting. Use the final 4,096-step extended checkpoint for the main comparison.

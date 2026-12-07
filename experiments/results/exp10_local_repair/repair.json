@@ -1,0 +1,3762 @@
+{
+  "random_mutation": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 8.6,
+    "n_repaired_pass": 3,
+    "iter_pass_rates_pct": [
+      0.0,
+      11.43,
+      5.71,
+      11.43,
+      14.29,
+      8.57
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 2,
+        "elimination_pct": 20.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 2,
+        "elimination_pct": 8.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 3,
+        "elimination_pct": 15.8
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 2,
+        "elimination_pct": 20.0
+      }
+    },
+    "mean_min_wall_recovery_mm": 0.039,
+    "mean_min_wall_recovery_thin_parts_mm": 0.163,
+    "mean_overhang_reduction_mm2": -4.63,
+    "median_volume_overhead_pct": -0.1,
+    "sec_per_part": 0.155,
+    "loop_total_sec": 5.42,
+    "parts": [
+      {
+        "id": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.24944
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.7763568394002505e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -130.24391867785198
+        },
+        "distinct_feasible_edits": 46,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 1,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.99929,
+            0.57531,
+            0.79462,
+            0.7956
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": true,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 2,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.98232,
+            0.22528,
+            0.95129,
+            0.13208
+          ],
+          "color_idx": 3,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            0.13477,
+            0.30773,
+            0.0,
+            0.88031
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -11.686059445672981
+        },
+        "distinct_feasible_edits": 40,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 3,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.60982,
+            0.19604,
+            0.91748,
+            0.57995
+          ],
+          "color_idx": 2,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.09641,
+            0.43402,
+            0.26473
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -9.435396002222205
+        },
+        "distinct_feasible_edits": 38,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 4,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.55471,
+            0.89484,
+            0.61853,
+            0.19143
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.18128,
+            0.03983,
+            0.22107,
+            0.18128
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.7763568394002505e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -5.740800341942759
+        },
+        "distinct_feasible_edits": 39,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 5,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.81371,
+            0.1176,
+            0.84774,
+            0.19956
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 6,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.96237,
+            0.14488,
+            0.49009,
+            0.99328
+          ],
+          "color_idx": 0,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.3793103441628318e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 7,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.12498,
+            0.0,
+            0.72133,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.3322676295501878e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -636.9375213676203
+        },
+        "distinct_feasible_edits": 45,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 8,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.87234,
+            0.91896,
+            0.21738,
+            0.37729
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 9,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.99029,
+            0.66384,
+            0.7411,
+            0.30722
+          ],
+          "color_idx": 0,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.30266,
+            0.52329,
+            0.23949,
+            0.71288
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -98.4214909747534
+        },
+        "distinct_feasible_edits": 44,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 10,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.82908,
+            0.25301,
+            0.9973,
+            0.93163
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 35,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 11,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.58143,
+            0.50016,
+            0.96467,
+            0.59735
+          ],
+          "color_idx": 1,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.20875,
+            0.13256,
+            0.13256,
+            0.13256
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.9984014443252818e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -19.257355980708326
+        },
+        "distinct_feasible_edits": 45,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 12,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.88564,
+            0.13421,
+            0.92356,
+            0.01667
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 13,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.88495,
+            0.23632,
+            0.83564,
+            0.39297
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 4.137931034620124e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 14,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.59828,
+            0.85699,
+            0.29941,
+            0.98838
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 39,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 15,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.1337,
+            0.47487,
+            0.32467,
+            0.62658
+          ],
+          "color_idx": 1,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.7763568394002505e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 16,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.6455,
+            0.50454,
+            0.97112,
+            0.27524
+          ],
+          "color_idx": 3,
+          "variant": 1,
+          "allow_flip": false,
+          "local_edit": [
+            0.20377,
+            0.09369,
+            0.28771,
+            0.39144
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -22.567669472366106
+        },
+        "distinct_feasible_edits": 47,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 17,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.79921,
+            0.07684,
+            0.89028,
+            0.88023
+          ],
+          "color_idx": 3,
+          "variant": 6,
+          "allow_flip": false,
+          "local_edit": [
+            0.06991,
+            0.06991,
+            0.06991,
+            0.06991
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.7402413100207923
+        },
+        "distinct_feasible_edits": 29,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 18,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.05219,
+            0.01734,
+            0.56741,
+            0.51634
+          ],
+          "color_idx": 5,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.3793103448733746e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 19,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.17473,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.7763568394002505e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -248.26790894379246
+        },
+        "distinct_feasible_edits": 53,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 20,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.36879,
+            0.75495,
+            0.81022,
+            0.86916
+          ],
+          "color_idx": 6,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.7763568394002505e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 21,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.78703,
+            0.08899,
+            0.99238,
+            0.55607
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.08455,
+            0.08455,
+            0.08455,
+            0.08455
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -4.270990871688809
+        },
+        "distinct_feasible_edits": 32,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 22,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.64297,
+            0.94058,
+            0.90275,
+            0.51038
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.18105,
+            0.01156
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -105.95710238693937
+        },
+        "distinct_feasible_edits": 43,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 23,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.21007,
+            0.91468,
+            0.99546,
+            0.60725
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 24,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.36632,
+            0.0,
+            0.18225
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -261.0963847746607
+        },
+        "distinct_feasible_edits": 44,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 25,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.03831,
+            0.6835,
+            0.13957,
+            0.90271
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 26,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.9498,
+            0.21669,
+            0.71055,
+            0.74126
+          ],
+          "color_idx": 0,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.0824,
+            0.24314,
+            0.71647,
+            0.09322
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -7.921571929312449
+        },
+        "distinct_feasible_edits": 45,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 27,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.03818,
+            0.07536,
+            0.63003,
+            0.67121
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 32,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 28,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.22278,
+            0.27749,
+            1.0,
+            0.82919
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 3.448275861472894e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 29,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.2849,
+            0.23682,
+            0.7565,
+            0.71355
+          ],
+          "color_idx": 3,
+          "variant": 2,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.3045
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 2.6645352591003757e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -312.594568609833
+        },
+        "distinct_feasible_edits": 19,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 30,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.79221,
+            0.22193,
+            0.33286,
+            0.78608
+          ],
+          "color_idx": 7,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 31,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.17065,
+            0.1976,
+            1.0,
+            0.6136
+          ],
+          "color_idx": 4,
+          "variant": 2,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 3.4482758621834364e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 32,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.49021,
+            0.90231,
+            0.6561,
+            0.82023
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.23922,
+            0.0,
+            0.20248,
+            0.04651
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -811.9586395299375
+        },
+        "distinct_feasible_edits": 53,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 33,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.77624,
+            0.54302,
+            0.90376,
+            0.96292
+          ],
+          "color_idx": 5,
+          "variant": 7,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": true,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 34,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.28494,
+            0.28494,
+            0.14673,
+            0.53659
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 4.884981308350689e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -408.66253799674087
+        },
+        "distinct_feasible_edits": 48,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      }
+    ],
+    "gained": [
+      4,
+      11
+    ],
+    "lost": []
+  },
+  "forma_dfm_tiny": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 22.9,
+    "n_repaired_pass": 8,
+    "iter_pass_rates_pct": [
+      0.0,
+      11.43,
+      17.14,
+      20.0,
+      20.0,
+      22.86
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 3,
+        "elimination_pct": 30.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 5,
+        "elimination_pct": 20.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 1,
+        "elimination_pct": 5.3
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 4,
+        "elimination_pct": 40.0
+      }
+    },
+    "mean_min_wall_recovery_mm": -0.249,
+    "mean_min_wall_recovery_thin_parts_mm": -0.084,
+    "mean_overhang_reduction_mm2": -19.2,
+    "median_volume_overhead_pct": -0.1,
+    "sec_per_part": 1.06,
+    "loop_total_sec": 37.09,
+    "parts": [
+      {
+        "id": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            1.0,
+            0.50359,
+            0.38352,
+            0.37675
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -856.885354260643
+        },
+        "distinct_feasible_edits": 53,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 1,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.99929,
+            0.57531,
+            0.79462,
+            0.7956
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": true,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 2,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.98232,
+            0.22528,
+            0.95129,
+            0.13208
+          ],
+          "color_idx": 3,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            1.0,
+            0.79252,
+            0.88858,
+            0.56189
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -154.0694577716249
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 3,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.60982,
+            0.19604,
+            0.91748,
+            0.57995
+          ],
+          "color_idx": 2,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            0.97257,
+            0.11014,
+            0.2937,
+            0.2937
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.2434497875801753e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -24.82734856211573
+        },
+        "distinct_feasible_edits": 54,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 4,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.55471,
+            0.89484,
+            0.61853,
+            0.19143
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.00611,
+            0.32233,
+            0.19478
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.7763568394002505e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -3.4260885868993682
+        },
+        "distinct_feasible_edits": 44,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 5,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.81371,
+            0.02358,
+            0.84774,
+            0.19956
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 6,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.96237,
+            0.14488,
+            0.53755,
+            0.94091
+          ],
+          "color_idx": 0,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 6.8965517172614454e-06,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 7,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            1.0,
+            0.99759,
+            0.99759,
+            0.99759
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 2.7886446608782478e-05,
+          "valid_topology": true,
+          "volume_delta_mm3": -1015.7198297937566
+        },
+        "distinct_feasible_edits": 49,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 8,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.87234,
+            0.44386,
+            0.03768,
+            0.37729
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 9,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.99029,
+            0.66384,
+            0.7411,
+            0.30722
+          ],
+          "color_idx": 0,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.51758,
+            0.9157,
+            0.89207,
+            0.27333
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -288.3502804707896
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 10,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.82908,
+            0.25301,
+            0.9973,
+            0.93163
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.05139,
+            0.16942,
+            0.05139,
+            0.05139
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.9539925233402755e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -2.9610929200243845
+        },
+        "distinct_feasible_edits": 40,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 11,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.58143,
+            0.50016,
+            0.96467,
+            0.59735
+          ],
+          "color_idx": 1,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.42149,
+            0.51294,
+            0.34687,
+            0.79333
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.9984014443252818e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -124.34936918453604
+        },
+        "distinct_feasible_edits": 56,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 12,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.88564,
+            0.0,
+            0.92356,
+            0.01667
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 13,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.88495,
+            0.23632,
+            0.54075,
+            0.71837
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 4.137931033909581e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 14,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.59828,
+            0.85699,
+            0.29941,
+            0.98838
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.02353,
+            0.259,
+            0.0,
+            0.12966
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.554312234475219e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.0003720087406691164
+        },
+        "distinct_feasible_edits": 34,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 15,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.1337,
+            0.05781,
+            0.04957,
+            0.62658
+          ],
+          "color_idx": 1,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.7763568394002505e-15,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 16,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.6455,
+            0.50454,
+            0.97112,
+            0.27524
+          ],
+          "color_idx": 3,
+          "variant": 1,
+          "allow_flip": false,
+          "local_edit": [
+            0.05144,
+            0.0,
+            0.0,
+            0.10971
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -3.8389301441275165
+        },
+        "distinct_feasible_edits": 36,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 17,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.79921,
+            0.07684,
+            0.89028,
+            0.88023
+          ],
+          "color_idx": 3,
+          "variant": 6,
+          "allow_flip": false,
+          "local_edit": [
+            0.65129,
+            1.0,
+            0.78428,
+            0.65129
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -68.72852223031077
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 18,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.05219,
+            0.01734,
+            0.29387,
+            0.759
+          ],
+          "color_idx": 5,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 19,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.77686,
+            0.94647,
+            0.94385,
+            1.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -1261.245874596806
+        },
+        "distinct_feasible_edits": 52,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 20,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.36879,
+            0.22056,
+            0.0,
+            0.86916
+          ],
+          "color_idx": 6,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 21,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.78703,
+            0.08899,
+            0.99238,
+            0.55607
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.49166,
+            0.13055,
+            0.49052,
+            0.39517
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 1.0658141036401503e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -28.215662943453935
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 22,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.64297,
+            0.94058,
+            0.90275,
+            0.51038
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.04835,
+            0.06929,
+            0.04751,
+            0.13705
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.0658141036401503e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -76.85302421275628
+        },
+        "distinct_feasible_edits": 39,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 23,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.21007,
+            0.91468,
+            0.65376,
+            0.9843
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 3.4482758621834364e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 24,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.67339,
+            0.62175,
+            0.81585,
+            1.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 5.329070518200751e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -2384.745861636511
+        },
+        "distinct_feasible_edits": 55,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 25,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.03831,
+            0.7118,
+            0.0,
+            0.90271
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 26,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.9498,
+            0.21669,
+            0.71055,
+            0.74126
+          ],
+          "color_idx": 0,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.06608,
+            0.51675,
+            0.37945,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -7.99044929017964
+        },
+        "distinct_feasible_edits": 49,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 27,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.03818,
+            0.07536,
+            0.63003,
+            0.67121
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.09832,
+            0.0,
+            0.00034,
+            0.08373
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 5.329070518200751e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.4304299785387684
+        },
+        "distinct_feasible_edits": 36,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 28,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.22278,
+            0.27749,
+            0.88949,
+            0.95113
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 6.896551724366873e-06,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 29,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.2849,
+            0.23682,
+            0.7565,
+            0.71355
+          ],
+          "color_idx": 3,
+          "variant": 2,
+          "allow_flip": false,
+          "local_edit": [
+            0.15138,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 5.329070518200751e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.2862911350075592
+        },
+        "distinct_feasible_edits": 13,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 30,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.79221,
+            0.37353,
+            0.05683,
+            0.78608
+          ],
+          "color_idx": 7,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 31,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.17065,
+            0.1976,
+            0.66122,
+            0.98742
+          ],
+          "color_idx": 4,
+          "variant": 2,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 8.965517240966392e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 32,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.49021,
+            0.90231,
+            0.6561,
+            0.82023
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.14491,
+            0.09158,
+            0.98838,
+            0.09158
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.4210854715202004e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -3225.98609878125
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 33,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.77624,
+            0.09162,
+            0.11186,
+            0.96292
+          ],
+          "color_idx": 5,
+          "variant": 7,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 34,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.62737,
+            0.76427,
+            1.0,
+            0.68399
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 4.440892098500626e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -998.0861611548203
+        },
+        "distinct_feasible_edits": 55,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      }
+    ],
+    "gained": [
+      11
+    ],
+    "lost": []
+  },
+  "dinov2_forma_jepa": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 22.9,
+    "n_repaired_pass": 8,
+    "iter_pass_rates_pct": [
+      0.0,
+      22.86,
+      22.86,
+      20.0,
+      22.86,
+      22.86
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 3,
+        "elimination_pct": 30.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 5,
+        "elimination_pct": 20.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 2,
+        "elimination_pct": 10.5
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 5,
+        "elimination_pct": 50.0
+      }
+    },
+    "mean_min_wall_recovery_mm": -0.151,
+    "mean_min_wall_recovery_thin_parts_mm": 0.035,
+    "mean_overhang_reduction_mm2": -0.63,
+    "median_volume_overhead_pct": -0.0,
+    "sec_per_part": 1.284,
+    "loop_total_sec": 44.95,
+    "parts": [
+      {
+        "id": 0,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.93776,
+            0.16539,
+            0.47705,
+            0.62683
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.61798,
+            0.25599,
+            0.43104,
+            0.48091
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 6.217248937900877e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -658.0365983841239
+        },
+        "distinct_feasible_edits": 54,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 1,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.99929,
+            0.57531,
+            0.79462,
+            0.7956
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": true,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 2,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.98232,
+            0.22528,
+            0.95129,
+            0.13208
+          ],
+          "color_idx": 3,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.11565,
+            0.12705,
+            0.12869
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 7.105427357601002e-15,
+          "gauge_error_mm": 7.105427357601002e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.04732457231966691
+        },
+        "distinct_feasible_edits": 35,
+        "bounds_delta_mm": 7.105427357601002e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 3,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.60982,
+            0.19604,
+            0.91748,
+            0.57995
+          ],
+          "color_idx": 2,
+          "variant": 7,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 28,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 4,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.55471,
+            0.89484,
+            0.61853,
+            0.19143
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.00413,
+            0.03342,
+            0.03342,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.7763568394002505e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.23692051470061415
+        },
+        "distinct_feasible_edits": 39,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 5,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.81371,
+            0.01721,
+            0.84774,
+            0.19956
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 6,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.96237,
+            0.14488,
+            0.50227,
+            0.97984
+          ],
+          "color_idx": 0,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.3793103445181032e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 7,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.1189,
+            0.55296,
+            0.6842,
+            0.40197
+          ],
+          "color_idx": 4,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.08268,
+            0.20965,
+            0.38596,
+            0.08268
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 9.769962616701378e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -374.8184040761016
+        },
+        "distinct_feasible_edits": 45,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 8,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.87234,
+            0.99143,
+            0.0,
+            0.37729
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 9,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.99029,
+            0.66384,
+            0.7411,
+            0.30722
+          ],
+          "color_idx": 0,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.22892,
+            0.24993,
+            0.0,
+            0.33079
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -46.4548698648905
+        },
+        "distinct_feasible_edits": 49,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 10,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.82908,
+            0.25301,
+            0.9973,
+            0.93163
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.83037,
+            0.68012,
+            0.49,
+            0.68012
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.5987211554602254e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -73.90590320355386
+        },
+        "distinct_feasible_edits": 46,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 11,
+        "request": {
+          "family_id": 4,
+          "p": [
+            0.58143,
+            0.50016,
+            0.96467,
+            0.59735
+          ],
+          "color_idx": 1,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            1.0,
+            0.7623,
+            0.65924,
+            0.56961
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.9984014443252818e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -337.136405439031
+        },
+        "distinct_feasible_edits": 55,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 12,
+        "request": {
+          "family_id": 5,
+          "p": [
+            0.88564,
+            0.70475,
+            0.92356,
+            0.01667
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 13,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.88495,
+            0.23632,
+            0.27246,
+            0.93161
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.3793103441628318e-05,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 14,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.59828,
+            0.85699,
+            0.29941,
+            0.98838
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.07778,
+            0.09837,
+            0.02687,
+            0.08766
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -0.025801326068176422
+        },
+        "distinct_feasible_edits": 44,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 15,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.1337,
+            0.48018,
+            0.04762,
+            0.62658
+          ],
+          "color_idx": 1,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.7763568394002505e-15,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 16,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.6455,
+            0.50454,
+            0.97112,
+            0.27524
+          ],
+          "color_idx": 3,
+          "variant": 1,
+          "allow_flip": false,
+          "local_edit": [
+            0.31445,
+            0.0,
+            0.0,
+            0.46663
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": -24.51098990898572
+        },
+        "distinct_feasible_edits": 48,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 17,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.79921,
+            0.07684,
+            0.89028,
+            0.88023
+          ],
+          "color_idx": 3,
+          "variant": 6,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 28,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 18,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.05219,
+            0.01734,
+            0.29387,
+            0.759
+          ],
+          "color_idx": 5,
+          "variant": 3,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 19,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.38473,
+            0.15158,
+            0.5709,
+            0.38589
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -1350.611907962385
+        },
+        "distinct_feasible_edits": 48,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 20,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.36879,
+            0.43371,
+            0.70208,
+            0.86916
+          ],
+          "color_idx": 6,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 1.7763568394002505e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 21,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.78703,
+            0.08899,
+            0.99238,
+            0.55607
+          ],
+          "color_idx": 1,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 29,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 22,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.64297,
+            0.94058,
+            0.90275,
+            0.51038
+          ],
+          "color_idx": 8,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.87467,
+            0.78024,
+            0.86669,
+            0.80025
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 1.1102230246251565e-14,
+          "valid_topology": true,
+          "volume_delta_mm3": -1490.2566425591322
+        },
+        "distinct_feasible_edits": 50,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 23,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.21007,
+            0.91468,
+            0.78707,
+            0.8372
+          ],
+          "color_idx": 3,
+          "variant": 0,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 4.827586207056811e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 24,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.89183,
+            0.23369,
+            0.67765,
+            0.35303
+          ],
+          "color_idx": 6,
+          "variant": 4,
+          "allow_flip": false,
+          "local_edit": [
+            0.33936,
+            0.11292,
+            0.08057,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 3.552713678800501e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -260.50096735409534
+        },
+        "distinct_feasible_edits": 50,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 25,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.03831,
+            0.62375,
+            0.0,
+            0.90271
+          ],
+          "color_idx": 7,
+          "variant": 1,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 26,
+        "request": {
+          "family_id": 2,
+          "p": [
+            0.9498,
+            0.21669,
+            0.71055,
+            0.74126
+          ],
+          "color_idx": 0,
+          "variant": 0,
+          "allow_flip": false,
+          "local_edit": [
+            0.19354,
+            0.18991,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": -11.137391979750646
+        },
+        "distinct_feasible_edits": 34,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 27,
+        "request": {
+          "family_id": 3,
+          "p": [
+            0.03818,
+            0.07536,
+            0.63003,
+            0.67121
+          ],
+          "color_idx": 1,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 0.0,
+          "valid_topology": true,
+          "volume_delta_mm3": 0.0
+        },
+        "distinct_feasible_edits": 23,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": true,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 28,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.22278,
+            0.27749,
+            1.0,
+            0.82919
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 3.448275861472894e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 29,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.2849,
+            0.23682,
+            0.7565,
+            0.71355
+          ],
+          "color_idx": 3,
+          "variant": 2,
+          "allow_flip": false,
+          "local_edit": [
+            0.40727,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 6.217248937900877e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -6.153841959969213
+        },
+        "distinct_feasible_edits": 24,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 30,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.79221,
+            0.01314,
+            0.10061,
+            0.78608
+          ],
+          "color_idx": 7,
+          "variant": 6,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 31,
+        "request": {
+          "family_id": 6,
+          "p": [
+            0.17065,
+            0.1976,
+            0.66122,
+            0.98742
+          ],
+          "color_idx": 4,
+          "variant": 2,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 8.965517240966392e-05,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": true,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 32,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.49021,
+            0.90231,
+            0.6561,
+            0.82023
+          ],
+          "color_idx": 2,
+          "variant": 3,
+          "allow_flip": false,
+          "local_edit": [
+            0.86988,
+            0.39035,
+            1.0,
+            0.31756
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 3.552713678800501e-15,
+          "gauge_error_mm": 7.993605777301127e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -3553.3845095795114
+        },
+        "distinct_feasible_edits": 51,
+        "bounds_delta_mm": 3.552713678800501e-15,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": false
+        }
+      },
+      {
+        "id": 33,
+        "request": {
+          "family_id": 1,
+          "p": [
+            0.77624,
+            0.0,
+            0.10407,
+            0.96292
+          ],
+          "color_idx": 5,
+          "variant": 7,
+          "allow_flip": false
+        },
+        "local_target": false,
+        "local_fit": null,
+        "distinct_feasible_edits": 0,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": true,
+        "exp10_pass": true,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": false,
+          "floating_flag": false,
+          "overhang_flag": false,
+          "thin_wall_flag": true
+        }
+      },
+      {
+        "id": 34,
+        "request": {
+          "family_id": 0,
+          "p": [
+            0.11686,
+            0.23684,
+            0.62393,
+            0.06987
+          ],
+          "color_idx": 7,
+          "variant": 5,
+          "allow_flip": false,
+          "local_edit": [
+            0.26166,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "local_target": true,
+        "local_fit": {
+          "bounds_delta_mm": 0.0,
+          "gauge_error_mm": 4.884981308350689e-15,
+          "valid_topology": true,
+          "volume_delta_mm3": -2.472339033125536
+        },
+        "distinct_feasible_edits": 48,
+        "bounds_delta_mm": 0.0,
+        "exp9_pass": false,
+        "exp10_pass": false,
+        "audit_flags": {
+          "bed_adhesion_flag": false,
+          "bridge_flag": true,
+          "floating_flag": false,
+          "overhang_flag": true,
+          "thin_wall_flag": true
+        }
+      }
+    ],
+    "gained": [
+      11
+    ],
+    "lost": []
+  }
+}

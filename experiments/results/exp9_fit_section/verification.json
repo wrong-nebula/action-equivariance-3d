@@ -1,0 +1,82 @@
+{
+  "random_mutation": {
+    "passes": 1,
+    "retained_from_exp8": 1,
+    "new_passes": 0,
+    "passes_by_family": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "original_exp8_passing_outputs_meeting_fit": 0,
+    "max_bounds_delta_mm": 4.137931034620124e-05
+  },
+  "forma_dfm_tiny": {
+    "passes": 7,
+    "retained_from_exp8": 6,
+    "new_passes": 1,
+    "passes_by_family": [
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "original_exp8_passing_outputs_meeting_fit": 0,
+    "max_bounds_delta_mm": 8.965517240966392e-05
+  },
+  "dinov2_forma_jepa": {
+    "passes": 7,
+    "retained_from_exp8": 6,
+    "new_passes": 1,
+    "passes_by_family": [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "original_exp8_passing_outputs_meeting_fit": 0,
+    "max_bounds_delta_mm": 8.965517240966392e-05
+  },
+  "section": {
+    "all": {
+      "configs": 704,
+      "meshes": 88,
+      "thin_wall_flags": 288,
+      "auroc": {
+        "224": 0.6021092080662392,
+        "448": 0.6153720953525641
+      },
+      "delta": 0.013262887286324854,
+      "paired_mesh_bootstrap_95ci": [
+        -0.020049623215162442,
+        0.04787105232747835
+      ],
+      "valid_resamples": 2000
+    },
+    "wall_0.6_to_1.0_mm": {
+      "configs": 28,
+      "meshes": 7,
+      "thin_wall_flags": 16,
+      "auroc": {
+        "224": 0.46875,
+        "448": 0.28125
+      },
+      "delta": -0.1875,
+      "paired_mesh_bootstrap_95ci": [
+        -0.328125,
+        -0.09375
+      ],
+      "valid_resamples": 1961
+    }
+  }
+}

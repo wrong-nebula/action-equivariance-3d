@@ -1,0 +1,23 @@
+# 01_thin_flange.forma — Shaft Mounting Flange
+# Defect: critically thin flange plate (0.35 mm < 0.4 mm nozzle) and thin collar wall (0.35 mm)
+units("mm")
+
+outer_r = 32.0   # @pin  outer flange mating radius (mm)
+bolt_r = 24.0    # @pin  4x M5 bolt-circle radius (mm)
+bore_r = 9.0     # @pin  central drive shaft bore radius (mm)
+bolt_hole = 2.6  # @pin  M5 clearance hole radius (mm)
+
+plate_t = 0.35   # @range(0.35, 6.0)  base flange thickness (mm)
+boss_h = 8.0     # central shaft collar height (mm) — auto-discovered tunable scalar
+boss_wall = 0.35 # @range(0.35, 6.0)  central collar wall thickness (mm)
+
+_base = cyl(outer_r, plate_t, segs=48, z0=0.0)
+_boss = cyl(bore_r + boss_wall, plate_t + boss_h, segs=40, z0=0.0)
+_cut_h = plate_t + boss_h + 6.0
+
+flange = _base
+  | add(_boss)
+  | cut(cyl(bore_r, _cut_h, segs=40, z0=-2.0))
+  | cut(cyl(bolt_hole, _cut_h, segs=24, z0=-2.0), at=[(bolt_r*cos(2*pi*i/4), bolt_r*sin(2*pi*i/4), 0.0) for i in range(4)])
+  | align_z0(0.0)
+  | mat("flange_steel", color=(0.42, 0.56, 0.78), metallic=0.2, roughness=0.45)

@@ -1,0 +1,46 @@
+{
+  "trained": {
+    "selection": {
+      "epoch": 30,
+      "threshold": -0.7699618339538574,
+      "validation_correct": 495
+    },
+    "test": {
+      "correct": 467,
+      "blind_correct": 235,
+      "through_correct": 232
+    },
+    "confirmation": {
+      "correct": 490,
+      "blind_correct": 252,
+      "through_correct": 238
+    },
+    "reconstruction": {
+      "correct": 121,
+      "blind_correct": 60,
+      "through_correct": 61
+    }
+  },
+  "random": {
+    "selection": {
+      "epoch": 30,
+      "threshold": 0.29790306091308594,
+      "validation_correct": 478
+    },
+    "test": {
+      "correct": 484,
+      "blind_correct": 256,
+      "through_correct": 228
+    },
+    "confirmation": {
+      "correct": 502,
+      "blind_correct": 256,
+      "through_correct": 246
+    },
+    "reconstruction": {
+      "correct": 121,
+      "blind_correct": 64,
+      "through_correct": 57
+    }
+  }
+}

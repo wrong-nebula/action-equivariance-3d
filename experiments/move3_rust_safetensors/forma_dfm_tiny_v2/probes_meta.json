@@ -1,0 +1,22 @@
+{
+  "format": "forma.dfm_probes/v1",
+  "source_file": "forma_dfm_tiny_v2_probes.npz",
+  "feature_dim": 2304,
+  "num_views": 4,
+  "per_view_dim": 576,
+  "pooling": "cls_mean_max",
+  "logit_clip": [
+    -30.0,
+    30.0
+  ],
+  "pass_threshold": 0.5,
+  "primary_check": "printable",
+  "checks": [
+    "printable",
+    "overhangs",
+    "bridges",
+    "thin_wall",
+    "bed_adhesion",
+    "floating_islands"
+  ]
+}

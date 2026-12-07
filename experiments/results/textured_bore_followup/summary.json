@@ -1,0 +1,180 @@
+{
+  "Trained CAD, localized patches": {
+    "correct": {
+      "test": 449,
+      "confirmation": 419
+    },
+    "bore_iou": 0.7347238029336565,
+    "correct_topology": 113,
+    "minus": {
+      "Untrained seed 99, localized patches": {
+        "test": [
+          0.001953125,
+          -0.00390625,
+          0.00786132812499929
+        ],
+        "confirmation": [
+          0.005859375,
+          -0.00390625,
+          0.015625
+        ],
+        "bore_iou": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "strict_192_iou": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Untrained seed 7, localized patches": {
+        "test": [
+          0.005859375,
+          0.0,
+          0.013671875
+        ],
+        "confirmation": [
+          0.01171875,
+          0.0,
+          0.025390625
+        ],
+        "bore_iou": [
+          0.008363281286299599,
+          -0.002461616002677523,
+          0.023887592980193127
+        ],
+        "strict_192_iou": [
+          0.008363281286299599,
+          -0.002461616002677523,
+          0.023887592980193127
+        ]
+      },
+      "Trained CAD, whole-image token": {
+        "test": [
+          0.220703125,
+          0.189453125,
+          0.251953125
+        ],
+        "confirmation": [
+          0.16796875,
+          0.13671875,
+          0.19921875
+        ],
+        "bore_iou": [
+          0.07534376456553163,
+          0.038394399807784495,
+          0.11364083236427404
+        ],
+        "strict_192_iou": [
+          0.07520096484371726,
+          0.03835463764904831,
+          0.11358184668769931
+        ]
+      }
+    },
+    "strict_192_iou": 0.7344036569963691,
+    "strict_192_correct": 113
+  },
+  "Untrained seed 99, localized patches": {
+    "correct": {
+      "test": 448,
+      "confirmation": 416
+    },
+    "bore_iou": 0.7347238029336565,
+    "correct_topology": 113,
+    "strict_192_iou": 0.7344036569963691,
+    "strict_192_correct": 113
+  },
+  "Untrained seed 7, localized patches": {
+    "correct": {
+      "test": 446,
+      "confirmation": 413
+    },
+    "bore_iou": 0.726360521647357,
+    "correct_topology": 110,
+    "strict_192_iou": 0.7260403757100695,
+    "strict_192_correct": 110
+  },
+  "Trained CAD, whole-image token": {
+    "correct": {
+      "test": 336,
+      "confirmation": 333
+    },
+    "bore_iou": 0.659380038368125,
+    "correct_topology": 87,
+    "strict_192_iou": 0.6592026921526518,
+    "strict_192_correct": 87
+  },
+  "Untrained seed 99, whole-image token": {
+    "correct": {
+      "test": 353,
+      "confirmation": 326
+    },
+    "bore_iou": 0.6816527929398688,
+    "correct_topology": 92,
+    "strict_192_iou": 0.6814922261413815,
+    "strict_192_correct": 92
+  },
+  "Trained CAD, grayscale all-patch head": {
+    "correct": {
+      "test": 408,
+      "confirmation": 396
+    },
+    "bore_iou": 0.7345120985963051,
+    "correct_topology": 108,
+    "minus": {
+      "Untrained seed 99, grayscale all-patch head": {
+        "test": [
+          0.080078125,
+          0.044921875,
+          0.115234375
+        ],
+        "confirmation": [
+          0.09765625,
+          0.0625,
+          0.1328125
+        ],
+        "bore_iou": [
+          0.04179083043842901,
+          0.0016135900513854077,
+          0.08135347218557777
+        ],
+        "strict_192_iou": [
+          0.042010790431196016,
+          0.001768921241099294,
+          0.08174489875104324
+        ]
+      }
+    },
+    "strict_192_iou": 0.7344581736651705,
+    "strict_192_correct": 108
+  },
+  "Untrained seed 99, grayscale all-patch head": {
+    "correct": {
+      "test": 367,
+      "confirmation": 346
+    },
+    "bore_iou": 0.692721268157876,
+    "correct_topology": 97,
+    "strict_192_iou": 0.6924473832339746,
+    "strict_192_correct": 97
+  },
+  "Original underside opening rule": {
+    "correct": {
+      "test": 249,
+      "confirmation": 247
+    },
+    "bore_iou": 0.5905209454374657,
+    "correct_topology": 62,
+    "strict_192_iou": 0.5892790297767774,
+    "strict_192_correct": 62
+  },
+  "Unconstrained search": {
+    "bore_iou": 0.6384611659786226,
+    "correct_topology": 77,
+    "strict_192_iou": 0.6374493307011107,
+    "strict_192_correct": 77
+  }
+}

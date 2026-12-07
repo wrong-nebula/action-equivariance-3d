@@ -1,0 +1,22 @@
+# 02_electronics_enclosure.forma — Shelled PCB Electronics Enclosure
+# Defect: critically thin walls (0.35 mm) + wide unsupported bridge over front cable port (34 mm)
+units("mm")
+
+pcb_w = 56.0     # @pin  internal PCB cavity width (mm)
+pcb_d = 42.0     # @pin  internal PCB cavity depth (mm)
+port_h = 8.0     # @pin  front I/O port slot height (mm)
+
+wall_t = 1.8     # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)
+box_h = 22.09    # @range(14.0, 32.0) overall enclosure height (mm)
+port_w = 32.29   # @range(5.0, 36.0)  front I/O port span width (mm)
+port_z = 6.43    # @range(2.0, 10.0)  port sill offset above floor (mm)
+
+_outer_w = pcb_w + 2.0 * wall_t
+_outer_d = pcb_d + 2.0 * wall_t
+_port_zc = wall_t + port_z + 0.5 * port_h
+
+enclosure = box(_outer_w, _outer_d, box_h, z0=0.0)
+  | cut(box(pcb_w, pcb_d, box_h + 4.0, z0=wall_t))
+  | cut(box(port_w, wall_t + 8.0, port_h), at=(0.0, -0.5 * _outer_d, _port_zc))
+  | align_z0(0.0)
+  | mat("abs_slate", color=(0.38, 0.52, 0.64), roughness=0.5)

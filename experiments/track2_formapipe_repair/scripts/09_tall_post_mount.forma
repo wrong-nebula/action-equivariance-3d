@@ -1,0 +1,22 @@
+# 09_tall_post_mount.forma — Tall Optical Sensor Mast Post
+# Defect: severe bed-adhesion tip-over instability (height=64 mm on tiny 9 mm diameter base!)
+units("mm")
+
+mount_r = 6.5    # @pin  top optical sensor mount radius (mm)
+post_h = 64.0    # @pin  sensor elevation height above datum (mm)
+
+base_r = 4.5     # @range(4.0, 22.0)  build-plate base foot radius (mm)
+base_h = 2.5     # @range(2.0, 10.0)  base foot thickness (mm)
+stem_r = 4.0     # @range(2.5, 11.0)  central mast column radius (mm)
+taper_h = 2.0    # @range(1.5, 16.0)  upper head transition taper height (mm)
+
+_head_h = 6.0
+_z_taper0 = post_h - _head_h - taper_h
+_z_taper1 = post_h - _head_h
+
+post_mount = cyl(base_r, base_h, segs=40, z0=0.0)
+  | add(cyl(stem_r, _z_taper0 + 0.5, segs=36, z0=0.0))
+  | add(cone(stem_r, mount_r, taper_h + 0.4, segs=36, z0=_z_taper0 - 0.2))
+  | add(cyl(mount_r, _head_h + 0.2, segs=36, z0=_z_taper1 - 0.2))
+  | align_z0(0.0)
+  | mat("mast_red", color=(0.76, 0.34, 0.32), roughness=0.45)

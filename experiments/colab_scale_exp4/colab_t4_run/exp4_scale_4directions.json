@@ -1,0 +1,333 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.6,
+    "bf16_supported": true,
+    "recommended_precision": "bf16",
+    "recommended_preset": "t4-15m"
+  },
+  "model_preset": {
+    "name": "vit-tiny",
+    "img_size": 128,
+    "patch_size": 16,
+    "embed_dim": 192,
+    "enc_depth": 12,
+    "enc_heads": 3,
+    "pred_depth": 4,
+    "pred_heads": 6,
+    "mlp_ratio": 4.0
+  },
+  "smoke_test": false,
+  "direction_1_cad_backbone": {
+    "untrained": {
+      "volume_r2": 0.9658,
+      "volume_mae": 0.019,
+      "surface_area_r2": 0.3998,
+      "bore_r_r2": 0.9836,
+      "min_wall_r2": 0.5035,
+      "section_area_r2": 0.7923,
+      "genus_acc": 0.8194,
+      "genus_macro_f1": 0.8136,
+      "patch_spatial_coherence": 0.0487,
+      "mean_cad_score": 0.7441
+    },
+    "trained": {
+      "volume_r2": 0.9949,
+      "volume_mae": 0.0073,
+      "surface_area_r2": 0.8528,
+      "bore_r_r2": 0.9991,
+      "min_wall_r2": 0.9383,
+      "section_area_r2": 0.9218,
+      "genus_acc": 0.881,
+      "genus_macro_f1": 0.8785,
+      "patch_spatial_coherence": 0.1806,
+      "mean_cad_score": 0.9313
+    }
+  },
+  "direction_2_visual_dfm_qa": {
+    "untrained": {
+      "linear": {
+        "thin_wall_risk": {
+          "acc": 0.8333,
+          "macro_f1": 0.8157,
+          "precision": 0.7333,
+          "recall": 0.7857,
+          "auroc": 0.9088,
+          "pr_auc": 0.8344,
+          "pos_rate": 0.3333
+        },
+        "breakthrough_risk": {
+          "acc": 0.8333,
+          "macro_f1": 0.8306,
+          "precision": 0.7946,
+          "recall": 0.8241,
+          "auroc": 0.9258,
+          "pr_auc": 0.907,
+          "pos_rate": 0.4286
+        },
+        "overall_dfm_fail": {
+          "acc": 0.748,
+          "macro_f1": 0.7438,
+          "precision": 0.7189,
+          "recall": 0.7027,
+          "auroc": 0.8045,
+          "pr_auc": 0.7959,
+          "pos_rate": 0.4405
+        },
+        "tight_clearance_risk": {
+          "acc": 0.7103,
+          "macro_f1": 0.6923,
+          "precision": 0.5198,
+          "recall": 0.7613,
+          "auroc": 0.8087,
+          "pr_auc": 0.6401,
+          "pos_rate": 0.3075
+        },
+        "mean_auroc": 0.8619,
+        "mean_macro_f1": 0.7706
+      },
+      "mlp": {
+        "thin_wall_risk": {
+          "acc": 0.8571,
+          "macro_f1": 0.8433,
+          "precision": 0.7581,
+          "recall": 0.8393,
+          "auroc": 0.9249,
+          "pr_auc": 0.8501,
+          "pos_rate": 0.3333
+        },
+        "breakthrough_risk": {
+          "acc": 0.8214,
+          "macro_f1": 0.8155,
+          "precision": 0.8182,
+          "recall": 0.75,
+          "auroc": 0.9129,
+          "pr_auc": 0.8916,
+          "pos_rate": 0.4286
+        },
+        "overall_dfm_fail": {
+          "acc": 0.6845,
+          "macro_f1": 0.6828,
+          "precision": 0.6286,
+          "recall": 0.6937,
+          "auroc": 0.7628,
+          "pr_auc": 0.7557,
+          "pos_rate": 0.4405
+        },
+        "tight_clearance_risk": {
+          "acc": 0.7956,
+          "macro_f1": 0.7654,
+          "precision": 0.6548,
+          "recall": 0.7097,
+          "auroc": 0.859,
+          "pr_auc": 0.7469,
+          "pos_rate": 0.3075
+        },
+        "mean_auroc": 0.8649,
+        "mean_macro_f1": 0.7768
+      }
+    },
+    "trained": {
+      "linear": {
+        "thin_wall_risk": {
+          "acc": 0.9405,
+          "macro_f1": 0.9347,
+          "precision": 0.871,
+          "recall": 0.9643,
+          "auroc": 0.9924,
+          "pr_auc": 0.9858,
+          "pos_rate": 0.3333
+        },
+        "breakthrough_risk": {
+          "acc": 0.8889,
+          "macro_f1": 0.8885,
+          "precision": 0.8101,
+          "recall": 0.9676,
+          "auroc": 0.9676,
+          "pr_auc": 0.9588,
+          "pos_rate": 0.4286
+        },
+        "overall_dfm_fail": {
+          "acc": 0.7917,
+          "macro_f1": 0.7904,
+          "precision": 0.7407,
+          "recall": 0.8108,
+          "auroc": 0.8874,
+          "pr_auc": 0.8932,
+          "pos_rate": 0.4405
+        },
+        "tight_clearance_risk": {
+          "acc": 0.869,
+          "macro_f1": 0.8479,
+          "precision": 0.7764,
+          "recall": 0.8065,
+          "auroc": 0.9512,
+          "pr_auc": 0.8992,
+          "pos_rate": 0.3075
+        },
+        "mean_auroc": 0.9496,
+        "mean_macro_f1": 0.8654
+      },
+      "mlp": {
+        "thin_wall_risk": {
+          "acc": 0.9524,
+          "macro_f1": 0.9469,
+          "precision": 0.9138,
+          "recall": 0.9464,
+          "auroc": 0.9905,
+          "pr_auc": 0.9833,
+          "pos_rate": 0.3333
+        },
+        "breakthrough_risk": {
+          "acc": 0.8988,
+          "macro_f1": 0.8964,
+          "precision": 0.891,
+          "recall": 0.8704,
+          "auroc": 0.9674,
+          "pr_auc": 0.9574,
+          "pos_rate": 0.4286
+        },
+        "overall_dfm_fail": {
+          "acc": 0.8056,
+          "macro_f1": 0.8022,
+          "precision": 0.787,
+          "recall": 0.7658,
+          "auroc": 0.9051,
+          "pr_auc": 0.9085,
+          "pos_rate": 0.4405
+        },
+        "tight_clearance_risk": {
+          "acc": 0.8948,
+          "macro_f1": 0.8772,
+          "precision": 0.8228,
+          "recall": 0.8387,
+          "auroc": 0.958,
+          "pr_auc": 0.9129,
+          "pos_rate": 0.3075
+        },
+        "mean_auroc": 0.9552,
+        "mean_macro_f1": 0.8807
+      }
+    }
+  },
+  "direction_3_robotics_contact": {
+    "untrained": {
+      "pose_xyz_r2": 0.7043,
+      "pose_xyz_mae": 0.2755,
+      "clr_socket_r2": 0.6489,
+      "clr_socket_mae": 0.2114,
+      "clr_obstacle_r2": 0.344,
+      "clr_obstacle_mae": 0.1982,
+      "contact_4way_acc": 0.875,
+      "contact_4way_macro_f1": 0.6073,
+      "patch_spatial_coherence": 0.1383,
+      "mean_robotics_score": 0.6431
+    },
+    "trained": {
+      "pose_xyz_r2": 0.9389,
+      "pose_xyz_mae": 0.0896,
+      "clr_socket_r2": 0.9328,
+      "clr_socket_mae": 0.0785,
+      "clr_obstacle_r2": 0.8627,
+      "clr_obstacle_mae": 0.0839,
+      "contact_4way_acc": 0.9623,
+      "contact_4way_macro_f1": 0.8382,
+      "patch_spatial_coherence": 0.0284,
+      "mean_robotics_score": 0.9242
+    }
+  },
+  "direction_4_critic_and_inverse_cad": {
+    "visual_critic": {
+      "untrained": {
+        "num_pairs": 200,
+        "pearson_r_neg_l2": 0.3548,
+        "spearman_rho_neg_l2": 0.3976,
+        "pearson_r_cosine": 0.3136,
+        "spearman_rho_cosine": 0.4,
+        "single_critic_ms_median": 4.74,
+        "batched_critic_ms_per_part": 0.35
+      },
+      "trained": {
+        "num_pairs": 200,
+        "pearson_r_neg_l2": 0.6086,
+        "spearman_rho_neg_l2": 0.6236,
+        "pearson_r_cosine": 0.4339,
+        "spearman_rho_cosine": 0.4085,
+        "single_critic_ms_median": 4.82,
+        "batched_critic_ms_per_part": 0.366
+      }
+    },
+    "inverse_cad_refiner": {
+      "untrained_cem": {
+        "planner": "cem",
+        "num_targets": 10,
+        "init_iou_mean": 0.9171,
+        "final_iou_mean": 0.9134,
+        "iou_gain": -0.0036,
+        "param_nmae": 0.3621,
+        "topo_match_pct": 50.0,
+        "watertight_pct": 100.0,
+        "plan_ms_median": 125.04,
+        "forma_csg_ms_median": 1.94,
+        "mean_iou_curve": [
+          0.9171,
+          0.9174,
+          0.9172,
+          0.9179,
+          0.9171,
+          0.9159,
+          0.9152,
+          0.9157,
+          0.9134
+        ]
+      },
+      "trained_cem": {
+        "planner": "cem",
+        "num_targets": 10,
+        "init_iou_mean": 0.9171,
+        "final_iou_mean": 0.9575,
+        "iou_gain": 0.0404,
+        "param_nmae": 0.1886,
+        "topo_match_pct": 80.0,
+        "watertight_pct": 100.0,
+        "plan_ms_median": 121.65,
+        "forma_csg_ms_median": 1.97,
+        "mean_iou_curve": [
+          0.9171,
+          0.9216,
+          0.929,
+          0.937,
+          0.9416,
+          0.9484,
+          0.9547,
+          0.9533,
+          0.9575
+        ]
+      },
+      "trained_mppi": {
+        "planner": "mppi",
+        "num_targets": 10,
+        "init_iou_mean": 0.9171,
+        "final_iou_mean": 0.9299,
+        "iou_gain": 0.0128,
+        "param_nmae": 0.1667,
+        "topo_match_pct": 90.0,
+        "watertight_pct": 100.0,
+        "plan_ms_median": 125.63,
+        "forma_csg_ms_median": 2.02,
+        "mean_iou_curve": [
+          0.9171,
+          0.921,
+          0.9366,
+          0.9419,
+          0.9457,
+          0.9356,
+          0.9513,
+          0.9465,
+          0.9299
+        ]
+      }
+    }
+  }
+}

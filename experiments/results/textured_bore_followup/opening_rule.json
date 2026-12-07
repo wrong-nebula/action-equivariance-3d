@@ -1,0 +1,203 @@
+{
+  "test": {
+    "legacy_uniform": {
+      "correct": 511,
+      "n": 512,
+      "blind_correct": 256,
+      "through_correct": 255,
+      "by_texture": {
+        "brushed": 128,
+        "mottled": 128,
+        "banded": 128,
+        "crosshatched": 127
+      }
+    },
+    "flat_fixed": {
+      "correct": 512,
+      "n": 512,
+      "blind_correct": 256,
+      "through_correct": 256,
+      "by_texture": {
+        "brushed": 128,
+        "mottled": 128,
+        "banded": 128,
+        "crosshatched": 128
+      }
+    },
+    "flat_relit": {
+      "correct": 510,
+      "n": 512,
+      "blind_correct": 255,
+      "through_correct": 255,
+      "by_texture": {
+        "brushed": 127,
+        "mottled": 127,
+        "banded": 128,
+        "crosshatched": 128
+      }
+    },
+    "textured_fixed": {
+      "correct": 251,
+      "n": 512,
+      "blind_correct": 195,
+      "through_correct": 56,
+      "by_texture": {
+        "brushed": 64,
+        "mottled": 59,
+        "banded": 64,
+        "crosshatched": 64
+      }
+    },
+    "textured_relit": {
+      "correct": 249,
+      "n": 512,
+      "blind_correct": 204,
+      "through_correct": 45,
+      "by_texture": {
+        "brushed": 64,
+        "mottled": 57,
+        "banded": 64,
+        "crosshatched": 64
+      }
+    },
+    "combined_minus_legacy": [
+      -0.51171875,
+      -0.525390625,
+      -0.498046875
+    ]
+  },
+  "confirmation": {
+    "legacy_uniform": {
+      "correct": 512,
+      "n": 512,
+      "blind_correct": 256,
+      "through_correct": 256,
+      "by_texture": {
+        "brushed": 128,
+        "mottled": 128,
+        "banded": 128,
+        "crosshatched": 128
+      }
+    },
+    "flat_fixed": {
+      "correct": 512,
+      "n": 512,
+      "blind_correct": 256,
+      "through_correct": 256,
+      "by_texture": {
+        "brushed": 128,
+        "mottled": 128,
+        "banded": 128,
+        "crosshatched": 128
+      }
+    },
+    "flat_relit": {
+      "correct": 512,
+      "n": 512,
+      "blind_correct": 256,
+      "through_correct": 256,
+      "by_texture": {
+        "brushed": 128,
+        "mottled": 128,
+        "banded": 128,
+        "crosshatched": 128
+      }
+    },
+    "textured_fixed": {
+      "correct": 253,
+      "n": 512,
+      "blind_correct": 194,
+      "through_correct": 59,
+      "by_texture": {
+        "brushed": 64,
+        "mottled": 61,
+        "banded": 64,
+        "crosshatched": 64
+      }
+    },
+    "textured_relit": {
+      "correct": 247,
+      "n": 512,
+      "blind_correct": 203,
+      "through_correct": 44,
+      "by_texture": {
+        "brushed": 64,
+        "mottled": 56,
+        "banded": 64,
+        "crosshatched": 63
+      }
+    },
+    "combined_minus_legacy": [
+      -0.517578125,
+      -0.53125,
+      -0.505859375
+    ]
+  },
+  "reconstruction": {
+    "legacy_uniform": {
+      "correct": 127,
+      "n": 128,
+      "blind_correct": 64,
+      "through_correct": 63,
+      "by_texture": {
+        "brushed": 32,
+        "mottled": 32,
+        "banded": 31,
+        "crosshatched": 32
+      }
+    },
+    "flat_fixed": {
+      "correct": 128,
+      "n": 128,
+      "blind_correct": 64,
+      "through_correct": 64,
+      "by_texture": {
+        "brushed": 32,
+        "mottled": 32,
+        "banded": 32,
+        "crosshatched": 32
+      }
+    },
+    "flat_relit": {
+      "correct": 125,
+      "n": 128,
+      "blind_correct": 62,
+      "through_correct": 63,
+      "by_texture": {
+        "brushed": 31,
+        "mottled": 32,
+        "banded": 30,
+        "crosshatched": 32
+      }
+    },
+    "textured_fixed": {
+      "correct": 64,
+      "n": 128,
+      "blind_correct": 47,
+      "through_correct": 17,
+      "by_texture": {
+        "brushed": 16,
+        "mottled": 16,
+        "banded": 16,
+        "crosshatched": 16
+      }
+    },
+    "textured_relit": {
+      "correct": 62,
+      "n": 128,
+      "blind_correct": 48,
+      "through_correct": 14,
+      "by_texture": {
+        "brushed": 16,
+        "mottled": 14,
+        "banded": 16,
+        "crosshatched": 16
+      }
+    },
+    "combined_minus_legacy": [
+      -0.5078125,
+      -0.5390625,
+      -0.484375
+    ]
+  }
+}

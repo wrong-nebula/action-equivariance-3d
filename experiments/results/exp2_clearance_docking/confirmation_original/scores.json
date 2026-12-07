@@ -1,0 +1,340 @@
+{
+  "splits": {
+    "train": [
+      640,
+      27001
+    ],
+    "val": [
+      160,
+      27002
+    ],
+    "test": [
+      512,
+      27003
+    ],
+    "confirm": [
+      512,
+      27004
+    ]
+  },
+  "actions_mm": [
+    [
+      -0.8,
+      -0.8
+    ],
+    [
+      -0.8,
+      0.0
+    ],
+    [
+      -0.8,
+      0.8
+    ],
+    [
+      0.0,
+      -0.8
+    ],
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.8
+    ],
+    [
+      0.8,
+      -0.8
+    ],
+    [
+      0.8,
+      0.0
+    ],
+    [
+      0.8,
+      0.8
+    ]
+  ],
+  "training_palettes": 1,
+  "results": {
+    "confirm": {
+      "direct": 0.5,
+      "random_expected": 0.28396267361111116,
+      "oracle": 0.875,
+      "methods": {
+        "metrology": {
+          "alpha": 100.0,
+          "margin_mae_mm": 0.13432338738100774,
+          "direct_fit_accuracy": 0.84765625,
+          "direct_fit_auc": 0.8680171966552734,
+          "pair_ranking": 0.7705078125,
+          "pair_ranking_ci95": [
+            0.734375,
+            0.8037109375
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.5029239766081871,
+            "0.16": 0.8099415204678363,
+            "0.32": 1.0
+          },
+          "successful": 893,
+          "success_rate": 0.8720703125,
+          "success_ci95": [
+            0.8534912109375,
+            0.8896728515624999
+          ],
+          "delta_ci95_vs_direct": [
+            0.3534912109375,
+            0.38967285156249987
+          ],
+          "rescued": 381,
+          "spoiled": 0,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.1806640625,
+            0.228515625
+          ]
+        },
+        "pixels": {
+          "alpha": 10.0,
+          "margin_mae_mm": 0.16789359917151603,
+          "direct_fit_accuracy": 0.693359375,
+          "direct_fit_auc": 0.7673683166503906,
+          "pair_ranking": 0.880859375,
+          "pair_ranking_ci95": [
+            0.853515625,
+            0.908203125
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.7309941520467836,
+            "0.16": 0.9298245614035088,
+            "0.32": 0.9823529411764705
+          },
+          "successful": 876,
+          "success_rate": 0.85546875,
+          "success_ci95": [
+            0.8349609375,
+            0.8759765625
+          ],
+          "delta_ci95_vs_direct": [
+            0.3349609375,
+            0.3759765625
+          ],
+          "rescued": 369,
+          "spoiled": 5,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.1650390625,
+            0.2119140625
+          ]
+        },
+        "untrained": {
+          "alpha": 10.0,
+          "margin_mae_mm": 0.3182783659998786,
+          "direct_fit_accuracy": 0.5498046875,
+          "direct_fit_auc": 0.6161537170410156,
+          "pair_ranking": 0.685546875,
+          "pair_ranking_ci95": [
+            0.646484375,
+            0.7265625
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.5497076023391813,
+            "0.16": 0.6374269005847953,
+            "0.32": 0.8705882352941177
+          },
+          "successful": 684,
+          "success_rate": 0.66796875,
+          "success_ci95": [
+            0.6406005859375,
+            0.6943359375
+          ],
+          "delta_ci95_vs_direct": [
+            0.1406005859375,
+            0.1943359375
+          ],
+          "rescued": 210,
+          "spoiled": 38,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.0,
+            0.0
+          ]
+        },
+        "dock_jepa": {
+          "alpha": 10.0,
+          "margin_mae_mm": 0.2968135078784445,
+          "direct_fit_accuracy": 0.5390625,
+          "direct_fit_auc": 0.5800857543945312,
+          "pair_ranking": 0.712890625,
+          "pair_ranking_ci95": [
+            0.671875,
+            0.75390625
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.6491228070175439,
+            "0.16": 0.6900584795321637,
+            "0.32": 0.8
+          },
+          "successful": 714,
+          "success_rate": 0.697265625,
+          "success_ci95": [
+            0.669921875,
+            0.7236328125
+          ],
+          "delta_ci95_vs_direct": [
+            0.169921875,
+            0.2236328125
+          ],
+          "rescued": 238,
+          "spoiled": 36,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            -0.001953125,
+            0.0615234375
+          ]
+        }
+      }
+    },
+    "confirm_swap": {
+      "direct": 0.5,
+      "random_expected": 0.28396267361111116,
+      "oracle": 0.875,
+      "methods": {
+        "metrology": {
+          "alpha": 100.0,
+          "margin_mae_mm": 0.12891266920938457,
+          "direct_fit_accuracy": 0.84765625,
+          "direct_fit_auc": 0.8862628936767578,
+          "pair_ranking": 0.794921875,
+          "pair_ranking_ci95": [
+            0.7607177734375,
+            0.826171875
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.5467836257309941,
+            "0.16": 0.8391812865497076,
+            "0.32": 1.0
+          },
+          "successful": 893,
+          "success_rate": 0.8720703125,
+          "success_ci95": [
+            0.8534912109375,
+            0.8896728515624999
+          ],
+          "delta_ci95_vs_direct": [
+            0.3534912109375,
+            0.38967285156249987
+          ],
+          "rescued": 381,
+          "spoiled": 0,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.6640625,
+            0.7236328125
+          ]
+        },
+        "pixels": {
+          "alpha": 10.0,
+          "margin_mae_mm": 0.6903849022451072,
+          "direct_fit_accuracy": 0.49609375,
+          "direct_fit_auc": 0.4848365783691406,
+          "pair_ranking": 0.3984375,
+          "pair_ranking_ci95": [
+            0.35546875,
+            0.439453125
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.38011695906432746,
+            "0.16": 0.3333333333333333,
+            "0.32": 0.4823529411764706
+          },
+          "successful": 516,
+          "success_rate": 0.50390625,
+          "success_ci95": [
+            0.4814453125,
+            0.52734375
+          ],
+          "delta_ci95_vs_direct": [
+            -0.0185546875,
+            0.02734375
+          ],
+          "rescued": 80,
+          "spoiled": 76,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.2919921875,
+            0.3583984375
+          ]
+        },
+        "untrained": {
+          "alpha": 10.0,
+          "margin_mae_mm": 1.076995568032166,
+          "direct_fit_accuracy": 0.494140625,
+          "direct_fit_auc": 0.5030517578125,
+          "pair_ranking": 0.501953125,
+          "pair_ranking_ci95": [
+            0.458984375,
+            0.546875
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.47953216374269003,
+            "0.16": 0.47953216374269003,
+            "0.32": 0.5470588235294118
+          },
+          "successful": 183,
+          "success_rate": 0.1787109375,
+          "success_ci95": [
+            0.154296875,
+            0.20510253906249987
+          ],
+          "delta_ci95_vs_direct": [
+            -0.345703125,
+            -0.29489746093750013
+          ],
+          "rescued": 31,
+          "spoiled": 360,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.0,
+            0.0
+          ]
+        },
+        "dock_jepa": {
+          "alpha": 10.0,
+          "margin_mae_mm": 0.46781034274453054,
+          "direct_fit_accuracy": 0.51953125,
+          "direct_fit_auc": 0.5407218933105469,
+          "pair_ranking": 0.7265625,
+          "pair_ranking_ci95": [
+            0.689404296875,
+            0.765625
+          ],
+          "pair_ranking_by_epsilon": {
+            "0.08": 0.7368421052631579,
+            "0.16": 0.6842105263157895,
+            "0.32": 0.7588235294117647
+          },
+          "successful": 229,
+          "success_rate": 0.2236328125,
+          "success_ci95": [
+            0.1904296875,
+            0.2548828125
+          ],
+          "delta_ci95_vs_direct": [
+            -0.3095703125,
+            -0.2451171875
+          ],
+          "rescued": 78,
+          "spoiled": 361,
+          "oracle_feasible": 896,
+          "delta_ci95_vs_untrained": [
+            0.0009765625,
+            0.0869140625
+          ]
+        }
+      }
+    }
+  },
+  "checkpoint_sha256": "60985e776cc9774d466e248dbbe8d92bfb773388fa2517ca0656aba60eb3652f"
+}

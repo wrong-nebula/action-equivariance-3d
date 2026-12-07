@@ -1,0 +1,173 @@
+{
+  "methods": {
+    "random_mutation": {
+      "reachable": {
+        "before": 10,
+        "after": 11,
+        "gained": [
+          1
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 3,
+        "after": 4,
+        "gained": [
+          1
+        ],
+        "lost": []
+      }
+    },
+    "forma_dfm_tiny": {
+      "reachable": {
+        "before": 11,
+        "after": 15,
+        "gained": [
+          1,
+          6,
+          23,
+          31
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 8,
+        "after": 11,
+        "gained": [
+          1,
+          6,
+          31
+        ],
+        "lost": []
+      }
+    },
+    "dinov2_forma_jepa": {
+      "reachable": {
+        "before": 10,
+        "after": 12,
+        "gained": [
+          1,
+          23
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 8,
+        "after": 8,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "either_learned_critic": {
+      "reachable": {
+        "before": 11,
+        "after": 15,
+        "gained": [
+          1,
+          6,
+          23,
+          31
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 9,
+        "after": 12,
+        "gained": [
+          1,
+          6,
+          31
+        ],
+        "lost": []
+      }
+    }
+  },
+  "target_groups": {
+    "Bed adhesion and overhang": {
+      "parts": [
+        3,
+        10,
+        22,
+        27
+      ],
+      "reachable": [],
+      "selected": []
+    },
+    "Bridge": {
+      "parts": [
+        0,
+        2,
+        7,
+        9,
+        14,
+        16,
+        17,
+        19,
+        21,
+        24,
+        26,
+        29,
+        32,
+        34
+      ],
+      "reachable": [],
+      "selected": []
+    },
+    "Flare overhang": {
+      "parts": [
+        12
+      ],
+      "reachable": [],
+      "selected": []
+    },
+    "Floating feature": {
+      "parts": [
+        1,
+        6,
+        23,
+        28,
+        31
+      ],
+      "reachable": [
+        1,
+        6,
+        23,
+        31
+      ],
+      "selected": [
+        1,
+        6,
+        31
+      ]
+    }
+  },
+  "passing_proposal_slots_on_targets": {
+    "random_mutation": {
+      "1": {
+        "targeted": 44
+      }
+    },
+    "forma_dfm_tiny": {
+      "1": {
+        "targeted": 52
+      },
+      "6": {
+        "targeted": 15
+      },
+      "31": {
+        "targeted": 17
+      },
+      "23": {
+        "targeted": 2
+      }
+    },
+    "dinov2_forma_jepa": {
+      "1": {
+        "targeted": 19
+      },
+      "23": {
+        "targeted": 1
+      }
+    }
+  }
+}

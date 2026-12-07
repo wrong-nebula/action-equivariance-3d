@@ -1,0 +1,2991 @@
+{
+  "experiment": "track2_formapipe_autorepair",
+  "critic_checkpoint": "experiments/cleanjepa/results/exp8_rung3/checkpoints/forma_dfm_tiny_distilled.pt",
+  "probes_checkpoint": "experiments/cleanjepa/results/exp8_rung3/checkpoints/forma_dfm_tiny_probes.npz",
+  "zero_oracle_contract": "Inside the CEM optimization loop, states.bin and manifest.json are immediately deleted before reading pixels.bin; ONLY 4-view NDT Quartet pixels + geometric volume from forma eval are passed to Forma-DFM-Tiny.",
+  "summary": {
+    "n_scripts": 10,
+    "n_iters": 5,
+    "n_cands_per_iter": 10,
+    "eval_budget_per_script": 50,
+    "initial_pass_pct": 0.0,
+    "random_mutation": {
+      "n_scripts": 10,
+      "n_pass": 5,
+      "final_pass_pct": 50.0,
+      "watertight_pct": 100.0,
+      "pin_preservation_pct": 100.0,
+      "max_pin_drift_mm": 0.0,
+      "defect_elimination": {
+        "overhangs": {
+          "initial_count": 3,
+          "eliminated_count": 2,
+          "elimination_pct": 66.7
+        },
+        "bridges": {
+          "initial_count": 7,
+          "eliminated_count": 2,
+          "elimination_pct": 28.6
+        },
+        "thin_wall": {
+          "initial_count": 9,
+          "eliminated_count": 5,
+          "elimination_pct": 55.6
+        },
+        "bed_adhesion": {
+          "initial_count": 3,
+          "eliminated_count": 2,
+          "elimination_pct": 66.7
+        },
+        "floating_islands": {
+          "initial_count": 2,
+          "eliminated_count": 1,
+          "elimination_pct": 50.0
+        }
+      },
+      "mean_min_wall_recovery_mm": 1.895,
+      "mean_overhang_reduction_mm2": 322.4,
+      "median_vol_change_pct": 113.8,
+      "mean_sec_per_script": 1.23,
+      "total_sec": 12.29
+    },
+    "cem_zero_oracle": {
+      "n_scripts": 10,
+      "n_pass": 7,
+      "final_pass_pct": 70.0,
+      "watertight_pct": 100.0,
+      "pin_preservation_pct": 100.0,
+      "max_pin_drift_mm": 0.0,
+      "defect_elimination": {
+        "overhangs": {
+          "initial_count": 3,
+          "eliminated_count": 3,
+          "elimination_pct": 100.0
+        },
+        "bridges": {
+          "initial_count": 7,
+          "eliminated_count": 3,
+          "elimination_pct": 42.9
+        },
+        "thin_wall": {
+          "initial_count": 9,
+          "eliminated_count": 8,
+          "elimination_pct": 88.9
+        },
+        "bed_adhesion": {
+          "initial_count": 3,
+          "eliminated_count": 3,
+          "elimination_pct": 100.0
+        },
+        "floating_islands": {
+          "initial_count": 2,
+          "eliminated_count": 1,
+          "elimination_pct": 50.0
+        }
+      },
+      "mean_min_wall_recovery_mm": 2.03,
+      "mean_overhang_reduction_mm2": 530.2,
+      "median_vol_change_pct": 279.7,
+      "mean_sec_per_script": 5.36,
+      "total_sec": 53.58
+    },
+    "hybrid_top2": {
+      "n_scripts": 10,
+      "n_pass": 8,
+      "final_pass_pct": 80.0,
+      "watertight_pct": 100.0,
+      "pin_preservation_pct": 100.0,
+      "max_pin_drift_mm": 0.0,
+      "defect_elimination": {
+        "overhangs": {
+          "initial_count": 3,
+          "eliminated_count": 3,
+          "elimination_pct": 100.0
+        },
+        "bridges": {
+          "initial_count": 7,
+          "eliminated_count": 3,
+          "elimination_pct": 42.9
+        },
+        "thin_wall": {
+          "initial_count": 9,
+          "eliminated_count": 9,
+          "elimination_pct": 100.0
+        },
+        "bed_adhesion": {
+          "initial_count": 3,
+          "eliminated_count": 3,
+          "elimination_pct": 100.0
+        },
+        "floating_islands": {
+          "initial_count": 2,
+          "eliminated_count": 1,
+          "elimination_pct": 50.0
+        }
+      },
+      "mean_min_wall_recovery_mm": 2.132,
+      "mean_overhang_reduction_mm2": 530.2,
+      "median_vol_change_pct": 290.4,
+      "mean_sec_per_script": 5.41,
+      "total_sec": 54.06
+    },
+    "wall_clock_total_sec": 70.07
+  },
+  "scripts": [
+    {
+      "script_name": "01_thin_flange.forma",
+      "pinned_params": [
+        "outer_r",
+        "bolt_r",
+        "bore_r",
+        "bolt_hole"
+      ],
+      "tunable_params": [
+        {
+          "name": "plate_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 6.0
+        },
+        {
+          "name": "boss_h",
+          "kind": "auto",
+          "init": 8.0,
+          "lo": 2.8,
+          "hi": 17.6
+        },
+        {
+          "name": "boss_wall",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 6.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          64.0,
+          64.0,
+          8.35
+        ],
+        "vol_mm3": 1165.39,
+        "volume_cm3": 1.17,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": false,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "TW"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 2870.4,
+        "audit_ms": 11.85,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/01_thin_flange_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            64.0,
+            64.0,
+            9.39
+          ],
+          "vol_mm3": 1186.29,
+          "volume_cm3": 1.19,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": true,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "TW"
+          ],
+          "min_wall_mm": 0.35,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2870.4,
+          "audit_ms": 11.71,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "outer_r": 0.0,
+            "bolt_r": 0.0,
+            "bore_r": 0.0,
+            "bolt_hole": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 0.35,
+          "boss_h": 9.038,
+          "boss_wall": 0.35
+        },
+        "unified_diff": "--- a/01_thin_flange.forma\n+++ b/01_thin_flange.forma\n@@ -9,5 +9,5 @@\n \n plate_t = 0.35   # @range(0.35, 6.0)  base flange thickness (mm)\n-boss_h = 8.0     # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n+boss_h = 9.04    # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n boss_wall = 0.35 # @range(0.35, 6.0)  central collar wall thickness (mm)\n \n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 1.55
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            64.0,
+            64.0,
+            6.98
+          ],
+          "vol_mm3": 8031.17,
+          "volume_cm3": 8.03,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 2.38,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2870.4,
+          "audit_ms": 8.37,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/01_thin_flange_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "outer_r": 0.0,
+            "bolt_r": 0.0,
+            "bore_r": 0.0,
+            "bolt_hole": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 2.381,
+          "boss_h": 4.603,
+          "boss_wall": 3.823
+        },
+        "unified_diff": "--- a/01_thin_flange.forma\n+++ b/01_thin_flange.forma\n@@ -8,7 +8,7 @@\n bolt_hole = 2.6  # @pin  M5 clearance hole radius (mm)\n \n-plate_t = 0.35   # @range(0.35, 6.0)  base flange thickness (mm)\n-boss_h = 8.0     # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n-boss_wall = 0.35 # @range(0.35, 6.0)  central collar wall thickness (mm)\n+plate_t = 2.38   # @range(0.35, 6.0)  base flange thickness (mm)\n+boss_h = 4.6     # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n+boss_wall = 3.82 # @range(0.35, 6.0)  central collar wall thickness (mm)\n \n _base = cyl(outer_r, plate_t, segs=48, z0=0.0)\n",
+        "best_visual_score": -1.0851,
+        "init_visual_probs": {
+          "printable": 0.5152,
+          "overhangs": 0.9984,
+          "bridges": 0.4275,
+          "thin_wall": 0.83,
+          "bed_adhesion": 0.1606,
+          "floating_islands": 0.1751
+        },
+        "best_visual_probs": {
+          "printable": 0.9962,
+          "overhangs": 0.2873,
+          "bridges": 0.2738,
+          "thin_wall": 0.2125,
+          "bed_adhesion": 0.0258,
+          "floating_islands": 0.0002
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 4.52,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -8.4442,
+            "best_overrides": {
+              "plate_t": 0.35,
+              "boss_h": 8.0,
+              "boss_wall": 0.35
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -2.006,
+            "best_overrides": {
+              "plate_t": 1.1,
+              "boss_h": 2.891,
+              "boss_wall": 2.137
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -1.0851,
+            "best_overrides": {
+              "plate_t": 2.381,
+              "boss_h": 4.603,
+              "boss_wall": 3.823
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -1.0851,
+            "best_overrides": {
+              "plate_t": 2.381,
+              "boss_h": 4.603,
+              "boss_wall": 3.823
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -1.0851,
+            "best_overrides": {
+              "plate_t": 2.381,
+              "boss_h": 4.603,
+              "boss_wall": 3.823
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -1.0851,
+            "best_overrides": {
+              "plate_t": 2.381,
+              "boss_h": 4.603,
+              "boss_wall": 3.823
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            64.0,
+            64.0,
+            6.98
+          ],
+          "vol_mm3": 8031.17,
+          "volume_cm3": 8.03,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 2.38,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2870.4,
+          "audit_ms": 8.37,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/01_thin_flange_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "outer_r": 0.0,
+            "bolt_r": 0.0,
+            "bore_r": 0.0,
+            "bolt_hole": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 2.381,
+          "boss_h": 4.603,
+          "boss_wall": 3.823
+        },
+        "unified_diff": "--- a/01_thin_flange.forma\n+++ b/01_thin_flange.forma\n@@ -8,7 +8,7 @@\n bolt_hole = 2.6  # @pin  M5 clearance hole radius (mm)\n \n-plate_t = 0.35   # @range(0.35, 6.0)  base flange thickness (mm)\n-boss_h = 8.0     # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n-boss_wall = 0.35 # @range(0.35, 6.0)  central collar wall thickness (mm)\n+plate_t = 2.38   # @range(0.35, 6.0)  base flange thickness (mm)\n+boss_h = 4.6     # central shaft collar height (mm) \u2014 auto-discovered tunable scalar\n+boss_wall = 3.82 # @range(0.35, 6.0)  central collar wall thickness (mm)\n \n _base = cyl(outer_r, plate_t, segs=48, z0=0.0)\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 4.52
+      }
+    },
+    {
+      "script_name": "02_electronics_enclosure.forma",
+      "pinned_params": [
+        "pcb_w",
+        "pcb_d",
+        "port_h"
+      ],
+      "tunable_params": [
+        {
+          "name": "wall_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 4.0
+        },
+        {
+          "name": "box_h",
+          "kind": "range",
+          "init": 24.0,
+          "lo": 14.0,
+          "hi": 32.0
+        },
+        {
+          "name": "port_w",
+          "kind": "range",
+          "init": 34.0,
+          "lo": 5.0,
+          "hi": 36.0
+        },
+        {
+          "name": "port_z",
+          "kind": "range",
+          "init": 6.0,
+          "lo": 2.0,
+          "hi": 10.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          56.7,
+          42.7,
+          24.0
+        ],
+        "vol_mm3": 2386.16,
+        "volume_cm3": 2.39,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "BR",
+          "TW"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 2421.1,
+        "audit_ms": 0.99,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/02_electronics_enclosure_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            56.7,
+            42.7,
+            29.67
+          ],
+          "vol_mm3": 2772.3,
+          "volume_cm3": 2.77,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": true,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR",
+            "TW"
+          ],
+          "min_wall_mm": 0.35,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2421.1,
+          "audit_ms": 1.06,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pcb_w": 0.0,
+            "pcb_d": 0.0,
+            "port_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 0.35,
+          "box_h": 29.666,
+          "port_w": 36.0,
+          "port_z": 3.892
+        },
+        "unified_diff": "--- a/02_electronics_enclosure.forma\n+++ b/02_electronics_enclosure.forma\n@@ -8,7 +8,7 @@\n \n wall_t = 0.35    # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)\n-box_h = 24.0     # @range(14.0, 32.0) overall enclosure height (mm)\n-port_w = 34.0    # @range(5.0, 36.0)  front I/O port span width (mm)\n-port_z = 6.0     # @range(2.0, 10.0)  port sill offset above floor (mm)\n+box_h = 29.67    # @range(14.0, 32.0) overall enclosure height (mm)\n+port_w = 36.0    # @range(5.0, 36.0)  front I/O port span width (mm)\n+port_z = 3.89    # @range(2.0, 10.0)  port sill offset above floor (mm)\n \n _outer_w = pcb_w + 2.0 * wall_t\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 0.77
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            59.6,
+            45.6,
+            22.09
+          ],
+          "vol_mm3": 11848.26,
+          "volume_cm3": 11.85,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 1.8,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2717.8,
+          "audit_ms": 0.87,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/02_electronics_enclosure_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pcb_w": 0.0,
+            "pcb_d": 0.0,
+            "port_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 1.801,
+          "box_h": 22.093,
+          "port_w": 32.294,
+          "port_z": 6.432
+        },
+        "unified_diff": "--- a/02_electronics_enclosure.forma\n+++ b/02_electronics_enclosure.forma\n@@ -7,8 +7,8 @@\n port_h = 8.0     # @pin  front I/O port slot height (mm)\n \n-wall_t = 0.35    # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)\n-box_h = 24.0     # @range(14.0, 32.0) overall enclosure height (mm)\n-port_w = 34.0    # @range(5.0, 36.0)  front I/O port span width (mm)\n-port_z = 6.0     # @range(2.0, 10.0)  port sill offset above floor (mm)\n+wall_t = 1.8     # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)\n+box_h = 22.09    # @range(14.0, 32.0) overall enclosure height (mm)\n+port_w = 32.29   # @range(5.0, 36.0)  front I/O port span width (mm)\n+port_z = 6.43    # @range(2.0, 10.0)  port sill offset above floor (mm)\n \n _outer_w = pcb_w + 2.0 * wall_t\n",
+        "best_visual_score": -0.2942,
+        "init_visual_probs": {
+          "printable": 0.9943,
+          "overhangs": 0.0,
+          "bridges": 0.2619,
+          "thin_wall": 0.9925,
+          "bed_adhesion": 0.0071,
+          "floating_islands": 0.0002
+        },
+        "best_visual_probs": {
+          "printable": 0.959,
+          "overhangs": 0.0037,
+          "bridges": 0.0032,
+          "thin_wall": 0.0096,
+          "bed_adhesion": 0.0005,
+          "floating_islands": 0.0012
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 3.36,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -4.43,
+            "best_overrides": {
+              "wall_t": 0.35,
+              "box_h": 24.0,
+              "port_w": 34.0,
+              "port_z": 6.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -0.4224,
+            "best_overrides": {
+              "wall_t": 2.72,
+              "box_h": 24.0,
+              "port_w": 34.0,
+              "port_z": 6.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.4176,
+            "best_overrides": {
+              "wall_t": 2.72,
+              "box_h": 24.0,
+              "port_w": 36.0,
+              "port_z": 6.0
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.3435,
+            "best_overrides": {
+              "wall_t": 1.952,
+              "box_h": 23.384,
+              "port_w": 30.94,
+              "port_z": 5.762
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.313,
+            "best_overrides": {
+              "wall_t": 1.656,
+              "box_h": 22.596,
+              "port_w": 30.634,
+              "port_z": 6.17
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.2942,
+            "best_overrides": {
+              "wall_t": 1.801,
+              "box_h": 22.093,
+              "port_w": 32.294,
+              "port_z": 6.432
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            59.6,
+            45.6,
+            22.09
+          ],
+          "vol_mm3": 11848.26,
+          "volume_cm3": 11.85,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 1.8,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2717.8,
+          "audit_ms": 0.87,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/02_electronics_enclosure_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pcb_w": 0.0,
+            "pcb_d": 0.0,
+            "port_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 1.801,
+          "box_h": 22.093,
+          "port_w": 32.294,
+          "port_z": 6.432
+        },
+        "unified_diff": "--- a/02_electronics_enclosure.forma\n+++ b/02_electronics_enclosure.forma\n@@ -7,8 +7,8 @@\n port_h = 8.0     # @pin  front I/O port slot height (mm)\n \n-wall_t = 0.35    # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)\n-box_h = 24.0     # @range(14.0, 32.0) overall enclosure height (mm)\n-port_w = 34.0    # @range(5.0, 36.0)  front I/O port span width (mm)\n-port_z = 6.0     # @range(2.0, 10.0)  port sill offset above floor (mm)\n+wall_t = 1.8     # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)\n+box_h = 22.09    # @range(14.0, 32.0) overall enclosure height (mm)\n+port_w = 32.29   # @range(5.0, 36.0)  front I/O port span width (mm)\n+port_z = 6.43    # @range(2.0, 10.0)  port sill offset above floor (mm)\n \n _outer_w = pcb_w + 2.0 * wall_t\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 3.36
+      }
+    },
+    {
+      "script_name": "03_cantilever_bracket.forma",
+      "pinned_params": [
+        "hole_dx",
+        "hole_r",
+        "wall_h",
+        "bracket_w"
+      ],
+      "tunable_params": [
+        {
+          "name": "web_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 6.0
+        },
+        {
+          "name": "base_d",
+          "kind": "range",
+          "init": 20.0,
+          "lo": 14.0,
+          "hi": 34.0
+        },
+        {
+          "name": "shelf_len",
+          "kind": "range",
+          "init": 24.0,
+          "lo": 4.0,
+          "hi": 26.0
+        },
+        {
+          "name": "rib_drop",
+          "kind": "range",
+          "init": 5.0,
+          "lo": 1.0,
+          "hi": 34.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          52.0,
+          24.35,
+          54.0
+        ],
+        "vol_mm3": 8189.73,
+        "volume_cm3": 8.19,
+        "printable": false,
+        "overhang_flag": true,
+        "bridge_flag": false,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "OH",
+          "TW"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 1274.8,
+        "bed_contact_mm2": 998.0,
+        "audit_ms": 2.83,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/03_cantilever_bracket_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            52.0,
+            23.0,
+            54.0
+          ],
+          "vol_mm3": 21700.32,
+          "volume_cm3": 21.7,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": true,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "TW"
+          ],
+          "min_wall_mm": 0.51,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 946.0,
+          "audit_ms": 2.89,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "hole_dx": 0.0,
+            "hole_r": 0.0,
+            "wall_h": 0.0,
+            "bracket_w": 0.0
+          }
+        },
+        "overrides": {
+          "web_t": 0.512,
+          "base_d": 19.001,
+          "shelf_len": 22.489,
+          "rib_drop": 27.857
+        },
+        "unified_diff": "--- a/03_cantilever_bracket.forma\n+++ b/03_cantilever_bracket.forma\n@@ -8,8 +8,8 @@\n bracket_w = 52.0 # @pin  bracket width along X (mm)\n \n-web_t = 0.35     # @range(0.35, 6.0)  backplate & base thickness (mm)\n-base_d = 20.0    # @range(14.0, 34.0) bed footprint depth (mm)\n-shelf_len = 24.0 # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n-rib_drop = 5.0   # @range(1.0, 34.0)  underside chamfer support drop (mm)\n+web_t = 0.51     # @range(0.35, 6.0)  backplate & base thickness (mm)\n+base_d = 19.0    # @range(14.0, 34.0) bed footprint depth (mm)\n+shelf_len = 22.49 # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n+rib_drop = 27.86 # @range(1.0, 34.0)  underside chamfer support drop (mm)\n \n def fmax(a, b) = 0.5 * (a + b + abs(a - b))\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 1.1
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            52.0,
+            31.11,
+            54.0
+          ],
+          "vol_mm3": 21695.56,
+          "volume_cm3": 21.7,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 4.76,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 1575.7,
+          "audit_ms": 2.22,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/03_cantilever_bracket_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "hole_dx": 0.0,
+            "hole_r": 0.0,
+            "wall_h": 0.0,
+            "bracket_w": 0.0
+          }
+        },
+        "overrides": {
+          "web_t": 4.764,
+          "base_d": 31.112,
+          "shelf_len": 5.002,
+          "rib_drop": 5.921
+        },
+        "unified_diff": "--- a/03_cantilever_bracket.forma\n+++ b/03_cantilever_bracket.forma\n@@ -8,8 +8,8 @@\n bracket_w = 52.0 # @pin  bracket width along X (mm)\n \n-web_t = 0.35     # @range(0.35, 6.0)  backplate & base thickness (mm)\n-base_d = 20.0    # @range(14.0, 34.0) bed footprint depth (mm)\n-shelf_len = 24.0 # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n-rib_drop = 5.0   # @range(1.0, 34.0)  underside chamfer support drop (mm)\n+web_t = 4.76     # @range(0.35, 6.0)  backplate & base thickness (mm)\n+base_d = 31.11   # @range(14.0, 34.0) bed footprint depth (mm)\n+shelf_len = 5.0  # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n+rib_drop = 5.92  # @range(1.0, 34.0)  underside chamfer support drop (mm)\n \n def fmax(a, b) = 0.5 * (a + b + abs(a - b))\n",
+        "best_visual_score": -1.338,
+        "init_visual_probs": {
+          "printable": 0.0002,
+          "overhangs": 0.4514,
+          "bridges": 0.9839,
+          "thin_wall": 1.0,
+          "bed_adhesion": 0.9997,
+          "floating_islands": 0.0959
+        },
+        "best_visual_probs": {
+          "printable": 0.5656,
+          "overhangs": 0.097,
+          "bridges": 0.4141,
+          "thin_wall": 0.0107,
+          "bed_adhesion": 0.0444,
+          "floating_islands": 0.0047
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 3.65,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -22.7576,
+            "best_overrides": {
+              "web_t": 0.35,
+              "base_d": 20.0,
+              "shelf_len": 24.0,
+              "rib_drop": 5.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -11.361,
+            "best_overrides": {
+              "web_t": 6.0,
+              "base_d": 19.567,
+              "shelf_len": 10.869,
+              "rib_drop": 1.067
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -5.3704,
+            "best_overrides": {
+              "web_t": 6.0,
+              "base_d": 34.0,
+              "shelf_len": 10.869,
+              "rib_drop": 1.067
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -4.0631,
+            "best_overrides": {
+              "web_t": 4.934,
+              "base_d": 30.966,
+              "shelf_len": 5.984,
+              "rib_drop": 1.0
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -3.0635,
+            "best_overrides": {
+              "web_t": 4.618,
+              "base_d": 32.811,
+              "shelf_len": 4.0,
+              "rib_drop": 6.542
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -1.338,
+            "best_overrides": {
+              "web_t": 4.764,
+              "base_d": 31.112,
+              "shelf_len": 5.002,
+              "rib_drop": 5.921
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            52.0,
+            31.11,
+            54.0
+          ],
+          "vol_mm3": 21695.56,
+          "volume_cm3": 21.7,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 4.76,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 1575.7,
+          "audit_ms": 2.22,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/03_cantilever_bracket_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "hole_dx": 0.0,
+            "hole_r": 0.0,
+            "wall_h": 0.0,
+            "bracket_w": 0.0
+          }
+        },
+        "overrides": {
+          "web_t": 4.764,
+          "base_d": 31.112,
+          "shelf_len": 5.002,
+          "rib_drop": 5.921
+        },
+        "unified_diff": "--- a/03_cantilever_bracket.forma\n+++ b/03_cantilever_bracket.forma\n@@ -8,8 +8,8 @@\n bracket_w = 52.0 # @pin  bracket width along X (mm)\n \n-web_t = 0.35     # @range(0.35, 6.0)  backplate & base thickness (mm)\n-base_d = 20.0    # @range(14.0, 34.0) bed footprint depth (mm)\n-shelf_len = 24.0 # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n-rib_drop = 5.0   # @range(1.0, 34.0)  underside chamfer support drop (mm)\n+web_t = 4.76     # @range(0.35, 6.0)  backplate & base thickness (mm)\n+base_d = 31.11   # @range(14.0, 34.0) bed footprint depth (mm)\n+shelf_len = 5.0  # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)\n+rib_drop = 5.92  # @range(1.0, 34.0)  underside chamfer support drop (mm)\n \n def fmax(a, b) = 0.5 * (a + b + abs(a - b))\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 3.65
+      }
+    },
+    {
+      "script_name": "04_cable_arch.forma",
+      "pinned_params": [
+        "base_w",
+        "cable_h"
+      ],
+      "tunable_params": [
+        {
+          "name": "span_w",
+          "kind": "range",
+          "init": 36.0,
+          "lo": 5.0,
+          "hi": 38.0
+        },
+        {
+          "name": "cap_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 6.0
+        },
+        {
+          "name": "arch_d",
+          "kind": "auto",
+          "init": 22.0,
+          "lo": 7.7,
+          "hi": 48.4
+        },
+        {
+          "name": "chamfer_h",
+          "kind": "range",
+          "init": 0.5,
+          "lo": 0.5,
+          "hi": 14.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          58.0,
+          22.0,
+          18.35
+        ],
+        "vol_mm3": 9164.1,
+        "volume_cm3": 9.16,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "BR",
+          "TW"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 484.0,
+        "audit_ms": 0.6,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/04_cable_arch_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            11.93,
+            24.0
+          ],
+          "vol_mm3": 10513.07,
+          "volume_cm3": 10.51,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 6.0,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 353.2,
+          "audit_ms": 0.72,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "base_w": 0.0,
+            "cable_h": 0.0
+          }
+        },
+        "overrides": {
+          "span_w": 28.392,
+          "cap_t": 6.0,
+          "arch_d": 11.927,
+          "chamfer_h": 0.5
+        },
+        "unified_diff": "--- a/04_cable_arch.forma\n+++ b/04_cable_arch.forma\n@@ -6,7 +6,7 @@\n cable_h = 18.0   # @pin  inner cable pass-through vertical clearance (mm)\n \n-span_w = 36.0    # @range(5.0, 38.0)  horizontal bridge span width (mm)\n-cap_t = 0.35     # @range(0.35, 6.0)  top bridge cap thickness (mm)\n-arch_d = 22.0    # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n+span_w = 28.39   # @range(5.0, 38.0)  horizontal bridge span width (mm)\n+cap_t = 6.0      # @range(0.35, 6.0)  top bridge cap thickness (mm)\n+arch_d = 11.93   # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n chamfer_h = 0.5  # @range(0.5, 14.0)  corbelled arch shoulder height (mm)\n \n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 1.05
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            43.19,
+            18.35
+          ],
+          "vol_mm3": 39611.86,
+          "volume_cm3": 39.61,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": true,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "TW"
+          ],
+          "min_wall_mm": 0.35,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2112.4,
+          "audit_ms": 0.82,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/04_cable_arch_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "base_w": 0.0,
+            "cable_h": 0.0
+          }
+        },
+        "overrides": {
+          "span_w": 9.094,
+          "cap_t": 0.35,
+          "arch_d": 43.193,
+          "chamfer_h": 5.414
+        },
+        "unified_diff": "--- a/04_cable_arch.forma\n+++ b/04_cable_arch.forma\n@@ -6,8 +6,8 @@\n cable_h = 18.0   # @pin  inner cable pass-through vertical clearance (mm)\n \n-span_w = 36.0    # @range(5.0, 38.0)  horizontal bridge span width (mm)\n+span_w = 9.09    # @range(5.0, 38.0)  horizontal bridge span width (mm)\n cap_t = 0.35     # @range(0.35, 6.0)  top bridge cap thickness (mm)\n-arch_d = 22.0    # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n-chamfer_h = 0.5  # @range(0.5, 14.0)  corbelled arch shoulder height (mm)\n+arch_d = 43.19   # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n+chamfer_h = 5.41 # @range(0.5, 14.0)  corbelled arch shoulder height (mm)\n \n def fmax(a, b) = 0.5 * (a + b + abs(a - b))\n",
+        "best_visual_score": -0.419,
+        "init_visual_probs": {
+          "printable": 0.5545,
+          "overhangs": 0.1021,
+          "bridges": 0.9664,
+          "thin_wall": 0.0558,
+          "bed_adhesion": 0.004,
+          "floating_islands": 0.0102
+        },
+        "best_visual_probs": {
+          "printable": 0.9526,
+          "overhangs": 0.1065,
+          "bridges": 0.0345,
+          "thin_wall": 0.0102,
+          "bed_adhesion": 0.0001,
+          "floating_islands": 0.0002
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 6.08,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -3.6253,
+            "best_overrides": {
+              "span_w": 36.0,
+              "cap_t": 0.35,
+              "arch_d": 22.0,
+              "chamfer_h": 0.5
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -1.5291,
+            "best_overrides": {
+              "span_w": 26.884,
+              "cap_t": 0.671,
+              "arch_d": 47.262,
+              "chamfer_h": 6.446
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.5756,
+            "best_overrides": {
+              "span_w": 10.696,
+              "cap_t": 1.163,
+              "arch_d": 48.4,
+              "chamfer_h": 6.027
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.5756,
+            "best_overrides": {
+              "span_w": 10.696,
+              "cap_t": 1.163,
+              "arch_d": 48.4,
+              "chamfer_h": 6.027
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.5601,
+            "best_overrides": {
+              "span_w": 11.658,
+              "cap_t": 1.375,
+              "arch_d": 45.447,
+              "chamfer_h": 3.445
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.419,
+            "best_overrides": {
+              "span_w": 9.094,
+              "cap_t": 0.35,
+              "arch_d": 43.193,
+              "chamfer_h": 5.414
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            45.45,
+            19.37
+          ],
+          "vol_mm3": 41578.21,
+          "volume_cm3": 41.58,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 1.37,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2106.2,
+          "audit_ms": 1.19,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/04_cable_arch_after_hyb.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "base_w": 0.0,
+            "cable_h": 0.0
+          }
+        },
+        "overrides": {
+          "span_w": 11.658,
+          "cap_t": 1.375,
+          "arch_d": 45.447,
+          "chamfer_h": 1.106
+        },
+        "unified_diff": "--- a/04_cable_arch.forma\n+++ b/04_cable_arch.forma\n@@ -6,8 +6,8 @@\n cable_h = 18.0   # @pin  inner cable pass-through vertical clearance (mm)\n \n-span_w = 36.0    # @range(5.0, 38.0)  horizontal bridge span width (mm)\n-cap_t = 0.35     # @range(0.35, 6.0)  top bridge cap thickness (mm)\n-arch_d = 22.0    # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n-chamfer_h = 0.5  # @range(0.5, 14.0)  corbelled arch shoulder height (mm)\n+span_w = 11.66   # @range(5.0, 38.0)  horizontal bridge span width (mm)\n+cap_t = 1.37     # @range(0.35, 6.0)  top bridge cap thickness (mm)\n+arch_d = 45.45   # gantry depth along Y (mm) \u2014 auto-discovered tunable scalar\n+chamfer_h = 1.11 # @range(0.5, 14.0)  corbelled arch shoulder height (mm)\n \n def fmax(a, b) = 0.5 * (a + b + abs(a - b))\n",
+        "picked_visual_rank": 2,
+        "elapsed_sec": 6.18
+      }
+    },
+    {
+      "script_name": "05_stepped_gear.forma",
+      "pinned_params": [
+        "z_teeth",
+        "mod_m",
+        "bore_r"
+      ],
+      "tunable_params": [
+        {
+          "name": "gear_h",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 10.0
+        },
+        {
+          "name": "hub_h",
+          "kind": "range",
+          "init": 12.0,
+          "lo": 3.0,
+          "hi": 18.0
+        },
+        {
+          "name": "hub_r",
+          "kind": "range",
+          "init": 12.0,
+          "lo": 8.5,
+          "hi": 18.0
+        },
+        {
+          "name": "lip_over",
+          "kind": "range",
+          "init": 10.0,
+          "lo": 0.0,
+          "hi": 12.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          62.4,
+          62.4,
+          12.35
+        ],
+        "vol_mm3": 8096.78,
+        "volume_cm3": 8.1,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "BR",
+          "TW"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 2426.9,
+        "audit_ms": 26.1,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/05_stepped_gear_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            62.4,
+            62.4,
+            12.33
+          ],
+          "vol_mm3": 14239.83,
+          "volume_cm3": 14.24,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 2.38,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2426.9,
+          "audit_ms": 22.55,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "z_teeth": 0.0,
+            "mod_m": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "gear_h": 4.072,
+          "hub_h": 8.263,
+          "hub_r": 9.699,
+          "lip_over": 10.266
+        },
+        "unified_diff": "--- a/05_stepped_gear.forma\n+++ b/05_stepped_gear.forma\n@@ -7,8 +7,8 @@\n bore_r = 6.0     # @pin  shaft bore radius (mm)\n \n-gear_h = 0.35    # @range(0.35, 10.0) spur gear face width (mm)\n-hub_h = 12.0     # @range(3.0, 18.0)  central hub extension height (mm)\n-hub_r = 12.0     # @range(8.5, 18.0)  central hub outer radius (mm)\n-lip_over = 10.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n+gear_h = 4.07    # @range(0.35, 10.0) spur gear face width (mm)\n+hub_h = 8.26     # @range(3.0, 18.0)  central hub extension height (mm)\n+hub_r = 9.7      # @range(8.5, 18.0)  central hub outer radius (mm)\n+lip_over = 10.27 # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n \n _gear = gear(z_teeth, m=mod_m, h=gear_h, bore=bore_r) | align_z0(0.0)\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 2.88
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            62.4,
+            62.4,
+            16.64
+          ],
+          "vol_mm3": 26482.14,
+          "volume_cm3": 26.48,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 2.38,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2426.9,
+          "audit_ms": 24.14,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/05_stepped_gear_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "z_teeth": 0.0,
+            "mod_m": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "gear_h": 7.889,
+          "hub_h": 8.749,
+          "hub_r": 12.363,
+          "lip_over": 12.0
+        },
+        "unified_diff": "--- a/05_stepped_gear.forma\n+++ b/05_stepped_gear.forma\n@@ -7,8 +7,8 @@\n bore_r = 6.0     # @pin  shaft bore radius (mm)\n \n-gear_h = 0.35    # @range(0.35, 10.0) spur gear face width (mm)\n-hub_h = 12.0     # @range(3.0, 18.0)  central hub extension height (mm)\n-hub_r = 12.0     # @range(8.5, 18.0)  central hub outer radius (mm)\n-lip_over = 10.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n+gear_h = 7.89    # @range(0.35, 10.0) spur gear face width (mm)\n+hub_h = 8.75     # @range(3.0, 18.0)  central hub extension height (mm)\n+hub_r = 12.36    # @range(8.5, 18.0)  central hub outer radius (mm)\n+lip_over = 12.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n \n _gear = gear(z_teeth, m=mod_m, h=gear_h, bore=bore_r) | align_z0(0.0)\n",
+        "best_visual_score": -0.4619,
+        "init_visual_probs": {
+          "printable": 0.0219,
+          "overhangs": 0.9937,
+          "bridges": 0.833,
+          "thin_wall": 0.9779,
+          "bed_adhesion": 0.6671,
+          "floating_islands": 0.8541
+        },
+        "best_visual_probs": {
+          "printable": 0.9999,
+          "overhangs": 0.1582,
+          "bridges": 0.0625,
+          "thin_wall": 0.0041,
+          "bed_adhesion": 0.0751,
+          "floating_islands": 0.0
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 7.86,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -15.4613,
+            "best_overrides": {
+              "gear_h": 0.35,
+              "hub_h": 12.0,
+              "hub_r": 12.0,
+              "lip_over": 10.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -3.9645,
+            "best_overrides": {
+              "gear_h": 7.831,
+              "hub_h": 12.0,
+              "hub_r": 12.0,
+              "lip_over": 10.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.7761,
+            "best_overrides": {
+              "gear_h": 6.854,
+              "hub_h": 10.339,
+              "hub_r": 11.694,
+              "lip_over": 12.0
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.7761,
+            "best_overrides": {
+              "gear_h": 6.854,
+              "hub_h": 10.339,
+              "hub_r": 11.694,
+              "lip_over": 12.0
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.6732,
+            "best_overrides": {
+              "gear_h": 6.798,
+              "hub_h": 9.321,
+              "hub_r": 12.296,
+              "lip_over": 12.0
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.4619,
+            "best_overrides": {
+              "gear_h": 7.889,
+              "hub_h": 8.749,
+              "hub_r": 12.363,
+              "lip_over": 12.0
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            62.4,
+            62.4,
+            16.64
+          ],
+          "vol_mm3": 26482.14,
+          "volume_cm3": 26.48,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 2.38,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2426.9,
+          "audit_ms": 24.14,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/05_stepped_gear_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "z_teeth": 0.0,
+            "mod_m": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "gear_h": 7.889,
+          "hub_h": 8.749,
+          "hub_r": 12.363,
+          "lip_over": 12.0
+        },
+        "unified_diff": "--- a/05_stepped_gear.forma\n+++ b/05_stepped_gear.forma\n@@ -7,8 +7,8 @@\n bore_r = 6.0     # @pin  shaft bore radius (mm)\n \n-gear_h = 0.35    # @range(0.35, 10.0) spur gear face width (mm)\n-hub_h = 12.0     # @range(3.0, 18.0)  central hub extension height (mm)\n-hub_r = 12.0     # @range(8.5, 18.0)  central hub outer radius (mm)\n-lip_over = 10.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n+gear_h = 7.89    # @range(0.35, 10.0) spur gear face width (mm)\n+hub_h = 8.75     # @range(3.0, 18.0)  central hub extension height (mm)\n+hub_r = 12.36    # @range(8.5, 18.0)  central hub outer radius (mm)\n+lip_over = 12.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)\n \n _gear = gear(z_teeth, m=mod_m, h=gear_h, bore=bore_r) | align_z0(0.0)\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 8.12
+      }
+    },
+    {
+      "script_name": "06_nozzle_duct.forma",
+      "pinned_params": [
+        "inlet_r",
+        "duct_h"
+      ],
+      "tunable_params": [
+        {
+          "name": "wall_t",
+          "kind": "range",
+          "init": 0.65,
+          "lo": 0.5,
+          "hi": 4.5
+        },
+        {
+          "name": "outlet_r",
+          "kind": "range",
+          "init": 28.0,
+          "lo": 14.5,
+          "hi": 30.0
+        },
+        {
+          "name": "flare_dz",
+          "kind": "range",
+          "init": 5.5,
+          "lo": 4.0,
+          "hi": 36.0
+        },
+        {
+          "name": "base_h",
+          "kind": "range",
+          "init": 10.0,
+          "lo": 6.0,
+          "hi": 16.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          57.3,
+          57.3,
+          56.0
+        ],
+        "vol_mm3": 11872.69,
+        "volume_cm3": 11.87,
+        "printable": false,
+        "overhang_flag": true,
+        "bridge_flag": false,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": false,
+        "active_defects": [
+          "OH",
+          "TW"
+        ],
+        "min_wall_mm": 0.24,
+        "overhang_area_mm2": 2040.9,
+        "bed_contact_mm2": 672.3,
+        "audit_ms": 11.23,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/06_nozzle_duct_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            46.82,
+            46.82,
+            56.0
+          ],
+          "vol_mm3": 21617.3,
+          "volume_cm3": 21.62,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 2.07,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 818.1,
+          "audit_ms": 9.44,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "inlet_r": 0.0,
+            "duct_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 2.164,
+          "outlet_r": 21.249,
+          "flare_dz": 24.293,
+          "base_h": 11.414
+        },
+        "unified_diff": "--- a/06_nozzle_duct.forma\n+++ b/06_nozzle_duct.forma\n@@ -6,8 +6,8 @@\n duct_h = 56.0    # @pin  overall nozzle duct height (mm)\n \n-wall_t = 0.65    # @range(0.5, 4.5)   nozzle wall thickness (mm)\n-outlet_r = 28.0  # @range(14.5, 30.0) upper flare outlet radius (mm)\n-flare_dz = 5.5   # @range(4.0, 36.0)  vertical transition height of flare (mm)\n-base_h = 10.0    # @range(6.0, 16.0)  straight inlet collar height (mm)\n+wall_t = 2.16    # @range(0.5, 4.5)   nozzle wall thickness (mm)\n+outlet_r = 21.25 # @range(14.5, 30.0) upper flare outlet radius (mm)\n+flare_dz = 24.29 # @range(4.0, 36.0)  vertical transition height of flare (mm)\n+base_h = 11.41   # @range(6.0, 16.0)  straight inlet collar height (mm)\n \n _z1 = base_h\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 0.88
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            32.34,
+            32.34,
+            56.0
+          ],
+          "vol_mm3": 10821.61,
+          "volume_cm3": 10.82,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 0.99,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 704.8,
+          "audit_ms": 9.44,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/06_nozzle_duct_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "inlet_r": 0.0,
+            "duct_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 0.997,
+          "outlet_r": 15.17,
+          "flare_dz": 12.353,
+          "base_h": 8.855
+        },
+        "unified_diff": "--- a/06_nozzle_duct.forma\n+++ b/06_nozzle_duct.forma\n@@ -6,8 +6,8 @@\n duct_h = 56.0    # @pin  overall nozzle duct height (mm)\n \n-wall_t = 0.65    # @range(0.5, 4.5)   nozzle wall thickness (mm)\n-outlet_r = 28.0  # @range(14.5, 30.0) upper flare outlet radius (mm)\n-flare_dz = 5.5   # @range(4.0, 36.0)  vertical transition height of flare (mm)\n-base_h = 10.0    # @range(6.0, 16.0)  straight inlet collar height (mm)\n+wall_t = 1.0     # @range(0.5, 4.5)   nozzle wall thickness (mm)\n+outlet_r = 15.17 # @range(14.5, 30.0) upper flare outlet radius (mm)\n+flare_dz = 12.35 # @range(4.0, 36.0)  vertical transition height of flare (mm)\n+base_h = 8.85    # @range(6.0, 16.0)  straight inlet collar height (mm)\n \n _z1 = base_h\n",
+        "best_visual_score": -0.0371,
+        "init_visual_probs": {
+          "printable": 1.0,
+          "overhangs": 0.3864,
+          "bridges": 0.0,
+          "thin_wall": 0.9765,
+          "bed_adhesion": 0.9396,
+          "floating_islands": 0.0
+        },
+        "best_visual_probs": {
+          "printable": 1.0,
+          "overhangs": 0.0086,
+          "bridges": 0.0002,
+          "thin_wall": 0.0,
+          "bed_adhesion": 0.0042,
+          "floating_islands": 0.0
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 6.92,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -5.9873,
+            "best_overrides": {
+              "wall_t": 0.65,
+              "outlet_r": 28.0,
+              "flare_dz": 5.5,
+              "base_h": 10.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -0.0751,
+            "best_overrides": {
+              "wall_t": 0.65,
+              "outlet_r": 14.5,
+              "flare_dz": 5.5,
+              "base_h": 10.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.07,
+            "best_overrides": {
+              "wall_t": 1.025,
+              "outlet_r": 14.5,
+              "flare_dz": 22.55,
+              "base_h": 8.479
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.0579,
+            "best_overrides": {
+              "wall_t": 1.025,
+              "outlet_r": 14.5,
+              "flare_dz": 15.387,
+              "base_h": 8.479
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.0371,
+            "best_overrides": {
+              "wall_t": 0.997,
+              "outlet_r": 15.17,
+              "flare_dz": 12.353,
+              "base_h": 8.855
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.0371,
+            "best_overrides": {
+              "wall_t": 0.997,
+              "outlet_r": 15.17,
+              "flare_dz": 12.353,
+              "base_h": 8.855
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            32.34,
+            32.34,
+            56.0
+          ],
+          "vol_mm3": 10821.61,
+          "volume_cm3": 10.82,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 0.99,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 704.8,
+          "audit_ms": 9.44,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/06_nozzle_duct_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "inlet_r": 0.0,
+            "duct_h": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 0.997,
+          "outlet_r": 15.17,
+          "flare_dz": 12.353,
+          "base_h": 8.855
+        },
+        "unified_diff": "--- a/06_nozzle_duct.forma\n+++ b/06_nozzle_duct.forma\n@@ -6,8 +6,8 @@\n duct_h = 56.0    # @pin  overall nozzle duct height (mm)\n \n-wall_t = 0.65    # @range(0.5, 4.5)   nozzle wall thickness (mm)\n-outlet_r = 28.0  # @range(14.5, 30.0) upper flare outlet radius (mm)\n-flare_dz = 5.5   # @range(4.0, 36.0)  vertical transition height of flare (mm)\n-base_h = 10.0    # @range(6.0, 16.0)  straight inlet collar height (mm)\n+wall_t = 1.0     # @range(0.5, 4.5)   nozzle wall thickness (mm)\n+outlet_r = 15.17 # @range(14.5, 30.0) upper flare outlet radius (mm)\n+flare_dz = 12.35 # @range(4.0, 36.0)  vertical transition height of flare (mm)\n+base_h = 8.85    # @range(6.0, 16.0)  straight inlet collar height (mm)\n \n _z1 = base_h\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 6.92
+      }
+    },
+    {
+      "script_name": "07_tipped_pipe_collar.forma",
+      "pinned_params": [
+        "pipe_r",
+        "collar_len"
+      ],
+      "tunable_params": [
+        {
+          "name": "wall_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 5.0
+        },
+        {
+          "name": "flange_w",
+          "kind": "range",
+          "init": 5.0,
+          "lo": 1.5,
+          "hi": 10.0
+        },
+        {
+          "name": "flange_t",
+          "kind": "range",
+          "init": 4.0,
+          "lo": 2.0,
+          "hi": 9.0
+        },
+        {
+          "name": "orient_rx",
+          "kind": "orient",
+          "init": 90.0,
+          "lo": 0.0,
+          "hi": 270.0
+        },
+        {
+          "name": "orient_ry",
+          "kind": "orient",
+          "init": 0.0,
+          "lo": 0.0,
+          "hi": 270.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          40.7,
+          56.0,
+          40.7
+        ],
+        "vol_mm3": 4097.94,
+        "volume_cm3": 4.1,
+        "printable": false,
+        "overhang_flag": true,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": true,
+        "floating_flag": false,
+        "active_defects": [
+          "OH",
+          "BR",
+          "TW",
+          "BED"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 1986.0,
+        "bed_contact_mm2": 0.0,
+        "audit_ms": 6.4,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/07_tipped_pipe_collar_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            56.0,
+            45.68,
+            45.68
+          ],
+          "vol_mm3": 10058.34,
+          "volume_cm3": 10.06,
+          "printable": false,
+          "overhang_flag": true,
+          "bridge_flag": true,
+          "thin_wall_flag": true,
+          "bed_adhesion_flag": true,
+          "floating_flag": false,
+          "active_defects": [
+            "OH",
+            "BR",
+            "TW",
+            "BED"
+          ],
+          "min_wall_mm": 0.38,
+          "overhang_area_mm2": 2077.2,
+          "bed_contact_mm2": 0.0,
+          "audit_ms": 7.34,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pipe_r": 0.0,
+            "collar_len": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 0.381,
+          "flange_w": 7.461,
+          "flange_t": 9.0,
+          "orient_rx": 0.0,
+          "orient_ry": 270.0
+        },
+        "unified_diff": "--- a/07_tipped_pipe_collar.forma\n+++ b/07_tipped_pipe_collar.forma\n@@ -6,9 +6,9 @@\n collar_len = 56.0 # @pin  overall collar axial length (mm)\n \n-wall_t = 0.35    # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n-flange_w = 5.0   # @range(1.5, 10.0)  radial flange lip width (mm)\n-flange_t = 4.0   # @range(2.0, 9.0)   base flange thickness (mm)\n-orient_rx = 90.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n-orient_ry = 0.0  # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n+wall_t = 0.38    # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n+flange_w = 7.46  # @range(1.5, 10.0)  radial flange lip width (mm)\n+flange_t = 9.0   # @range(2.0, 9.0)   base flange thickness (mm)\n+orient_rx = 0.0  # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+orient_ry = 270.0 # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n _tube = cyl(pipe_r + wall_t, collar_len, segs=44, z0=0.0)\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 1.12
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            47.14,
+            47.14,
+            56.0
+          ],
+          "vol_mm3": 26860.21,
+          "volume_cm3": 26.86,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 3.99,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 1034.9,
+          "audit_ms": 8.29,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/07_tipped_pipe_collar_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pipe_r": 0.0,
+            "collar_len": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 3.999,
+          "flange_w": 4.57,
+          "flange_t": 4.953,
+          "orient_rx": 0.0,
+          "orient_ry": 0.0
+        },
+        "unified_diff": "--- a/07_tipped_pipe_collar.forma\n+++ b/07_tipped_pipe_collar.forma\n@@ -6,8 +6,8 @@\n collar_len = 56.0 # @pin  overall collar axial length (mm)\n \n-wall_t = 0.35    # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n-flange_w = 5.0   # @range(1.5, 10.0)  radial flange lip width (mm)\n-flange_t = 4.0   # @range(2.0, 9.0)   base flange thickness (mm)\n-orient_rx = 90.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+wall_t = 4.0     # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n+flange_w = 4.57  # @range(1.5, 10.0)  radial flange lip width (mm)\n+flange_t = 4.95  # @range(2.0, 9.0)   base flange thickness (mm)\n+orient_rx = 0.0  # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n orient_ry = 0.0  # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n",
+        "best_visual_score": -0.2991,
+        "init_visual_probs": {
+          "printable": 0.0146,
+          "overhangs": 0.9983,
+          "bridges": 0.0033,
+          "thin_wall": 0.8239,
+          "bed_adhesion": 0.999,
+          "floating_islands": 0.0015
+        },
+        "best_visual_probs": {
+          "printable": 0.9998,
+          "overhangs": 0.0003,
+          "bridges": 0.0053,
+          "thin_wall": 0.0037,
+          "bed_adhesion": 0.0,
+          "floating_islands": 0.0
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 6.01,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -17.0073,
+            "best_overrides": {
+              "wall_t": 0.35,
+              "flange_w": 5.0,
+              "flange_t": 4.0,
+              "orient_rx": 90.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -1.1012,
+            "best_overrides": {
+              "wall_t": 2.675,
+              "flange_w": 5.75,
+              "flange_t": 5.5,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.3728,
+            "best_overrides": {
+              "wall_t": 4.962,
+              "flange_w": 4.938,
+              "flange_t": 7.055,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.3636,
+            "best_overrides": {
+              "wall_t": 4.969,
+              "flange_w": 4.57,
+              "flange_t": 6.101,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.3027,
+            "best_overrides": {
+              "wall_t": 3.999,
+              "flange_w": 4.57,
+              "flange_t": 6.101,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.2991,
+            "best_overrides": {
+              "wall_t": 3.999,
+              "flange_w": 4.57,
+              "flange_t": 4.953,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            47.14,
+            47.14,
+            56.0
+          ],
+          "vol_mm3": 26860.21,
+          "volume_cm3": 26.86,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 3.99,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 1034.9,
+          "audit_ms": 8.29,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/07_tipped_pipe_collar_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "pipe_r": 0.0,
+            "collar_len": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 3.999,
+          "flange_w": 4.57,
+          "flange_t": 4.953,
+          "orient_rx": 0.0,
+          "orient_ry": 0.0
+        },
+        "unified_diff": "--- a/07_tipped_pipe_collar.forma\n+++ b/07_tipped_pipe_collar.forma\n@@ -6,8 +6,8 @@\n collar_len = 56.0 # @pin  overall collar axial length (mm)\n \n-wall_t = 0.35    # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n-flange_w = 5.0   # @range(1.5, 10.0)  radial flange lip width (mm)\n-flange_t = 4.0   # @range(2.0, 9.0)   base flange thickness (mm)\n-orient_rx = 90.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+wall_t = 4.0     # @range(0.35, 5.0)  pipe collar wall thickness (mm)\n+flange_w = 4.57  # @range(1.5, 10.0)  radial flange lip width (mm)\n+flange_t = 4.95  # @range(2.0, 9.0)   base flange thickness (mm)\n+orient_rx = 0.0  # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n orient_ry = 0.0  # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 6.01
+      }
+    },
+    {
+      "script_name": "08_standoff_plate.forma",
+      "pinned_params": [
+        "plate_w",
+        "plate_d",
+        "stand_dx",
+        "stand_dy"
+      ],
+      "tunable_params": [
+        {
+          "name": "plate_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 5.5
+        },
+        {
+          "name": "boss_gap",
+          "kind": "range",
+          "init": 6.0,
+          "lo": 0.0,
+          "hi": 9.0
+        },
+        {
+          "name": "boss_r",
+          "kind": "range",
+          "init": 4.2,
+          "lo": 2.5,
+          "hi": 6.5
+        },
+        {
+          "name": "boss_h",
+          "kind": "range",
+          "init": 10.0,
+          "lo": 4.0,
+          "hi": 15.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          58.0,
+          42.0,
+          16.18
+        ],
+        "vol_mm3": 3050.75,
+        "volume_cm3": 3.05,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": false,
+        "floating_flag": true,
+        "active_defects": [
+          "BR",
+          "TW",
+          "FLT"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 2436.0,
+        "audit_ms": 4.36,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/08_standoff_plate_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            42.0,
+            15.67
+          ],
+          "vol_mm3": 12763.0,
+          "volume_cm3": 12.76,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": true,
+          "active_defects": [
+            "BR",
+            "FLT"
+          ],
+          "min_wall_mm": 4.47,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2436.0,
+          "audit_ms": 4.25,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "plate_w": 0.0,
+            "plate_d": 0.0,
+            "stand_dx": 0.0,
+            "stand_dy": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 4.47,
+          "boss_gap": 4.582,
+          "boss_r": 4.117,
+          "boss_h": 8.863
+        },
+        "unified_diff": "--- a/08_standoff_plate.forma\n+++ b/08_standoff_plate.forma\n@@ -8,8 +8,8 @@\n stand_dy = 24.0  # @pin  PCB standoff Y spacing (mm)\n \n-plate_t = 0.35   # @range(0.35, 5.5)  base plate thickness (mm)\n-boss_gap = 6.0   # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n-boss_r = 4.2     # @range(2.5, 6.5)   standoff outer radius (mm)\n-boss_h = 10.0    # @range(4.0, 15.0)  standoff boss height (mm)\n+plate_t = 4.47   # @range(0.35, 5.5)  base plate thickness (mm)\n+boss_gap = 4.58  # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n+boss_r = 4.12    # @range(2.5, 6.5)   standoff outer radius (mm)\n+boss_h = 8.86    # @range(4.0, 15.0)  standoff boss height (mm)\n \n _z_boss = 0.5 * plate_t + boss_gap\n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 0.78
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            42.0,
+            16.6
+          ],
+          "vol_mm3": 15153.51,
+          "volume_cm3": 15.15,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": true,
+          "active_defects": [
+            "BR",
+            "FLT"
+          ],
+          "min_wall_mm": 5.13,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2436.0,
+          "audit_ms": 4.7,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/08_standoff_plate_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "plate_w": 0.0,
+            "plate_d": 0.0,
+            "stand_dx": 0.0,
+            "stand_dy": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 5.131,
+          "boss_gap": 5.154,
+          "boss_r": 4.896,
+          "boss_h": 8.875
+        },
+        "unified_diff": "--- a/08_standoff_plate.forma\n+++ b/08_standoff_plate.forma\n@@ -8,8 +8,8 @@\n stand_dy = 24.0  # @pin  PCB standoff Y spacing (mm)\n \n-plate_t = 0.35   # @range(0.35, 5.5)  base plate thickness (mm)\n-boss_gap = 6.0   # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n-boss_r = 4.2     # @range(2.5, 6.5)   standoff outer radius (mm)\n-boss_h = 10.0    # @range(4.0, 15.0)  standoff boss height (mm)\n+plate_t = 5.13   # @range(0.35, 5.5)  base plate thickness (mm)\n+boss_gap = 5.15  # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n+boss_r = 4.9     # @range(2.5, 6.5)   standoff outer radius (mm)\n+boss_h = 8.88    # @range(4.0, 15.0)  standoff boss height (mm)\n \n _z_boss = 0.5 * plate_t + boss_gap\n",
+        "best_visual_score": -0.8088,
+        "init_visual_probs": {
+          "printable": 0.0179,
+          "overhangs": 0.8592,
+          "bridges": 0.9079,
+          "thin_wall": 0.1738,
+          "bed_adhesion": 0.8824,
+          "floating_islands": 0.9781
+        },
+        "best_visual_probs": {
+          "printable": 0.9156,
+          "overhangs": 0.0046,
+          "bridges": 0.3452,
+          "thin_wall": 0.0,
+          "bed_adhesion": 0.1027,
+          "floating_islands": 0.0137
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 4.91,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -12.945,
+            "best_overrides": {
+              "plate_t": 0.35,
+              "boss_gap": 6.0,
+              "boss_r": 4.2,
+              "boss_h": 10.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -1.4892,
+            "best_overrides": {
+              "plate_t": 5.131,
+              "boss_gap": 5.154,
+              "boss_r": 6.5,
+              "boss_h": 8.875
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -1.4892,
+            "best_overrides": {
+              "plate_t": 5.131,
+              "boss_gap": 5.154,
+              "boss_r": 6.5,
+              "boss_h": 8.875
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.8088,
+            "best_overrides": {
+              "plate_t": 5.131,
+              "boss_gap": 5.154,
+              "boss_r": 4.896,
+              "boss_h": 8.875
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.8088,
+            "best_overrides": {
+              "plate_t": 5.131,
+              "boss_gap": 5.154,
+              "boss_r": 4.896,
+              "boss_h": 8.875
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.8088,
+            "best_overrides": {
+              "plate_t": 5.131,
+              "boss_gap": 5.154,
+              "boss_r": 4.896,
+              "boss_h": 8.875
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            58.0,
+            42.0,
+            16.6
+          ],
+          "vol_mm3": 15153.51,
+          "volume_cm3": 15.15,
+          "printable": false,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": true,
+          "active_defects": [
+            "BR",
+            "FLT"
+          ],
+          "min_wall_mm": 5.13,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2436.0,
+          "audit_ms": 4.7,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/08_standoff_plate_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 4,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "plate_w": 0.0,
+            "plate_d": 0.0,
+            "stand_dx": 0.0,
+            "stand_dy": 0.0
+          }
+        },
+        "overrides": {
+          "plate_t": 5.131,
+          "boss_gap": 5.154,
+          "boss_r": 4.896,
+          "boss_h": 8.875
+        },
+        "unified_diff": "--- a/08_standoff_plate.forma\n+++ b/08_standoff_plate.forma\n@@ -8,8 +8,8 @@\n stand_dy = 24.0  # @pin  PCB standoff Y spacing (mm)\n \n-plate_t = 0.35   # @range(0.35, 5.5)  base plate thickness (mm)\n-boss_gap = 6.0   # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n-boss_r = 4.2     # @range(2.5, 6.5)   standoff outer radius (mm)\n-boss_h = 10.0    # @range(4.0, 15.0)  standoff boss height (mm)\n+plate_t = 5.13   # @range(0.35, 5.5)  base plate thickness (mm)\n+boss_gap = 5.15  # @range(0.0, 9.0)   vertical gap under standoffs (0 = fused to plate!)\n+boss_r = 4.9     # @range(2.5, 6.5)   standoff outer radius (mm)\n+boss_h = 8.88    # @range(4.0, 15.0)  standoff boss height (mm)\n \n _z_boss = 0.5 * plate_t + boss_gap\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 5.03
+      }
+    },
+    {
+      "script_name": "09_tall_post_mount.forma",
+      "pinned_params": [
+        "mount_r",
+        "post_h"
+      ],
+      "tunable_params": [
+        {
+          "name": "base_r",
+          "kind": "range",
+          "init": 4.5,
+          "lo": 4.0,
+          "hi": 22.0
+        },
+        {
+          "name": "base_h",
+          "kind": "range",
+          "init": 2.5,
+          "lo": 2.0,
+          "hi": 10.0
+        },
+        {
+          "name": "stem_r",
+          "kind": "range",
+          "init": 4.0,
+          "lo": 2.5,
+          "hi": 11.0
+        },
+        {
+          "name": "taper_h",
+          "kind": "range",
+          "init": 2.0,
+          "lo": 1.5,
+          "hi": 16.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          13.0,
+          13.0,
+          64.0
+        ],
+        "vol_mm3": 3803.89,
+        "volume_cm3": 3.8,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": false,
+        "bed_adhesion_flag": true,
+        "floating_flag": false,
+        "active_defects": [
+          "BR",
+          "BED"
+        ],
+        "min_wall_mm": 2.5,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 63.4,
+        "audit_ms": 6.09,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/09_tall_post_mount_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            20.02,
+            20.02,
+            64.0
+          ],
+          "vol_mm3": 10488.73,
+          "volume_cm3": 10.49,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 4.84,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 313.5,
+          "audit_ms": 5.85,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "mount_r": 0.0,
+            "post_h": 0.0
+          }
+        },
+        "overrides": {
+          "base_r": 10.006,
+          "base_h": 4.84,
+          "stem_r": 7.056,
+          "taper_h": 8.608
+        },
+        "unified_diff": "--- a/09_tall_post_mount.forma\n+++ b/09_tall_post_mount.forma\n@@ -6,8 +6,8 @@\n post_h = 64.0    # @pin  sensor elevation height above datum (mm)\n \n-base_r = 4.5     # @range(4.0, 22.0)  build-plate base foot radius (mm)\n-base_h = 2.5     # @range(2.0, 10.0)  base foot thickness (mm)\n-stem_r = 4.0     # @range(2.5, 11.0)  central mast column radius (mm)\n-taper_h = 2.0    # @range(1.5, 16.0)  upper head transition taper height (mm)\n+base_r = 10.01   # @range(4.0, 22.0)  build-plate base foot radius (mm)\n+base_h = 4.84    # @range(2.0, 10.0)  base foot thickness (mm)\n+stem_r = 7.06    # @range(2.5, 11.0)  central mast column radius (mm)\n+taper_h = 8.61   # @range(1.5, 16.0)  upper head transition taper height (mm)\n \n _head_h = 6.0\n",
+        "manifold_valid_pct": 98.0,
+        "elapsed_sec": 1.13
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            17.14,
+            17.14,
+            64.0
+          ],
+          "vol_mm3": 8175.4,
+          "volume_cm3": 8.18,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 2.49,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 229.8,
+          "audit_ms": 5.26,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/09_tall_post_mount_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "mount_r": 0.0,
+            "post_h": 0.0
+          }
+        },
+        "overrides": {
+          "base_r": 8.567,
+          "base_h": 2.49,
+          "stem_r": 6.253,
+          "taper_h": 6.709
+        },
+        "unified_diff": "--- a/09_tall_post_mount.forma\n+++ b/09_tall_post_mount.forma\n@@ -6,8 +6,8 @@\n post_h = 64.0    # @pin  sensor elevation height above datum (mm)\n \n-base_r = 4.5     # @range(4.0, 22.0)  build-plate base foot radius (mm)\n-base_h = 2.5     # @range(2.0, 10.0)  base foot thickness (mm)\n-stem_r = 4.0     # @range(2.5, 11.0)  central mast column radius (mm)\n-taper_h = 2.0    # @range(1.5, 16.0)  upper head transition taper height (mm)\n+base_r = 8.57    # @range(4.0, 22.0)  build-plate base foot radius (mm)\n+base_h = 2.49    # @range(2.0, 10.0)  base foot thickness (mm)\n+stem_r = 6.25    # @range(2.5, 11.0)  central mast column radius (mm)\n+taper_h = 6.71   # @range(1.5, 16.0)  upper head transition taper height (mm)\n \n _head_h = 6.0\n",
+        "best_visual_score": -0.1623,
+        "init_visual_probs": {
+          "printable": 0.999,
+          "overhangs": 0.004,
+          "bridges": 0.9664,
+          "thin_wall": 0.0,
+          "bed_adhesion": 0.0341,
+          "floating_islands": 0.0196
+        },
+        "best_visual_probs": {
+          "printable": 0.9976,
+          "overhangs": 0.0119,
+          "bridges": 0.0059,
+          "thin_wall": 0.0,
+          "bed_adhesion": 0.0,
+          "floating_islands": 0.027
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 5.19,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -2.9347,
+            "best_overrides": {
+              "base_r": 4.5,
+              "base_h": 2.5,
+              "stem_r": 4.0,
+              "taper_h": 2.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -0.2172,
+            "best_overrides": {
+              "base_r": 4.5,
+              "base_h": 2.5,
+              "stem_r": 8.905,
+              "taper_h": 2.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.2156,
+            "best_overrides": {
+              "base_r": 4.236,
+              "base_h": 3.109,
+              "stem_r": 8.736,
+              "taper_h": 6.689
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.2038,
+            "best_overrides": {
+              "base_r": 9.026,
+              "base_h": 2.08,
+              "stem_r": 7.394,
+              "taper_h": 10.698
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.2003,
+            "best_overrides": {
+              "base_r": 9.026,
+              "base_h": 2.08,
+              "stem_r": 7.394,
+              "taper_h": 7.449
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.1623,
+            "best_overrides": {
+              "base_r": 8.567,
+              "base_h": 2.49,
+              "stem_r": 6.253,
+              "taper_h": 6.709
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            17.14,
+            17.14,
+            64.0
+          ],
+          "vol_mm3": 8175.4,
+          "volume_cm3": 8.18,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": true,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [
+            "BR"
+          ],
+          "min_wall_mm": 2.49,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 229.8,
+          "audit_ms": 5.26,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/09_tall_post_mount_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 2,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "mount_r": 0.0,
+            "post_h": 0.0
+          }
+        },
+        "overrides": {
+          "base_r": 8.567,
+          "base_h": 2.49,
+          "stem_r": 6.253,
+          "taper_h": 6.709
+        },
+        "unified_diff": "--- a/09_tall_post_mount.forma\n+++ b/09_tall_post_mount.forma\n@@ -6,8 +6,8 @@\n post_h = 64.0    # @pin  sensor elevation height above datum (mm)\n \n-base_r = 4.5     # @range(4.0, 22.0)  build-plate base foot radius (mm)\n-base_h = 2.5     # @range(2.0, 10.0)  base foot thickness (mm)\n-stem_r = 4.0     # @range(2.5, 11.0)  central mast column radius (mm)\n-taper_h = 2.0    # @range(1.5, 16.0)  upper head transition taper height (mm)\n+base_r = 8.57    # @range(4.0, 22.0)  build-plate base foot radius (mm)\n+base_h = 2.49    # @range(2.0, 10.0)  base foot thickness (mm)\n+stem_r = 6.25    # @range(2.5, 11.0)  central mast column radius (mm)\n+taper_h = 6.71   # @range(1.5, 16.0)  upper head transition taper height (mm)\n \n _head_h = 6.0\n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 5.19
+      }
+    },
+    {
+      "script_name": "10_ribbed_housing.forma",
+      "pinned_params": [
+        "body_w",
+        "body_d",
+        "bore_r"
+      ],
+      "tunable_params": [
+        {
+          "name": "wall_t",
+          "kind": "range",
+          "init": 0.35,
+          "lo": 0.35,
+          "hi": 4.5
+        },
+        {
+          "name": "body_h",
+          "kind": "range",
+          "init": 26.0,
+          "lo": 16.0,
+          "hi": 34.0
+        },
+        {
+          "name": "rib_t",
+          "kind": "range",
+          "init": 2.5,
+          "lo": 1.5,
+          "hi": 5.5
+        },
+        {
+          "name": "orient_rx",
+          "kind": "orient",
+          "init": 180.0,
+          "lo": 0.0,
+          "hi": 270.0
+        },
+        {
+          "name": "orient_ry",
+          "kind": "orient",
+          "init": 0.0,
+          "lo": 0.0,
+          "hi": 270.0
+        }
+      ],
+      "initial_audit": {
+        "valid": true,
+        "wt_ok": true,
+        "size_mm": [
+          56.0,
+          46.0,
+          26.0
+        ],
+        "vol_mm3": 7906.92,
+        "volume_cm3": 7.91,
+        "printable": false,
+        "overhang_flag": false,
+        "bridge_flag": true,
+        "thin_wall_flag": true,
+        "bed_adhesion_flag": true,
+        "floating_flag": true,
+        "active_defects": [
+          "BR",
+          "TW",
+          "BED",
+          "FLT"
+        ],
+        "min_wall_mm": 0.35,
+        "overhang_area_mm2": 0.0,
+        "bed_contact_mm2": 70.9,
+        "audit_ms": 8.04,
+        "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/10_ribbed_housing_before.png"
+      },
+      "random_mutation": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            56.0,
+            46.0,
+            18.49
+          ],
+          "vol_mm3": 20807.66,
+          "volume_cm3": 20.81,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 3.14,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2422.8,
+          "audit_ms": 5.97,
+          "heatmap_png": null
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "body_w": 0.0,
+            "body_d": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 3.149,
+          "body_h": 18.494,
+          "rib_t": 4.84,
+          "orient_rx": 0.0,
+          "orient_ry": 0.0
+        },
+        "unified_diff": "--- a/10_ribbed_housing.forma\n+++ b/10_ribbed_housing.forma\n@@ -7,8 +7,8 @@\n bore_r = 7.0      # @pin  central bearing shaft bore radius (mm)\n \n-wall_t = 0.35     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n-body_h = 26.0     # @range(16.0, 34.0) overall housing height (mm)\n-rib_t = 2.5       # @range(1.5, 5.5)   internal stiffening rib width (mm)\n-orient_rx = 180.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+wall_t = 3.15     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n+body_h = 18.49    # @range(16.0, 34.0) overall housing height (mm)\n+rib_t = 4.84      # @range(1.5, 5.5)   internal stiffening rib width (mm)\n+orient_rx = 0.0   # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n orient_ry = 0.0   # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n",
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 1.03
+      },
+      "cem_zero_oracle": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            56.0,
+            46.0,
+            25.0
+          ],
+          "vol_mm3": 15590.13,
+          "volume_cm3": 15.59,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 1.57,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2422.8,
+          "audit_ms": 6.78,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/10_ribbed_housing_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "body_w": 0.0,
+            "body_d": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 1.571,
+          "body_h": 25.0,
+          "rib_t": 2.479,
+          "orient_rx": 0.0,
+          "orient_ry": 0.0
+        },
+        "unified_diff": "--- a/10_ribbed_housing.forma\n+++ b/10_ribbed_housing.forma\n@@ -7,8 +7,8 @@\n bore_r = 7.0      # @pin  central bearing shaft bore radius (mm)\n \n-wall_t = 0.35     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n-body_h = 26.0     # @range(16.0, 34.0) overall housing height (mm)\n-rib_t = 2.5       # @range(1.5, 5.5)   internal stiffening rib width (mm)\n-orient_rx = 180.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+wall_t = 1.57     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n+body_h = 25.0     # @range(16.0, 34.0) overall housing height (mm)\n+rib_t = 2.48      # @range(1.5, 5.5)   internal stiffening rib width (mm)\n+orient_rx = 0.0   # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n orient_ry = 0.0   # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n",
+        "best_visual_score": -0.1889,
+        "init_visual_probs": {
+          "printable": 0.0062,
+          "overhangs": 0.3116,
+          "bridges": 0.9747,
+          "thin_wall": 0.5169,
+          "bed_adhesion": 0.8341,
+          "floating_islands": 0.3637
+        },
+        "best_visual_probs": {
+          "printable": 0.9586,
+          "overhangs": 0.0034,
+          "bridges": 0.0009,
+          "thin_wall": 0.0371,
+          "bed_adhesion": 0.0007,
+          "floating_islands": 0.0057
+        },
+        "manifold_valid_pct": 100.0,
+        "elapsed_sec": 5.08,
+        "iter_history": [
+          {
+            "iter": 0,
+            "best_visual_score": -11.0607,
+            "best_overrides": {
+              "wall_t": 0.35,
+              "body_h": 26.0,
+              "rib_t": 2.5,
+              "orient_rx": 180.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 1,
+            "n_valid": 10,
+            "best_visual_score": -0.2726,
+            "best_overrides": {
+              "wall_t": 2.425,
+              "body_h": 25.0,
+              "rib_t": 3.5,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 2,
+            "n_valid": 10,
+            "best_visual_score": -0.2551,
+            "best_overrides": {
+              "wall_t": 2.425,
+              "body_h": 25.0,
+              "rib_t": 2.479,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 3,
+            "n_valid": 10,
+            "best_visual_score": -0.2551,
+            "best_overrides": {
+              "wall_t": 2.425,
+              "body_h": 25.0,
+              "rib_t": 2.479,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 4,
+            "n_valid": 10,
+            "best_visual_score": -0.1889,
+            "best_overrides": {
+              "wall_t": 1.571,
+              "body_h": 25.0,
+              "rib_t": 2.479,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          },
+          {
+            "iter": 5,
+            "n_valid": 10,
+            "best_visual_score": -0.1889,
+            "best_overrides": {
+              "wall_t": 1.571,
+              "body_h": 25.0,
+              "rib_t": 2.479,
+              "orient_rx": 0.0,
+              "orient_ry": 0.0
+            }
+          }
+        ]
+      },
+      "hybrid_top2": {
+        "audit": {
+          "valid": true,
+          "wt_ok": true,
+          "size_mm": [
+            56.0,
+            46.0,
+            25.0
+          ],
+          "vol_mm3": 15590.13,
+          "volume_cm3": 15.59,
+          "printable": true,
+          "overhang_flag": false,
+          "bridge_flag": false,
+          "thin_wall_flag": false,
+          "bed_adhesion_flag": false,
+          "floating_flag": false,
+          "active_defects": [],
+          "min_wall_mm": 1.57,
+          "overhang_area_mm2": 0.0,
+          "bed_contact_mm2": 2422.8,
+          "audit_ms": 6.78,
+          "heatmap_png": "experiments/cleanjepa/track2_formapipe_repair/results/heatmaps/10_ribbed_housing_after_cem.png"
+        },
+        "pin_check": {
+          "n_pinned": 3,
+          "max_pin_drift_mm": 0.0,
+          "all_exact_zero": true,
+          "pinned_deltas": {
+            "body_w": 0.0,
+            "body_d": 0.0,
+            "bore_r": 0.0
+          }
+        },
+        "overrides": {
+          "wall_t": 1.571,
+          "body_h": 25.0,
+          "rib_t": 2.479,
+          "orient_rx": 0.0,
+          "orient_ry": 0.0
+        },
+        "unified_diff": "--- a/10_ribbed_housing.forma\n+++ b/10_ribbed_housing.forma\n@@ -7,8 +7,8 @@\n bore_r = 7.0      # @pin  central bearing shaft bore radius (mm)\n \n-wall_t = 0.35     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n-body_h = 26.0     # @range(16.0, 34.0) overall housing height (mm)\n-rib_t = 2.5       # @range(1.5, 5.5)   internal stiffening rib width (mm)\n-orient_rx = 180.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n+wall_t = 1.57     # @range(0.35, 4.5)  housing shell & floor thickness (mm)\n+body_h = 25.0     # @range(16.0, 34.0) overall housing height (mm)\n+rib_t = 2.48      # @range(1.5, 5.5)   internal stiffening rib width (mm)\n+orient_rx = 0.0   # @orient            build-plate X rotation (deg: 0, 90, 180, 270)\n orient_ry = 0.0   # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)\n \n",
+        "picked_visual_rank": 1,
+        "elapsed_sec": 5.08
+      }
+    }
+  ]
+}

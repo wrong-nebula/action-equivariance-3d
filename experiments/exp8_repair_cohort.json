@@ -1,0 +1,422 @@
+[
+  {
+    "family_id": 0,
+    "p": [
+      0.93776,
+      0.16539,
+      0.47705,
+      0.62683
+    ],
+    "color_idx": 6,
+    "variant": 4,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.99929,
+      0.57531,
+      0.79462,
+      0.7956
+    ],
+    "color_idx": 4,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 2,
+    "p": [
+      0.98232,
+      0.22528,
+      0.95129,
+      0.13208
+    ],
+    "color_idx": 3,
+    "variant": 7,
+    "allow_flip": false
+  },
+  {
+    "family_id": 3,
+    "p": [
+      0.60982,
+      0.19604,
+      0.91748,
+      0.57995
+    ],
+    "color_idx": 2,
+    "variant": 7,
+    "allow_flip": false
+  },
+  {
+    "family_id": 4,
+    "p": [
+      0.55471,
+      0.89484,
+      0.61853,
+      0.19143
+    ],
+    "color_idx": 3,
+    "variant": 0,
+    "allow_flip": false
+  },
+  {
+    "family_id": 5,
+    "p": [
+      0.81371,
+      0.03718,
+      0.84774,
+      0.19956
+    ],
+    "color_idx": 8,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.96237,
+      0.14488,
+      0.68854,
+      0.7743
+    ],
+    "color_idx": 0,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.1189,
+      0.55296,
+      0.6842,
+      0.40197
+    ],
+    "color_idx": 4,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.87234,
+      0.82209,
+      0.48314,
+      0.37729
+    ],
+    "color_idx": 1,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 2,
+    "p": [
+      0.99029,
+      0.66384,
+      0.7411,
+      0.30722
+    ],
+    "color_idx": 0,
+    "variant": 4,
+    "allow_flip": false
+  },
+  {
+    "family_id": 3,
+    "p": [
+      0.82908,
+      0.25301,
+      0.9973,
+      0.93163
+    ],
+    "color_idx": 8,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 4,
+    "p": [
+      0.58143,
+      0.50016,
+      0.96467,
+      0.59735
+    ],
+    "color_idx": 1,
+    "variant": 0,
+    "allow_flip": false
+  },
+  {
+    "family_id": 5,
+    "p": [
+      0.88564,
+      0.17841,
+      0.92356,
+      0.01667
+    ],
+    "color_idx": 2,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.88495,
+      0.23632,
+      0.89221,
+      0.33055
+    ],
+    "color_idx": 7,
+    "variant": 1,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.59828,
+      0.85699,
+      0.29941,
+      0.98838
+    ],
+    "color_idx": 1,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.1337,
+      0.14197,
+      0.56329,
+      0.62658
+    ],
+    "color_idx": 1,
+    "variant": 1,
+    "allow_flip": false
+  },
+  {
+    "family_id": 2,
+    "p": [
+      0.6455,
+      0.50454,
+      0.97112,
+      0.27524
+    ],
+    "color_idx": 3,
+    "variant": 1,
+    "allow_flip": false
+  },
+  {
+    "family_id": 3,
+    "p": [
+      0.79921,
+      0.07684,
+      0.89028,
+      0.88023
+    ],
+    "color_idx": 3,
+    "variant": 6,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.05219,
+      0.01734,
+      0.61807,
+      0.46044
+    ],
+    "color_idx": 5,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.38473,
+      0.15158,
+      0.5709,
+      0.38589
+    ],
+    "color_idx": 6,
+    "variant": 4,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.36879,
+      0.15823,
+      0.89348,
+      0.86916
+    ],
+    "color_idx": 6,
+    "variant": 6,
+    "allow_flip": false
+  },
+  {
+    "family_id": 2,
+    "p": [
+      0.78703,
+      0.08899,
+      0.99238,
+      0.55607
+    ],
+    "color_idx": 1,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 3,
+    "p": [
+      0.64297,
+      0.94058,
+      0.90275,
+      0.51038
+    ],
+    "color_idx": 8,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.21007,
+      0.91468,
+      0.99546,
+      0.60725
+    ],
+    "color_idx": 3,
+    "variant": 0,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.89183,
+      0.23369,
+      0.67765,
+      0.35303
+    ],
+    "color_idx": 6,
+    "variant": 4,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.03831,
+      0.5029,
+      0.33143,
+      0.90271
+    ],
+    "color_idx": 7,
+    "variant": 1,
+    "allow_flip": false
+  },
+  {
+    "family_id": 2,
+    "p": [
+      0.9498,
+      0.21669,
+      0.71055,
+      0.74126
+    ],
+    "color_idx": 0,
+    "variant": 0,
+    "allow_flip": false
+  },
+  {
+    "family_id": 3,
+    "p": [
+      0.03818,
+      0.07536,
+      0.63003,
+      0.67121
+    ],
+    "color_idx": 1,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.22278,
+      0.27749,
+      0.97224,
+      0.85982
+    ],
+    "color_idx": 7,
+    "variant": 5,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.2849,
+      0.23682,
+      0.7565,
+      0.71355
+    ],
+    "color_idx": 3,
+    "variant": 2,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.79221,
+      0.19432,
+      0.28179,
+      0.78608
+    ],
+    "color_idx": 7,
+    "variant": 6,
+    "allow_flip": false
+  },
+  {
+    "family_id": 6,
+    "p": [
+      0.17065,
+      0.1976,
+      0.70776,
+      0.93607
+    ],
+    "color_idx": 4,
+    "variant": 2,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.49021,
+      0.90231,
+      0.6561,
+      0.82023
+    ],
+    "color_idx": 2,
+    "variant": 3,
+    "allow_flip": false
+  },
+  {
+    "family_id": 1,
+    "p": [
+      0.77624,
+      0.04163,
+      0.89227,
+      0.96292
+    ],
+    "color_idx": 5,
+    "variant": 7,
+    "allow_flip": false
+  },
+  {
+    "family_id": 0,
+    "p": [
+      0.11686,
+      0.23684,
+      0.62393,
+      0.06987
+    ],
+    "color_idx": 7,
+    "variant": 5,
+    "allow_flip": false
+  }
+]

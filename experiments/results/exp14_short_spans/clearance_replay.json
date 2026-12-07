@@ -1,0 +1,48 @@
+{
+  "learned_baselines_and_proposals_carried_forward": 4270,
+  "distinct_learned_target_requests_checked": 493,
+  "random_final_choices_and_verdicts_matched": 35,
+  "random_slot_replaced": {
+    "round": 2,
+    "part": 16,
+    "slot": 2,
+    "removed": {
+      "family_id": 2,
+      "p": [
+        0.6455,
+        0.50454,
+        0.97112,
+        0.27524
+      ],
+      "color_idx": 3,
+      "variant": 1,
+      "allow_flip": false,
+      "bridge_edit": "port_lintels",
+      "local_edit": [
+        0.0,
+        0.0,
+        0.73109,
+        0.0
+      ]
+    },
+    "replacement": {
+      "family_id": 2,
+      "p": [
+        0.6455,
+        0.50454,
+        0.97112,
+        0.27524
+      ],
+      "color_idx": 3,
+      "variant": 1,
+      "allow_flip": false,
+      "bridge_edit": "short_crown",
+      "local_edit": [
+        0.0,
+        0.0,
+        0.48958,
+        0.0
+      ]
+    }
+  }
+}

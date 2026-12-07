@@ -1,0 +1,52 @@
+{
+  "model_name": "dock3d_levjepa16",
+  "num_samples": 4,
+  "views_per_sample": 1,
+  "total_frames": 4,
+  "model_load_ms": 26.078,
+  "cls_max_abs_err": 7.152557373046875e-7,
+  "cls_min_cos_sim": 0.9999999999999897,
+  "pmm_max_abs_err": 9.5367431640625e-7,
+  "pmm_min_cos_sim": 0.9999999999999877,
+  "rust_cpu_median_ms": 27.663,
+  "pytorch_cpu_steady_median_ms": 9.316,
+  "parity_passed": true,
+  "samples": [
+    {
+      "id": "dock3d_frame_0",
+      "rust_cpu_ms": 21.348,
+      "pytorch_cpu_ms": 9.981,
+      "cls_max_abs_err": 7.152557373046875e-7,
+      "cls_cos_sim": 0.9999999999999897,
+      "pmm_max_abs_err": 7.152557373046875e-7,
+      "pmm_cos_sim": 0.9999999999999888
+    },
+    {
+      "id": "dock3d_frame_1",
+      "rust_cpu_ms": 27.164,
+      "pytorch_cpu_ms": 9.842,
+      "cls_max_abs_err": 4.76837158203125e-7,
+      "cls_cos_sim": 0.9999999999999931,
+      "pmm_max_abs_err": 9.5367431640625e-7,
+      "pmm_cos_sim": 0.9999999999999905
+    },
+    {
+      "id": "dock3d_frame_2",
+      "rust_cpu_ms": 32.235,
+      "pytorch_cpu_ms": 9.517,
+      "cls_max_abs_err": 5.960464477539062e-7,
+      "cls_cos_sim": 0.9999999999999903,
+      "pmm_max_abs_err": 7.152557373046875e-7,
+      "pmm_cos_sim": 0.9999999999999877
+    },
+    {
+      "id": "dock3d_frame_3",
+      "rust_cpu_ms": 28.162,
+      "pytorch_cpu_ms": 9.185,
+      "cls_max_abs_err": 5.960464477539062e-7,
+      "cls_cos_sim": 0.9999999999999915,
+      "pmm_max_abs_err": 5.960464477539062e-7,
+      "pmm_cos_sim": 0.9999999999999915
+    }
+  ]
+}

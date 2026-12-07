@@ -1,0 +1,95 @@
+{
+  "legacy_prechange_sha256_verified": {
+    "bore": "58fbcbd7bdb14f2bc83306fc40125f97310aa0a107e2ab42abfb75248611e707",
+    "stock": "fe5bd3efc7d5c801eb103dcee1f5bcc3d4b21e2779ffa2fd19cdf84446bedc82"
+  },
+  "repeat_batch_byte_identical": true,
+  "zero_strength_pattern_and_seed_byte_identical": true,
+  "zero_strength_light_only": {
+    "changed_foreground_fraction": 0.7107089737233515,
+    "mean_absolute_channel_difference": 52.628739051396465
+  },
+  "legacy_textured_silhouette_iou": {
+    "bore": [
+      0.9803159173754556,
+      0.9727126805778491,
+      0.9825367647058824,
+      0.9786148238153098,
+      0.9727126805778491,
+      0.9767937485200094
+    ],
+    "stock": [
+      0.9803159173754556,
+      0.9727126805778491,
+      0.9825367647058824,
+      0.9803159173754556,
+      0.9727126805778491,
+      0.9825367647058824
+    ]
+  },
+  "isolated_appearance_changes": {
+    "Brushed": {
+      "light_only": {
+        "changed_foreground_fraction": 0.7107089737233515,
+        "mean_absolute_channel_difference": 52.75243761361758
+      },
+      "seed_only": {
+        "changed_foreground_fraction": 0.9938026772434309,
+        "mean_absolute_channel_difference": 22.114609155511484
+      }
+    },
+    "Mottled": {
+      "light_only": {
+        "changed_foreground_fraction": 0.7107089737233515,
+        "mean_absolute_channel_difference": 52.6903817550818
+      },
+      "seed_only": {
+        "changed_foreground_fraction": 0.9843827466534457,
+        "mean_absolute_channel_difference": 16.96504709965295
+      }
+    },
+    "Banded": {
+      "light_only": {
+        "changed_foreground_fraction": 0.7107089737233515,
+        "mean_absolute_channel_difference": 51.8362254172864
+      },
+      "seed_only": {
+        "changed_foreground_fraction": 0.9838869608329202,
+        "mean_absolute_channel_difference": 28.806974053875393
+      }
+    },
+    "Crosshatched": {
+      "light_only": {
+        "changed_foreground_fraction": 0.7107089737233515,
+        "mean_absolute_channel_difference": 52.64286894728144
+      },
+      "seed_only": {
+        "changed_foreground_fraction": 0.984134853743183,
+        "mean_absolute_channel_difference": 29.664931416294827
+      }
+    }
+  },
+  "world_point_correlations": {
+    "Brushed": {
+      "same_world_point": 0.9922804672088343,
+      "permuted_world_points": 0.0873054181412257
+    },
+    "Mottled": {
+      "same_world_point": 0.9998429469397965,
+      "permuted_world_points": -0.01709666995455113
+    },
+    "Banded": {
+      "same_world_point": 0.9999228065147386,
+      "permuted_world_points": 0.04654409185072638
+    },
+    "Crosshatched": {
+      "same_world_point": 0.8739003361034263,
+      "permuted_world_points": -0.08817645161155273
+    }
+  },
+  "batch_192_wall_seconds": [
+    0.8969139170003473,
+    1.5375864170055138,
+    1.3241862089998904
+  ]
+}

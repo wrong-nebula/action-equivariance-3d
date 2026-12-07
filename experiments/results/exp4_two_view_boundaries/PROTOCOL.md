@@ -1,0 +1,3 @@
+# RGB boundary readout
+
+The poor out-of-distribution accuracy of the frozen global embedding and the stock-reference control motivated this separate follow-up. Use RGB only. Identify common surface colors away from the image border and measure the area of enclosed gaps in those colored regions. Include the count of background-colored pixels within the enclosed gaps. Fit upper, lower and concatenated two-view readouts on the original development split and choose decision tree depth on validation accuracy. For confirmation use 256 new pairs (seed 61208239) across four new upper/lower camera rigs and four additional uniform colors. Use the existing test and reconstruction panels as secondary comparisons. Freeze the procedure before scoring.

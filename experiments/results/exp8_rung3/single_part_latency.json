@@ -1,0 +1,17 @@
+{
+  "gpu": "Tesla T4",
+  "precision": "fp16",
+  "parts_per_call": 1,
+  "views_per_part": 4,
+  "size_px": 224,
+  "timed_calls": 100,
+  "scope": "Device-resident normalized quartet copy, encoder, CLS/mean/max pooling, six standardized DFM probes, host synchronization",
+  "eager": {
+    "median_ms": 2.97,
+    "p95_ms": 3.234
+  },
+  "cuda_graph": {
+    "median_ms": 1.547,
+    "p95_ms": 1.601
+  }
+}

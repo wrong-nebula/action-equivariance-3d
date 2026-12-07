@@ -1,0 +1,244 @@
+{
+  "Trained, localized patches": {
+    "correct": {
+      "test": 498,
+      "confirmation": 509
+    },
+    "reconstruction_iou": 0.7573519149034879,
+    "reconstruction_topology": 125,
+    "trained_localized_minus_method": {
+      "test": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "confirmation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bore_iou": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Untrained seed 99, localized patches": {
+    "correct": {
+      "test": 505,
+      "confirmation": 507
+    },
+    "reconstruction_iou": 0.7573982147075686,
+    "reconstruction_topology": 126,
+    "trained_localized_minus_method": {
+      "test": [
+        -0.013671875,
+        -0.03125,
+        0.001953125
+      ],
+      "confirmation": [
+        0.00390625,
+        -0.005859375,
+        0.013671875
+      ],
+      "bore_iou": [
+        -4.6299804080684494e-05,
+        -0.004799555520044102,
+        0.005368918546045811
+      ]
+    }
+  },
+  "Untrained seed 7, localized patches": {
+    "correct": {
+      "test": 504,
+      "confirmation": 507
+    },
+    "reconstruction_iou": 0.7573982147075686,
+    "reconstruction_topology": 126,
+    "trained_localized_minus_method": {
+      "test": [
+        -0.01171875,
+        -0.029296875,
+        0.005859375
+      ],
+      "confirmation": [
+        0.00390625,
+        -0.005859375,
+        0.013671875
+      ],
+      "bore_iou": [
+        -4.6299804080684494e-05,
+        -0.004799555520044102,
+        0.005368918546045811
+      ]
+    }
+  },
+  "Untrained seed 202, localized patches": {
+    "correct": {
+      "test": 507,
+      "confirmation": 507
+    },
+    "reconstruction_iou": 0.7556082587366021,
+    "reconstruction_topology": 126,
+    "trained_localized_minus_method": {
+      "test": [
+        -0.017578125,
+        -0.03125,
+        -0.00390625
+      ],
+      "confirmation": [
+        0.00390625,
+        -0.005859375,
+        0.013671875
+      ],
+      "bore_iou": [
+        0.0017436561668858251,
+        -0.004799555520044102,
+        0.011447048897189102
+      ]
+    }
+  },
+  "Trained, whole-image token": {
+    "correct": {
+      "test": 391,
+      "confirmation": 386
+    },
+    "reconstruction_iou": 0.6932402257401372,
+    "reconstruction_topology": 96,
+    "trained_localized_minus_method": {
+      "test": [
+        0.208984375,
+        0.177734375,
+        0.240234375
+      ],
+      "confirmation": [
+        0.240234375,
+        0.208984375,
+        0.271484375
+      ],
+      "bore_iou": [
+        0.06411168916335065,
+        0.040238803790947866,
+        0.09058849802175022
+      ]
+    }
+  },
+  "Untrained seed 99, whole-image token": {
+    "correct": {
+      "test": 430,
+      "confirmation": 422
+    },
+    "reconstruction_iou": 0.7262784327584823,
+    "reconstruction_topology": 110,
+    "trained_localized_minus_method": {
+      "test": [
+        0.1328125,
+        0.103515625,
+        0.162109375
+      ],
+      "confirmation": [
+        0.169921875,
+        0.140625,
+        0.19921875
+      ],
+      "bore_iou": [
+        0.03107348214500562,
+        0.012457073069286246,
+        0.05214760777714069
+      ]
+    }
+  },
+  "Trained, all-patch learned head": {
+    "correct": {
+      "test": 467,
+      "confirmation": 490
+    },
+    "reconstruction_iou": 0.7556424794954986,
+    "reconstruction_topology": 121,
+    "trained_localized_minus_method": {
+      "test": [
+        0.060546875,
+        0.0390625,
+        0.08203125
+      ],
+      "confirmation": [
+        0.037109375,
+        0.021484375,
+        0.0546875
+      ],
+      "bore_iou": [
+        0.0017094354079892691,
+        -0.010723774793804625,
+        0.014905258803022799
+      ]
+    },
+    "trained_minus_untrained_same_head": {
+      "test": [
+        -0.033203125,
+        -0.056640625,
+        -0.0078125
+      ],
+      "confirmation": [
+        -0.0234375,
+        -0.04296875,
+        -0.00390625
+      ],
+      "bore_iou": [
+        0.001379381126221952,
+        -0.012718048886357141,
+        0.014626745384994377
+      ]
+    }
+  },
+  "Untrained seed 99, all-patch learned head": {
+    "correct": {
+      "test": 484,
+      "confirmation": 502
+    },
+    "reconstruction_iou": 0.7542630983692766,
+    "reconstruction_topology": 121,
+    "trained_localized_minus_method": {
+      "test": [
+        0.02734375,
+        0.0078125,
+        0.046875
+      ],
+      "confirmation": [
+        0.013671875,
+        0.0,
+        0.02734375
+      ],
+      "bore_iou": [
+        0.0030888165342112207,
+        -0.00894830687915956,
+        0.015047720389991848
+      ]
+    }
+  },
+  "Underside enclosure rule, RGB only": {
+    "correct": {
+      "test": 510,
+      "confirmation": 511
+    },
+    "reconstruction_iou": 0.7594239417023317,
+    "reconstruction_topology": 127,
+    "trained_localized_minus_method": {
+      "test": [
+        -0.0234375,
+        -0.037109375,
+        -0.009765625
+      ],
+      "confirmation": [
+        -0.00390625,
+        -0.009765625,
+        0.0
+      ],
+      "bore_iou": [
+        -0.002072026798843876,
+        -0.005507817958287865,
+        0.0
+      ]
+    }
+  }
+}

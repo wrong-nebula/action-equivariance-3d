@@ -1,0 +1,78 @@
+{
+  "seed": 91023117,
+  "groups": 512,
+  "model": "extended",
+  "conditions": {
+    "reference": {
+      "ridge": {
+        "win_rate": 0.912109375,
+        "standalone_accuracy": 0.755859375,
+        "threshold": 0.49512762161489166,
+        "alpha": 0.1,
+        "correct_images": 774,
+        "pair_win_credits": 467.0
+      },
+      "pair": {
+        "win_rate": 0.91796875,
+        "standalone_accuracy": 0.5,
+        "threshold": -15.944136296573042,
+        "alpha": 0.1,
+        "correct_images": 512,
+        "pair_win_credits": 470.0
+      },
+      "delta": {
+        "win_rate": {
+          "estimate": 0.005859375,
+          "ci95": [
+            -0.017578125,
+            0.029296875
+          ]
+        },
+        "standalone_accuracy": {
+          "estimate": -0.255859375,
+          "ci95": [
+            -0.2783203125,
+            -0.2333984375
+          ]
+        }
+      },
+      "identical_rgb_pairs": 0
+    },
+    "camera_finish": {
+      "ridge": {
+        "win_rate": 0.724609375,
+        "standalone_accuracy": 0.5,
+        "threshold": 0.49512762161489166,
+        "alpha": 0.1,
+        "correct_images": 512,
+        "pair_win_credits": 371.0
+      },
+      "pair": {
+        "win_rate": 0.69140625,
+        "standalone_accuracy": 0.5,
+        "threshold": -15.944136296573042,
+        "alpha": 0.1,
+        "correct_images": 512,
+        "pair_win_credits": 354.0
+      },
+      "delta": {
+        "win_rate": {
+          "estimate": -0.033203125,
+          "ci95": [
+            -0.062548828125,
+            -0.001953125
+          ]
+        },
+        "standalone_accuracy": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "identical_rgb_pairs": 0
+    }
+  },
+  "checkpoint_sha256": "43192233d70705808bb838bd84346491d7ab835ec3ea8457b377bd76fd4f6ab4"
+}

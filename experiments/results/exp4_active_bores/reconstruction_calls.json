@@ -1,0 +1,6018 @@
+[
+  {
+    "group": 0,
+    "state": [
+      -0.6655211271372833,
+      0.27787670792114094,
+      0.3254449789357091,
+      0.3811077971217488
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 0,
+    "state": [
+      -0.6655211271372833,
+      0.27787670792114094,
+      0.3254449789357091,
+      0.8161843736315103
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 1,
+    "state": [
+      -0.29662015210013665,
+      0.39140099624702007,
+      0.29574634211662404,
+      0.3003968313877376
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 1,
+    "state": [
+      -0.29662015210013665,
+      0.39140099624702007,
+      0.29574634211662404,
+      0.7123590213510365
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 2,
+    "state": [
+      0.2732199142133928,
+      -0.4212208250285461,
+      0.34114356193928674,
+      0.4394055151223064
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 2,
+    "state": [
+      0.2732199142133928,
+      -0.4212208250285461,
+      0.34114356193928674,
+      0.724588242838871
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 3,
+    "state": [
+      0.2239620794323292,
+      -0.4107284604361331,
+      0.3347585903660911,
+      0.38468640416142
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 3,
+    "state": [
+      0.2239620794323292,
+      -0.4107284604361331,
+      0.3347585903660911,
+      0.8529074145457793
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 4,
+    "state": [
+      -0.41111022621965126,
+      0.410598339035745,
+      0.3056359838492195,
+      0.3093648434023616
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 4,
+    "state": [
+      -0.41111022621965126,
+      0.410598339035745,
+      0.3056359838492195,
+      0.7105016231731457
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 5,
+    "state": [
+      -0.5820587077329626,
+      0.37915473966189167,
+      0.356898746726099,
+      0.4033467788149592
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 0,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 5,
+    "state": [
+      -0.5820587077329626,
+      0.37915473966189167,
+      0.356898746726099,
+      0.7628282280751751
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 0,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 6,
+    "state": [
+      -0.4995830219909901,
+      0.405014733274773,
+      0.25822514328433405,
+      0.26927156511432715
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 6,
+    "state": [
+      -0.4995830219909901,
+      0.405014733274773,
+      0.25822514328433405,
+      0.7841648149528947
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 7,
+    "state": [
+      0.38453014108417666,
+      0.09381772369262076,
+      0.3429103919263615,
+      0.4312186135216567
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 7,
+    "state": [
+      0.38453014108417666,
+      0.09381772369262076,
+      0.3429103919263615,
+      0.8542885740544787
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 8,
+    "state": [
+      0.47636505540512186,
+      0.21749843082654566,
+      0.2683891374724339,
+      0.2639456432843924
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 8,
+    "state": [
+      0.47636505540512186,
+      0.21749843082654566,
+      0.2683891374724339,
+      0.7664854094272352
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 9,
+    "state": [
+      -0.02088727490082798,
+      -0.4060217192636932,
+      0.35674740296400925,
+      0.35173700899256294
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 9,
+    "state": [
+      -0.02088727490082798,
+      -0.4060217192636932,
+      0.35674740296400925,
+      0.706035614054777
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 10,
+    "state": [
+      -0.3987026201195075,
+      0.2560069322815889,
+      0.3441674917717977,
+      0.4392722733253395
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 10,
+    "state": [
+      -0.3987026201195075,
+      0.2560069322815889,
+      0.3441674917717977,
+      0.7140436482861731
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 11,
+    "state": [
+      -0.4914303268594166,
+      -0.42882579802249693,
+      0.29288891877452106,
+      0.38056923563194284
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 11,
+    "state": [
+      -0.4914303268594166,
+      -0.42882579802249693,
+      0.29288891877452106,
+      0.7488887651086994
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 12,
+    "state": [
+      0.012662489961691947,
+      0.34848543527048864,
+      0.345743844548946,
+      0.43285651521860663
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 12,
+    "state": [
+      0.012662489961691947,
+      0.34848543527048864,
+      0.345743844548946,
+      0.7816557332730205
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 13,
+    "state": [
+      -0.128168941322872,
+      0.0029539530678831193,
+      0.3348635633454624,
+      0.406241853748253
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 13,
+    "state": [
+      -0.128168941322872,
+      0.0029539530678831193,
+      0.3348635633454624,
+      0.7982176551614161
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 14,
+    "state": [
+      -0.055722638368663445,
+      0.42282825685942504,
+      0.2858711609222291,
+      0.31628137507154064
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 14,
+    "state": [
+      -0.055722638368663445,
+      0.42282825685942504,
+      0.2858711609222291,
+      0.7286396620057128
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 15,
+    "state": [
+      0.2463902047949703,
+      0.33166658896200635,
+      0.314320884158704,
+      0.35689440954415896
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 15,
+    "state": [
+      0.2463902047949703,
+      0.33166658896200635,
+      0.314320884158704,
+      0.7091932264675894
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 16,
+    "state": [
+      0.5772403615819683,
+      0.2549851738289399,
+      0.31398163742253954,
+      0.41091143631730287
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 16,
+    "state": [
+      0.5772403615819683,
+      0.2549851738289399,
+      0.31398163742253954,
+      0.7400984746561419
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 17,
+    "state": [
+      0.3427300786500868,
+      -0.3615967844870335,
+      0.35723324373296417,
+      0.3447405429559088
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 17,
+    "state": [
+      0.3427300786500868,
+      -0.3615967844870335,
+      0.35723324373296417,
+      0.7139097599481499
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 18,
+    "state": [
+      -0.5934264925081417,
+      0.014938381261087099,
+      0.3495541265554662,
+      0.46291065585825886
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 18,
+    "state": [
+      -0.5934264925081417,
+      0.014938381261087099,
+      0.3495541265554662,
+      0.8153640484757106
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 19,
+    "state": [
+      0.5013377691116073,
+      -0.23469204824463608,
+      0.266345511827938,
+      0.32941841695330626
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 19,
+    "state": [
+      0.5013377691116073,
+      -0.23469204824463608,
+      0.266345511827938,
+      0.7752443225869986
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 20,
+    "state": [
+      0.39081653722415066,
+      -0.33309851794628403,
+      0.25307110331410343,
+      0.25589867985276415
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 20,
+    "state": [
+      0.39081653722415066,
+      -0.33309851794628403,
+      0.25307110331410343,
+      0.7935052323771992
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 21,
+    "state": [
+      0.2548215473378259,
+      0.07017663496860368,
+      0.2923184715535168,
+      0.32746080029501407
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 21,
+    "state": [
+      0.2548215473378259,
+      0.07017663496860368,
+      0.2923184715535168,
+      0.7664920321503691
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 22,
+    "state": [
+      0.4783702586858083,
+      -0.2842203520108817,
+      0.29442422046380545,
+      0.38207662333893955
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 22,
+    "state": [
+      0.4783702586858083,
+      -0.2842203520108817,
+      0.29442422046380545,
+      0.7309676457605723
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 23,
+    "state": [
+      0.45196543679962475,
+      -0.04065272578172241,
+      0.2954663519969005,
+      0.26925233096905266
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 23,
+    "state": [
+      0.45196543679962475,
+      -0.04065272578172241,
+      0.2954663519969005,
+      0.7942381917140158
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 24,
+    "state": [
+      0.3589993092080094,
+      0.011656457965500269,
+      0.2701798615259412,
+      0.26642283180566634
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 24,
+    "state": [
+      0.3589993092080094,
+      0.011656457965500269,
+      0.2701798615259412,
+      0.7621652996490796
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 25,
+    "state": [
+      -0.040023802300244465,
+      0.3518855027763086,
+      0.31575054253265167,
+      0.28726710607894523
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 25,
+    "state": [
+      -0.040023802300244465,
+      0.3518855027763086,
+      0.31575054253265167,
+      0.810729861929534
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 26,
+    "state": [
+      -0.1577987731650381,
+      0.17852790595984583,
+      0.2825178781126382,
+      0.26570844987881437
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 26,
+    "state": [
+      -0.1577987731650381,
+      0.17852790595984583,
+      0.2825178781126382,
+      0.7534563807382466
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 27,
+    "state": [
+      -0.38479623551867304,
+      0.023517667335891338,
+      0.3021077535705741,
+      0.29050325214225264
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 27,
+    "state": [
+      -0.38479623551867304,
+      0.023517667335891338,
+      0.3021077535705741,
+      0.7605797132259049
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 28,
+    "state": [
+      0.5718514666188805,
+      -0.2975749847244099,
+      0.2517847402620284,
+      0.2456506149139343
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 28,
+    "state": [
+      0.5718514666188805,
+      -0.2975749847244099,
+      0.2517847402620284,
+      0.7690618508173155
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 29,
+    "state": [
+      0.41066113208096766,
+      0.21724509172470413,
+      0.3344747246178478,
+      0.3726039555363354
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 29,
+    "state": [
+      0.41066113208096766,
+      0.21724509172470413,
+      0.3344747246178478,
+      0.8042645976776388
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 30,
+    "state": [
+      -0.6048235579425745,
+      -0.3867961941053397,
+      0.32590477840301724,
+      0.32737116984894327
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 30,
+    "state": [
+      -0.6048235579425745,
+      -0.3867961941053397,
+      0.32590477840301724,
+      0.8150829063426641
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 31,
+    "state": [
+      -0.07917975266223304,
+      -0.3980094617402521,
+      0.26884806609269024,
+      0.3358586705328072
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 31,
+    "state": [
+      -0.07917975266223304,
+      -0.3980094617402521,
+      0.26884806609269024,
+      0.8452307845435834
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 32,
+    "state": [
+      -0.2877185302957394,
+      -0.34336083902917885,
+      0.28509870938070137,
+      0.37792498911538924
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 32,
+    "state": [
+      -0.2877185302957394,
+      -0.34336083902917885,
+      0.28509870938070137,
+      0.7633279804415971
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 33,
+    "state": [
+      0.3227560437284398,
+      0.2165309052584651,
+      0.24412511750193155,
+      0.24499590608409721
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 33,
+    "state": [
+      0.3227560437284398,
+      0.2165309052584651,
+      0.24412511750193155,
+      0.7983197688677411
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 34,
+    "state": [
+      0.6115738777087067,
+      -0.12323850957216362,
+      0.2855490424402898,
+      0.2596520199847086
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 34,
+    "state": [
+      0.6115738777087067,
+      -0.12323850957216362,
+      0.2855490424402898,
+      0.7307959931548507
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 35,
+    "state": [
+      -0.6377384402736987,
+      -0.2613273492354051,
+      0.35593556503511586,
+      0.3480046744240603
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 35,
+    "state": [
+      -0.6377384402736987,
+      -0.2613273492354051,
+      0.35593556503511586,
+      0.7260157078734653
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 36,
+    "state": [
+      -0.5085012077906225,
+      -0.2106391201433821,
+      0.3429759253015627,
+      0.29425033868949957
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 36,
+    "state": [
+      -0.5085012077906225,
+      -0.2106391201433821,
+      0.3429759253015627,
+      0.7308262135593322
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 37,
+    "state": [
+      0.30678195901732236,
+      -0.20592533475846708,
+      0.3149837791114395,
+      0.3134308886284518
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 37,
+    "state": [
+      0.30678195901732236,
+      -0.20592533475846708,
+      0.3149837791114395,
+      0.7785126376234686
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 38,
+    "state": [
+      -0.40277435143152657,
+      0.419681714811038,
+      0.31639912833967576,
+      0.3077390899136214
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 38,
+    "state": [
+      -0.40277435143152657,
+      0.419681714811038,
+      0.31639912833967576,
+      0.8323048098788537
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 39,
+    "state": [
+      -0.20303227480627434,
+      -0.421535569708042,
+      0.3438786283889746,
+      0.45698136536856965
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 39,
+    "state": [
+      -0.20303227480627434,
+      -0.421535569708042,
+      0.3438786283889746,
+      0.775619185456179
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 40,
+    "state": [
+      0.519095880633023,
+      0.24455115035643407,
+      0.26047238988744553,
+      0.22528674852464636
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 40,
+    "state": [
+      0.519095880633023,
+      0.24455115035643407,
+      0.26047238988744553,
+      0.7739743549356225
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 41,
+    "state": [
+      -0.6516721002391692,
+      -0.21272713000978954,
+      0.24579875568002252,
+      0.2296988077719298
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 41,
+    "state": [
+      -0.6516721002391692,
+      -0.21272713000978954,
+      0.24579875568002252,
+      0.7380605065376173
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 3,
+      "task_random": 3
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 42,
+    "state": [
+      -0.43221374278935,
+      -0.16653803570025105,
+      0.25483117228922275,
+      0.249757931653497
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 42,
+    "state": [
+      -0.43221374278935,
+      -0.16653803570025105,
+      0.25483117228922275,
+      0.7000285092280237
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 43,
+    "state": [
+      0.4197438917717852,
+      -0.3382613086487669,
+      0.30357093273083663,
+      0.3430058257144402
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 43,
+    "state": [
+      0.4197438917717852,
+      -0.3382613086487669,
+      0.30357093273083663,
+      0.7227215581850434
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 44,
+    "state": [
+      0.683116614796792,
+      0.25373452302841415,
+      0.2769198475554113,
+      0.26574767306957914
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 44,
+    "state": [
+      0.683116614796792,
+      0.25373452302841415,
+      0.2769198475554113,
+      0.7882202949527719
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 45,
+    "state": [
+      0.27872188635980016,
+      -0.34994628111635273,
+      0.2931032509062222,
+      0.35209065145031515
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 45,
+    "state": [
+      0.27872188635980016,
+      -0.34994628111635273,
+      0.2931032509062222,
+      0.7016076971624788
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 46,
+    "state": [
+      0.6827783672181684,
+      -0.023431847103979008,
+      0.2500744757106593,
+      0.32015100664890883
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 46,
+    "state": [
+      0.6827783672181684,
+      -0.023431847103979008,
+      0.2500744757106593,
+      0.7253959232928976
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 47,
+    "state": [
+      0.30760205439760857,
+      0.1223142162193247,
+      0.3398015316688544,
+      0.40035683986983145
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 47,
+    "state": [
+      0.30760205439760857,
+      0.1223142162193247,
+      0.3398015316688544,
+      0.7213391551621879
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 48,
+    "state": [
+      -0.06033162077753282,
+      -0.09199985761809377,
+      0.2558255857692758,
+      0.33889745256219594
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 48,
+    "state": [
+      -0.06033162077753282,
+      -0.09199985761809377,
+      0.2558255857692758,
+      0.780861038497446
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 49,
+    "state": [
+      0.5967166902953018,
+      0.1825632453236583,
+      0.24146719335540845,
+      0.2909192198537749
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 49,
+    "state": [
+      0.5967166902953018,
+      0.1825632453236583,
+      0.24146719335540845,
+      0.722654666621138
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 50,
+    "state": [
+      -0.35262059932361345,
+      -0.059818619078222036,
+      0.3123322313538145,
+      0.4128570408615238
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 50,
+    "state": [
+      -0.35262059932361345,
+      -0.059818619078222036,
+      0.3123322313538145,
+      0.8330714383273353
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 51,
+    "state": [
+      0.2775180195848854,
+      -0.2634028510123295,
+      0.3506666515634864,
+      0.34663377503393045
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 51,
+    "state": [
+      0.2775180195848854,
+      -0.2634028510123295,
+      0.3506666515634864,
+      0.723332684778458
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": false
+    }
+  },
+  {
+    "group": 52,
+    "state": [
+      -0.5839930227027308,
+      0.09710365160381484,
+      0.32786021676160204,
+      0.4139640364480069
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 52,
+    "state": [
+      -0.5839930227027308,
+      0.09710365160381484,
+      0.32786021676160204,
+      0.7633379582829214
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 53,
+    "state": [
+      -0.1145499451130272,
+      -0.39314957363303277,
+      0.2430509179399248,
+      0.25626422423740625
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 53,
+    "state": [
+      -0.1145499451130272,
+      -0.39314957363303277,
+      0.2430509179399248,
+      0.808235620874516
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 54,
+    "state": [
+      0.02096906579365547,
+      0.02954347526057278,
+      0.3385544766224252,
+      0.34874583923609737
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 54,
+    "state": [
+      0.02096906579365547,
+      0.02954347526057278,
+      0.3385544766224252,
+      0.7126754287954011
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 55,
+    "state": [
+      -0.0946531683085119,
+      0.248955012567051,
+      0.3279592861618216,
+      0.31565995467081676
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 55,
+    "state": [
+      -0.0946531683085119,
+      0.248955012567051,
+      0.3279592861618216,
+      0.8516178520367981
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 3,
+      "task_trained": 1,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 56,
+    "state": [
+      -0.6320680256456275,
+      -0.018400367238986994,
+      0.2791471078508317,
+      0.29126701365987523
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 56,
+    "state": [
+      -0.6320680256456275,
+      -0.018400367238986994,
+      0.2791471078508317,
+      0.7861400324706398
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 57,
+    "state": [
+      -0.21295697156510632,
+      -0.07737168311490225,
+      0.24455140861570082,
+      0.20789017499425388
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 57,
+    "state": [
+      -0.21295697156510632,
+      -0.07737168311490225,
+      0.24455140861570082,
+      0.7159194207080479
+    ],
+    "choices": {
+      "trained": 2,
+      "random": 2,
+      "fixed": 0,
+      "uniform": 0,
+      "task_trained": 2,
+      "task_random": 2
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 58,
+    "state": [
+      0.1304107385277281,
+      -0.18142583119457173,
+      0.2973192249376086,
+      0.3543372614602227
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 58,
+    "state": [
+      0.1304107385277281,
+      -0.18142583119457173,
+      0.2973192249376086,
+      0.7367599288001967
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 59,
+    "state": [
+      0.24236444518032238,
+      -0.16154010617072084,
+      0.3249662461569508,
+      0.32968322685615564
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 59,
+    "state": [
+      0.24236444518032238,
+      -0.16154010617072084,
+      0.3249662461569508,
+      0.7306448915066891
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 3,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": false
+      },
+      "task_trained": {
+        "trained": false,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 60,
+    "state": [
+      -0.13553430276582767,
+      0.2650258766164897,
+      0.29051861764084,
+      0.38715042591900306
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 60,
+    "state": [
+      -0.13553430276582767,
+      0.2650258766164897,
+      0.29051861764084,
+      0.777775058116133
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 0,
+      "task_random": 0
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": true
+      },
+      "random": {
+        "trained": false,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": true
+      },
+      "uniform": {
+        "trained": true,
+        "random": true
+      },
+      "task_trained": {
+        "trained": false,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": false
+    }
+  },
+  {
+    "group": 61,
+    "state": [
+      0.4291008018869397,
+      0.09919503817944667,
+      0.3574353883039088,
+      0.4615193321161213
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 61,
+    "state": [
+      0.4291008018869397,
+      0.09919503817944667,
+      0.3574353883039088,
+      0.8217318601592942
+    ],
+    "choices": {
+      "trained": 0,
+      "random": 0,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 0,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": true,
+        "random": true
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 62,
+    "state": [
+      0.5876254835504272,
+      -0.20801112210995354,
+      0.3480807670707525,
+      0.30893222461759134
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": true
+      },
+      "random": {
+        "trained": true,
+        "random": true
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": true
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": true,
+        "random": true
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 62,
+    "state": [
+      0.5876254835504272,
+      -0.20801112210995354,
+      0.3480807670707525,
+      0.8073109708863478
+    ],
+    "choices": {
+      "trained": 1,
+      "random": 1,
+      "fixed": 0,
+      "uniform": 2,
+      "task_trained": 1,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": true,
+        "random": false
+      },
+      "random": {
+        "trained": true,
+        "random": false
+      },
+      "fixed": {
+        "trained": true,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": false
+      },
+      "task_random": {
+        "trained": true,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": false,
+      "random": true
+    }
+  },
+  {
+    "group": 63,
+    "state": [
+      -0.5890212749147664,
+      0.27433148230928883,
+      0.3205996932609143,
+      0.38681836363518923
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  },
+  {
+    "group": 63,
+    "state": [
+      -0.5890212749147664,
+      0.27433148230928883,
+      0.3205996932609143,
+      0.787178812786836
+    ],
+    "choices": {
+      "trained": 3,
+      "random": 3,
+      "fixed": 0,
+      "uniform": 1,
+      "task_trained": 2,
+      "task_random": 1
+    },
+    "calls": {
+      "trained": {
+        "trained": false,
+        "random": false
+      },
+      "random": {
+        "trained": false,
+        "random": false
+      },
+      "fixed": {
+        "trained": false,
+        "random": false
+      },
+      "uniform": {
+        "trained": false,
+        "random": false
+      },
+      "task_trained": {
+        "trained": true,
+        "random": true
+      },
+      "task_random": {
+        "trained": false,
+        "random": false
+      }
+    },
+    "first_only": {
+      "trained": true,
+      "random": true
+    }
+  }
+]

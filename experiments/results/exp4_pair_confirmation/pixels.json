@@ -1,0 +1,77 @@
+{
+  "seed": 91023117,
+  "groups": 512,
+  "model": "pixels",
+  "conditions": {
+    "reference": {
+      "ridge": {
+        "win_rate": 0.939453125,
+        "standalone_accuracy": 0.875,
+        "threshold": 0.5007096474708452,
+        "alpha": 0.1,
+        "correct_images": 896,
+        "pair_win_credits": 481.0
+      },
+      "pair": {
+        "win_rate": 0.923828125,
+        "standalone_accuracy": 0.556640625,
+        "threshold": 7.0563931287717105,
+        "alpha": 0.1,
+        "correct_images": 570,
+        "pair_win_credits": 473.0
+      },
+      "delta": {
+        "win_rate": {
+          "estimate": -0.015625,
+          "ci95": [
+            -0.037109375,
+            0.0059082031249997335
+          ]
+        },
+        "standalone_accuracy": {
+          "estimate": -0.318359375,
+          "ci95": [
+            -0.33984375,
+            -0.296875
+          ]
+        }
+      },
+      "identical_rgb_pairs": 0
+    },
+    "camera_finish": {
+      "ridge": {
+        "win_rate": 0.318359375,
+        "standalone_accuracy": 0.5107421875,
+        "threshold": 0.5007096474708452,
+        "alpha": 0.1,
+        "correct_images": 523,
+        "pair_win_credits": 163.0
+      },
+      "pair": {
+        "win_rate": 0.48828125,
+        "standalone_accuracy": 0.5,
+        "threshold": 7.0563931287717105,
+        "alpha": 0.1,
+        "correct_images": 512,
+        "pair_win_credits": 250.0
+      },
+      "delta": {
+        "win_rate": {
+          "estimate": 0.169921875,
+          "ci95": [
+            0.121044921875,
+            0.21875
+          ]
+        },
+        "standalone_accuracy": {
+          "estimate": -0.0107421875,
+          "ci95": [
+            -0.017578125,
+            -0.0048828125
+          ]
+        }
+      },
+      "identical_rgb_pairs": 0
+    }
+  }
+}

@@ -1,0 +1,3458 @@
+[
+  {
+    "state": [
+      -0.13200857486042725,
+      0.30020567501006706,
+      0.3269766731100518,
+      0.2919155114021188
+    ],
+    "group": 0,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48387283086776733,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45553287863731384,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.502371609210968,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4819377362728119,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.13200857486042725,
+      0.30020567501006706,
+      0.3269766731100518,
+      0.8232000194289115
+    ],
+    "group": 0,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5025002956390381,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46707218885421753,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.49073705077171326,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4701683521270752,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.07886808073882356,
+      -0.3643993545086204,
+      0.33326594298731965,
+      0.3345071296321395
+    ],
+    "group": 1,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.3969646096229553,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.38475343585014343,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.36053210496902466,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3676435351371765,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.07886808073882356,
+      -0.3643993545086204,
+      0.33326594298731965,
+      0.7580348302326553
+    ],
+    "group": 1,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5455523133277893,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5613913536071777,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5313088893890381,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5638355612754822,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.18074009651081502,
+      0.15797103193741305,
+      0.3426622497506836,
+      0.27539086744006647
+    ],
+    "group": 2,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4577282667160034,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.48453593254089355,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.38197511434555054,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.36189571022987366,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.18074009651081502,
+      0.15797103193741305,
+      0.3426622497506836,
+      0.849031749997227
+    ],
+    "group": 2,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.480082631111145,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4934265911579132,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.39721667766571045,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.37637457251548767,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6931222138753311,
+      -0.22653531987756909,
+      0.3048525499530296,
+      0.2871182573457076
+    ],
+    "group": 3,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4964486360549927,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47560399770736694,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4780975878238678,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.46530577540397644,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6931222138753311,
+      -0.22653531987756909,
+      0.3048525499530296,
+      0.7227078308253828
+    ],
+    "group": 3,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5173291563987732,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4920228123664856,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4797361493110657,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.46696144342422485,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.2574223458645732,
+      0.032464622761511255,
+      0.34146494359009233,
+      0.30837498131185787
+    ],
+    "group": 4,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5727740526199341,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5807558298110962,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4809398055076599,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4685154855251312,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.2574223458645732,
+      0.032464622761511255,
+      0.34146494359009233,
+      0.835972444691641
+    ],
+    "group": 4,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5676655769348145,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5571663975715637,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4512978494167328,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.42802104353904724,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.30341263112254185,
+      -0.2697264342224417,
+      0.3062456244586754,
+      0.4476128502910789
+    ],
+    "group": 5,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4021766781806946,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.3987494707107544,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4289630055427551,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.39546266198158264,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.30341263112254185,
+      -0.2697264342224417,
+      0.3062456244586754,
+      0.7082290151636376
+    ],
+    "group": 5,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4020790457725525,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.3986769914627075,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.42962926626205444,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.39608892798423767,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.5603124961190106,
+      0.05594497439261703,
+      0.3394218776808206,
+      0.41549559196905506
+    ],
+    "group": 6,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5026315450668335,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47581353783607483,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.48226869106292725,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.45434191823005676,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.5603124961190106,
+      0.05594497439261703,
+      0.3394218776808206,
+      0.825098000871521
+    ],
+    "group": 6,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5075179934501648,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4809117019176483,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.48530668020248413,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.45731642842292786,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.18596205558878662,
+      -0.024022799995907434,
+      0.33392056066564096,
+      0.29474282278574226
+    ],
+    "group": 7,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4916214942932129,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4512910544872284,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4918872117996216,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4575372338294983,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.18596205558878662,
+      -0.024022799995907434,
+      0.33392056066564096,
+      0.7302321423262564
+    ],
+    "group": 7,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47425755858421326,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.44247281551361084,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.49195578694343567,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.47521111369132996,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.3625372267988658,
+      0.31430600504672973,
+      0.32148137502565993,
+      0.36762048611896425
+    ],
+    "group": 8,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.49644961953163147,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.48889440298080444,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4338817596435547,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.42115291953086853,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.3625372267988658,
+      0.31430600504672973,
+      0.32148137502565993,
+      0.826185553768677
+    ],
+    "group": 8,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.617220401763916,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6166684031486511,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5467475652694702,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5203059315681458,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.3743726035098108,
+      0.04783512455099148,
+      0.3254492269987446,
+      0.32266939580074744
+    ],
+    "group": 9,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.39237862825393677,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.3791225254535675,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.40849003195762634,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.37407374382019043,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.3743726035098108,
+      0.04783512455099148,
+      0.3254492269987446,
+      0.8326057182093232
+    ],
+    "group": 9,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46904146671295166,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.43849509954452515,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4827539920806885,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4509490728378296,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.1114266075588379,
+      -0.32409559366824126,
+      0.31127179476568706,
+      0.3365208886617691
+    ],
+    "group": 10,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.45277372002601624,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45542052388191223,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.40003061294555664,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.379575252532959,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.1114266075588379,
+      -0.32409559366824126,
+      0.31127179476568706,
+      0.7115123577407356
+    ],
+    "group": 10,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5995424389839172,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6224011182785034,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4241618514060974,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.42578595876693726,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.6414776372895781,
+      -0.34238604778547665,
+      0.30022960480830047,
+      0.38045053466295214
+    ],
+    "group": 11,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.548291802406311,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5231951475143433,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.41232654452323914,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3837665319442749,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.6414776372895781,
+      -0.34238604778547665,
+      0.30022960480830047,
+      0.7935472000302248
+    ],
+    "group": 11,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5506150722503662,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5316615104675293,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.41665729880332947,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.38862890005111694,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6784342037120642,
+      -0.16087073471999702,
+      0.30434319901928614,
+      0.3359806519117815
+    ],
+    "group": 12,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4271421730518341,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.42907729744911194,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5857403874397278,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5659098625183105,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6784342037120642,
+      -0.16087073471999702,
+      0.30434319901928614,
+      0.7415101605357962
+    ],
+    "group": 12,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6384076476097107,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6292178630828857,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.6325171589851379,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.09680743279027498,
+      -0.10332411802534168,
+      0.3509661969361924,
+      0.4064226835808369
+    ],
+    "group": 13,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6160603761672974,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.576833963394165,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4786732792854309,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4562458395957947,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.09680743279027498,
+      -0.10332411802534168,
+      0.3509661969361924,
+      0.7136136716602363
+    ],
+    "group": 13,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6290692090988159,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5888186693191528,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4804409444332123,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.459272563457489,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.07122233011769774,
+      -0.3769425717227905,
+      0.3275176590268558,
+      0.37769841186215763
+    ],
+    "group": 14,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5969586372375488,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5620452761650085,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5256201028823853,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5045174360275269,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.07122233011769774,
+      -0.3769425717227905,
+      0.3275176590268558,
+      0.8378436609874624
+    ],
+    "group": 14,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5952849388122559,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.559959352016449,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5221161842346191,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5024490356445312,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.511743071013355,
+      0.027323652070355618,
+      0.3425034294602155,
+      0.40371878891338214
+    ],
+    "group": 15,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5759283304214478,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5701720714569092,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5754069685935974,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5552283525466919,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.511743071013355,
+      0.027323652070355618,
+      0.3425034294602155,
+      0.7022126318374222
+    ],
+    "group": 15,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6203566789627075,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6099562048912048,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5410616397857666,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.541303813457489,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.19139242384568544,
+      -0.11963173985562253,
+      0.3133284262820725,
+      0.3945174514845394
+    ],
+    "group": 16,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47270652651786804,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45216646790504456,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4832235276699066,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.45844075083732605,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.19139242384568544,
+      -0.11963173985562253,
+      0.3133284262820725,
+      0.7944061229967827
+    ],
+    "group": 16,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47469913959503174,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45393604040145874,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4830586910247803,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4571872353553772,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.17806903724688433,
+      -0.04817148875299924,
+      0.31651143170735324,
+      0.2626291181940818
+    ],
+    "group": 17,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.3651773929595947,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.34135758876800537,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.47158050537109375,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4452470541000366,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.17806903724688433,
+      -0.04817148875299924,
+      0.31651143170735324,
+      0.8527524308003174
+    ],
+    "group": 17,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.490269273519516,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47866296768188477,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.47537603974342346,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.47603705525398254,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6347558501587701,
+      0.23283177488647286,
+      0.30896397315267,
+      0.4293048644855399
+    ],
+    "group": 18,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5471360683441162,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.516833484172821,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4775128960609436,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4551960825920105,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6347558501587701,
+      0.23283177488647286,
+      0.30896397315267,
+      0.7105360500926372
+    ],
+    "group": 18,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5365899801254272,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.507425844669342,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.47638270258903503,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4531533420085907,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.2625495162587845,
+      -0.34193050348746223,
+      0.3293136997275172,
+      0.31148771442464573
+    ],
+    "group": 19,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46245741844177246,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45697247982025146,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4464959502220154,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4128878712654114,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.2625495162587845,
+      -0.34193050348746223,
+      0.3293136997275172,
+      0.8270740910544304
+    ],
+    "group": 19,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46800586581230164,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45919862389564514,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4533438980579376,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.41979020833969116,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4769992160700612,
+      0.3895419160093464,
+      0.3409538337610804,
+      0.34558456068830645
+    ],
+    "group": 20,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.41478249430656433,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4003114700317383,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.3969831168651581,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.37364980578422546,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4769992160700612,
+      0.3895419160093464,
+      0.3409538337610804,
+      0.717662926141248
+    ],
+    "group": 20,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48058953881263733,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4551422595977783,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4510864019393921,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.42033734917640686,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.6509322785179452,
+      -0.1235404391740344,
+      0.2966133844830424,
+      0.4083633844945705
+    ],
+    "group": 21,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6269364953041077,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6067407131195068,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.6025607585906982,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.6509322785179452,
+      -0.1235404391740344,
+      0.2966133844830424,
+      0.8305852586595754
+    ],
+    "group": 21,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6070366501808167,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.607685923576355,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.15917140733296042,
+      -0.15787796535129509,
+      0.34447406814709003,
+      0.44963137363174266
+    ],
+    "group": 22,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.501956045627594,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4842417240142822,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.42187854647636414,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.39378154277801514,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.15917140733296042,
+      -0.15787796535129509,
+      0.34447406814709003,
+      0.7850075772768881
+    ],
+    "group": 22,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48442578315734863,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4655629098415375,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4167391061782837,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3915305435657501,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.056518218895412684,
+      0.33245641029190637,
+      0.3482398639830127,
+      0.36199643398984144
+    ],
+    "group": 23,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5231564044952393,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4956977069377899,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4250319302082062,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3927878439426422,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.056518218895412684,
+      0.33245641029190637,
+      0.3482398639830127,
+      0.7868169068208591
+    ],
+    "group": 23,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5138954520225525,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4784824550151825,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4303849935531616,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.39981961250305176,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.13771912656656612,
+      0.10116625352860072,
+      0.31107800773046645,
+      0.26891043628323597
+    ],
+    "group": 24,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4054534435272217,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.40350544452667236,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.44826632738113403,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4277259111404419,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.13771912656656612,
+      0.10116625352860072,
+      0.31107800773046645,
+      0.811292457890221
+    ],
+    "group": 24,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6210259199142456,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6104387640953064,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5222985744476318,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5000268816947937,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5309336135616707,
+      -0.1519868393962282,
+      0.34834728128085385,
+      0.26234391645246485
+    ],
+    "group": 25,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5443710088729858,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.547264814376831,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.47777894139289856,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4735901653766632,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5309336135616707,
+      -0.1519868393962282,
+      0.34834728128085385,
+      0.7205140407684961
+    ],
+    "group": 25,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.49725770950317383,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4984622597694397,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4765198528766632,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4548974633216858,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.1605381642261101,
+      0.03884277059502074,
+      0.30637210764445444,
+      0.42713144151612703
+    ],
+    "group": 26,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48273295164108276,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.44450807571411133,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5060473680496216,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.48466402292251587,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.1605381642261101,
+      0.03884277059502074,
+      0.30637210764445444,
+      0.8185317440444643
+    ],
+    "group": 26,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5087853670120239,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47848138213157654,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5275161862373352,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5044347643852234,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.12507330662371166,
+      0.06624805416364377,
+      0.3227287549911392,
+      0.4160033950876442
+    ],
+    "group": 27,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5878973603248596,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.585984468460083,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5468296408653259,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5443506240844727,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.12507330662371166,
+      0.06624805416364377,
+      0.3227287549911392,
+      0.7720306524298117
+    ],
+    "group": 27,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5387611389160156,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5501196980476379,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4798641502857208,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.46588996052742004,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.1698544309101419,
+      0.14253942298107372,
+      0.32855471181716944,
+      0.2989967823412471
+    ],
+    "group": 28,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4237257242202759,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4004000425338745,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.37775933742523193,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.34599050879478455,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.1698544309101419,
+      0.14253942298107372,
+      0.32855471181716944,
+      0.7880312420740034
+    ],
+    "group": 28,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5157911777496338,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4838748872280121,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5140815996984185,
+      -0.3086520222821343,
+      0.3009862657809132,
+      0.25186231083576743
+    ],
+    "group": 29,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5440844297409058,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5280490517616272,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4697946310043335,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4497247636318207,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5140815996984185,
+      -0.3086520222821343,
+      0.3009862657809132,
+      0.8529359642582016
+    ],
+    "group": 29,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5087655782699585,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.49437350034713745,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.471102237701416,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.435385525226593,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.36426429573881913,
+      -0.20469293087969548,
+      0.31950744656713864,
+      0.40061089632640473
+    ],
+    "group": 30,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5240735411643982,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.483622670173645,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5908886194229126,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5661144256591797,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.36426429573881913,
+      -0.20469293087969548,
+      0.31950744656713864,
+      0.8305494304135115
+    ],
+    "group": 30,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5312471985816956,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.481314480304718,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5895193815231323,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5649070143699646,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5241714458248606,
+      -0.20571283950487104,
+      0.3328053725072626,
+      0.4264504813277735
+    ],
+    "group": 31,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5606396198272705,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5479650497436523,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5271180868148804,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5156429409980774,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5241714458248606,
+      -0.20571283950487104,
+      0.3328053725072626,
+      0.8260978055992817
+    ],
+    "group": 31,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5770206451416016,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5677685737609863,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5242595672607422,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5134472846984863,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6157214107007138,
+      -0.41313160453605313,
+      0.34925160027698277,
+      0.36995151721252595
+    ],
+    "group": 32,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.37142214179039,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.3673294186592102,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5349080562591553,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.49297332763671875,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6157214107007138,
+      -0.41313160453605313,
+      0.34925160027698277,
+      0.7035445534269422
+    ],
+    "group": 32,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5802175998687744,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5388340950012207,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.21170907178709722,
+      0.2588277297098431,
+      0.3233342808272369,
+      0.44359274610405897
+    ],
+    "group": 33,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6141810417175293,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.21170907178709722,
+      0.2588277297098431,
+      0.3233342808272369,
+      0.7237945165291582
+    ],
+    "group": 33,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5516135692596436,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6087641716003418,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5880194306373596,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.626823902130127,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.39180572411203574,
+      0.07581957225810383,
+      0.3207417351949615,
+      0.3543376036422177
+    ],
+    "group": 34,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46990907192230225,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4783761203289032,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.44129231572151184,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4168350398540497,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.39180572411203574,
+      0.07581957225810383,
+      0.3207417351949615,
+      0.824400763865987
+    ],
+    "group": 34,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47170308232307434,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46948614716529846,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4633318781852722,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4378125071525574,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.6868171965343489,
+      -0.17648165696833362,
+      0.3335757137701928,
+      0.4088848577928247
+    ],
+    "group": 35,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47677353024482727,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.48417505621910095,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5031826496124268,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4667271375656128,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.6868171965343489,
+      -0.17648165696833362,
+      0.3335757137701928,
+      0.7697210797192823
+    ],
+    "group": 35,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.527589738368988,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.539274275302887,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5249160528182983,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4772952198982239,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5141439564855166,
+      -0.10081159762651722,
+      0.29986549979270266,
+      0.31379547743862535
+    ],
+    "group": 36,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5090736150741577,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4675688147544861,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5001645684242249,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4685557782649994,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.5141439564855166,
+      -0.10081159762651722,
+      0.29986549979270266,
+      0.7943375506427455
+    ],
+    "group": 36,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.49006569385528564,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.45046043395996094,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5309766530990601,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4876806139945984,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.26782681331271446,
+      -0.1352159270252459,
+      0.33801162324693557,
+      0.38262897626889136
+    ],
+    "group": 37,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4645965099334717,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4398516118526459,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5087749361991882,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5053707361221313,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.26782681331271446,
+      -0.1352159270252459,
+      0.33801162324693557,
+      0.8019787057572345
+    ],
+    "group": 37,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6054278612136841,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5895400047302246,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4531048536300659,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4644913673400879,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.26526230633527914,
+      -0.19128901035312654,
+      0.32508047611966184,
+      0.41996232693973556
+    ],
+    "group": 38,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5373200178146362,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5139886140823364,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4425409436225891,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3945211172103882,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.26526230633527914,
+      -0.19128901035312654,
+      0.32508047611966184,
+      0.7612846585999095
+    ],
+    "group": 38,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5525522828102112,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5236416459083557,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.45350730419158936,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.42669981718063354,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.21571263299662,
+      -0.35148213454163724,
+      0.2992735900112272,
+      0.3382400080293905
+    ],
+    "group": 39,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5114063024520874,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47656938433647156,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5000032782554626,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4744151532649994,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.21571263299662,
+      -0.35148213454163724,
+      0.2992735900112272,
+      0.7820336323071004
+    ],
+    "group": 39,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4982873201370239,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4664357006549835,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5000330805778503,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.47441384196281433,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4594222916674541,
+      0.041560226629456666,
+      0.3329397356315723,
+      0.3481964840004003
+    ],
+    "group": 40,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.45706838369369507,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4457548260688782,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5106467008590698,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.48998919129371643,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4594222916674541,
+      0.041560226629456666,
+      0.3329397356315723,
+      0.7395986938851999
+    ],
+    "group": 40,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4737139344215393,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.465207040309906,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5070489645004272,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4781534969806671,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.319855337480249,
+      -0.06684742415412495,
+      0.34913234445585906,
+      0.329214806266546
+    ],
+    "group": 41,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48812463879585266,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46389102935791016,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.42523330450057983,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.375640869140625,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.319855337480249,
+      -0.06684742415412495,
+      0.34913234445585906,
+      0.857380648690771
+    ],
+    "group": 41,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.49477481842041016,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4549357295036316,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4365566372871399,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3768033981323242,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.29927800058958065,
+      -0.07752417559958048,
+      0.2989801129697633,
+      0.2926420895660373
+    ],
+    "group": 42,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5085246562957764,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.48503512144088745,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4476127624511719,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4266810417175293,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.29927800058958065,
+      -0.07752417559958048,
+      0.2989801129697633,
+      0.7531542301365126
+    ],
+    "group": 42,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5242845416069031,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5043127536773682,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4657229781150818,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4452696740627289,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.2146659327870461,
+      -0.11360064438218029,
+      0.34030965242220895,
+      0.29668690813675624
+    ],
+    "group": 43,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.37760382890701294,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.37222591042518616,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.3652811050415039,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3480170965194702,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.2146659327870461,
+      -0.11360064438218029,
+      0.34030965242220895,
+      0.8143265236649735
+    ],
+    "group": 43,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5356096029281616,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.498754620552063,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5078307390213013,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5007109642028809,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.1872953497926055,
+      0.38630660442468845,
+      0.31650356421513853,
+      0.387527232481767
+    ],
+    "group": 44,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.3485398590564728,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.33652347326278687,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.48405614495277405,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.45873257517814636,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.1872953497926055,
+      0.38630660442468845,
+      0.31650356421513853,
+      0.8539789391934552
+    ],
+    "group": 44,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4255453050136566,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.41365116834640503,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5176891684532166,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4960102140903473,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6003083370142773,
+      -0.12599183089227428,
+      0.3541010754671997,
+      0.32233701479522175
+    ],
+    "group": 45,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4139154553413391,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.40809309482574463,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4770366847515106,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.46874499320983887,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6003083370142773,
+      -0.12599183089227428,
+      0.3541010754671997,
+      0.8073250380393286
+    ],
+    "group": 45,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4026373028755188,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.38240623474121094,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5066339373588562,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4755944013595581,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.029446641921064207,
+      0.07610198644826381,
+      0.3072474682527952,
+      0.38324546070267773
+    ],
+    "group": 46,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5576745271682739,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5165296196937561,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4474950134754181,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4508262276649475,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.029446641921064207,
+      0.07610198644826381,
+      0.3072474682527952,
+      0.7786114072743864
+    ],
+    "group": 46,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5653433799743652,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5218865871429443,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.45082253217697144,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.45400920510292053,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.22217741057640142,
+      0.3896197836233188,
+      0.3135260923647389,
+      0.3005488556539347
+    ],
+    "group": 47,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47077661752700806,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.43732866644859314,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4509853720664978,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4232698082923889,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.22217741057640142,
+      0.3896197836233188,
+      0.3135260923647389,
+      0.8522512387090235
+    ],
+    "group": 47,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4943235516548157,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46065035462379456,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4564814865589142,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4295351803302765,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4254920812732058,
+      0.005961350838628239,
+      0.308746880804357,
+      0.3873607255275698
+    ],
+    "group": 48,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5534916520118713,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5315113663673401,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4635770320892334,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4401838779449463,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.4254920812732058,
+      0.005961350838628239,
+      0.308746880804357,
+      0.8508664476241106
+    ],
+    "group": 48,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5508431792259216,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5285851359367371,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.46442297101020813,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4405577480792999,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6231138491759766,
+      -0.14122010503024732,
+      0.3098045786879998,
+      0.31680250359864026
+    ],
+    "group": 49,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46400341391563416,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5010055899620056,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.45923566818237305,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.44982782006263733,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6231138491759766,
+      -0.14122010503024732,
+      0.3098045786879998,
+      0.7211656613421358
+    ],
+    "group": 49,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5151691436767578,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5530843138694763,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4657221734523773,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.45990586280822754,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.12619403837401028,
+      -0.18212171902211452,
+      0.2973778106382199,
+      0.2772774669414409
+    ],
+    "group": 50,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6287689208984375,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4696767330169678,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4615882933139801,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.12619403837401028,
+      -0.18212171902211452,
+      0.2973778106382199,
+      0.8103947981590612
+    ],
+    "group": 50,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4760819971561432,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4643910527229309,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.35591065617910556,
+      -0.0768756561047449,
+      0.35190023711435864,
+      0.36784838923088475
+    ],
+    "group": 51,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5131349563598633,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4699806272983551,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.48262980580329895,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.46681278944015503,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.35591065617910556,
+      -0.0768756561047449,
+      0.35190023711435864,
+      0.7929787686829836
+    ],
+    "group": 51,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5514358878135681,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5196489691734314,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.5008315443992615,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.48076871037483215,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.574589573760468,
+      -0.11363322685189721,
+      0.3134675161568805,
+      0.32821261955102266
+    ],
+    "group": 52,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6354384422302246,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.400005042552948,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.39245831966400146,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.574589573760468,
+      -0.11363322685189721,
+      0.3134675161568805,
+      0.7405693587273102
+    ],
+    "group": 52,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5662103891372681,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5553576946258545,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.40880244970321655,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4019518196582794,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.15160150566883848,
+      -0.34064409979081195,
+      0.3193164383023626,
+      0.2523466963455434
+    ],
+    "group": 53,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4205654561519623,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.438890665769577,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.46703967452049255,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4482652246952057,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.15160150566883848,
+      -0.34064409979081195,
+      0.3193164383023626,
+      0.7911270710349647
+    ],
+    "group": 53,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.44854116439819336,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4158598780632019,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.502903401851654,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4931580126285553,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.12849371072135232,
+      0.11563991132082312,
+      0.34580614326451153,
+      0.40644543045226733
+    ],
+    "group": 54,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48247331380844116,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4497684836387634,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.459800660610199,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.41664013266563416,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.12849371072135232,
+      0.11563991132082312,
+      0.34580614326451153,
+      0.7996829268463888
+    ],
+    "group": 54,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.49630287289619446,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.461600661277771,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4701243042945862,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.42811188101768494,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.20695024263273462,
+      0.18548536389200126,
+      0.3379571339618635,
+      0.37644736079674346
+    ],
+    "group": 55,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5058520436286926,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46859973669052124,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4470825493335724,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4285201132297516,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.20695024263273462,
+      0.18548536389200126,
+      0.3379571339618635,
+      0.7461984475337473
+    ],
+    "group": 55,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5057633519172668,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4660041332244873,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4423427879810333,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4274125099182129,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6403590432596223,
+      -0.41118128463541637,
+      0.3539387980897725,
+      0.38360310330658115
+    ],
+    "group": 56,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.46868696808815,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.48406532406806946,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.39368540048599243,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3665090799331665,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.6403590432596223,
+      -0.41118128463541637,
+      0.3539387980897725,
+      0.7148607376875067
+    ],
+    "group": 56,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.575084924697876,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5870800018310547,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.567793071269989,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5099616050720215,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.31326110647560257,
+      -0.27715452208009794,
+      0.323862236700392,
+      0.26115578842610054
+    ],
+    "group": 57,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.40440961718559265,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.412930428981781,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.3562608063220978,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.37879323959350586,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.31326110647560257,
+      -0.27715452208009794,
+      0.323862236700392,
+      0.7199444584182634
+    ],
+    "group": 57,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5756521821022034,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.5868912935256958,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.46656593680381775,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4879918694496155,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.6429748051934389,
+      0.08516672958452898,
+      0.34402468314855617,
+      0.29530093267511415
+    ],
+    "group": 58,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4669627249240875,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4594181776046753,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4281587600708008,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4092216491699219,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.6429748051934389,
+      0.08516672958452898,
+      0.34402468314855617,
+      0.7469913609252677
+    ],
+    "group": 58,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.47800347208976746,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4598284959793091,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4523416757583618,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4105633795261383,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.06276370688862051,
+      0.15731781642002735,
+      0.33473788715005187,
+      0.36029734433366245
+    ],
+    "group": 59,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.48790863156318665,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.46864017844200134,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5050849318504333,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.48664289712905884,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.06276370688862051,
+      0.15731781642002735,
+      0.33473788715005187,
+      0.7037399530629623
+    ],
+    "group": 59,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5212447047233582,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.503844141960144,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.49977102875709534,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.4849570691585541,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.594745411229234,
+      -0.15497399716063262,
+      0.31442875182426805,
+      0.3496312595429701
+    ],
+    "group": 60,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.3978947103023529,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4135584235191345,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5583853721618652,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5495339632034302,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.594745411229234,
+      -0.15497399716063262,
+      0.31442875182426805,
+      0.8038498158681915
+    ],
+    "group": 60,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5065227150917053,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.5049002766609192,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.5607740879058838,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.5519223809242249,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      0.13741063455861793,
+      -0.05728530875993948,
+      0.29833088708141897,
+      0.37270804838428695
+    ],
+    "group": 61,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5207257270812988,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4923739433288574,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.44906800985336304,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4202969968318939,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.13741063455861793,
+      -0.05728530875993948,
+      0.29833088708141897,
+      0.7149699606243907
+    ],
+    "group": 61,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.5069780349731445,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.47663453221321106,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4160143733024597,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.38358908891677856,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.02396306954702296,
+      -0.12120701261104959,
+      0.33381991594027344,
+      0.2564208357152173
+    ],
+    "group": 62,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.4333532750606537,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.42340898513793945,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.4084521234035492,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3900688886642456,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      0.02396306954702296,
+      -0.12120701261104959,
+      0.33381991594027344,
+      0.7431098936448721
+    ],
+    "group": 62,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.44395971298217773,
+        "through": false
+      },
+      "trained_topology": {
+        "depth": 0.4584227502346039,
+        "through": false
+      },
+      "random_depth": {
+        "depth": 0.3818834722042084,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.3656734228134155,
+        "through": false
+      }
+    }
+  },
+  {
+    "state": [
+      -0.035741806833015394,
+      0.37626176115683263,
+      0.32377997525256896,
+      0.42478382959860295
+    ],
+    "group": 63,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.6110295653343201,
+        "through": true
+      },
+      "random_topology": {
+        "depth": 0.604989230632782,
+        "through": true
+      }
+    }
+  },
+  {
+    "state": [
+      -0.035741806833015394,
+      0.37626176115683263,
+      0.32377997525256896,
+      0.7003621329639158
+    ],
+    "group": 63,
+    "arms": {
+      "trained_depth": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "trained_topology": {
+        "depth": 0.6399999856948853,
+        "through": true
+      },
+      "random_depth": {
+        "depth": 0.4556928873062134,
+        "through": false
+      },
+      "random_topology": {
+        "depth": 0.4609544277191162,
+        "through": true
+      }
+    }
+  }
+]

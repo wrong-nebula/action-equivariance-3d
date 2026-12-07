@@ -1,0 +1,33 @@
+# 04_cable_arch.forma — Cable Pass-Through Gantry Arch
+# Defect: long unsupported flat bridge span (36 mm) + critically thin top cap (0.35 mm)
+units("mm")
+
+base_w = 58.0    # @pin  overall gantry mounting width (mm)
+cable_h = 18.0   # @pin  inner cable pass-through vertical clearance (mm)
+
+span_w = 11.66   # @range(5.0, 38.0)  horizontal bridge span width (mm)
+cap_t = 1.37     # @range(0.35, 6.0)  top bridge cap thickness (mm)
+arch_d = 45.45   # gantry depth along Y (mm) — auto-discovered tunable scalar
+chamfer_h = 1.11 # @range(0.5, 14.0)  corbelled arch shoulder height (mm)
+
+def fmax(a, b) = 0.5 * (a + b + abs(a - b))
+
+_total_h = cable_h + cap_t
+_half_span = 0.5 * span_w
+_top_half = fmax(1.5, _half_span - chamfer_h)
+_sh_z = fmax(2.0, cable_h - chamfer_h)
+
+_tunnel = extrude2d([
+  (-_half_span, -1.0),
+  (_half_span, -1.0),
+  (_half_span, _sh_z),
+  (_top_half, cable_h),
+  (-_top_half, cable_h),
+  (-_half_span, _sh_z)
+], -0.5 * arch_d - 2.0, 0.5 * arch_d + 2.0)
+  | rot(90, 0, 0)
+
+arch = box(base_w, arch_d, _total_h, z0=0.0)
+  | cut(_tunnel)
+  | align_z0(0.0)
+  | mat("gantry_amber", color=(0.76, 0.55, 0.30), roughness=0.5)

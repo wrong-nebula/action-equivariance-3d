@@ -1,0 +1,132 @@
+{
+  "Untrained (Before)": {
+    "cad_volume_r2": 0.9492,
+    "cad_bore_r_r2": 0.9793,
+    "cad_min_wall_r2": 0.5041,
+    "cad_section_area_r2": 0.8095,
+    "cad_genus_acc": 0.787,
+    "cad_genus_f1": 0.7521,
+    "dock_pose_r2": 0.6698,
+    "dock_clearance_r2": 0.6591,
+    "dock_contact_acc": 0.872,
+    "dock_contact_f1": 0.5321,
+    "mean_score": 0.7787
+  },
+  "No-Reg (Collapse)": {
+    "cad_volume_r2": 0.968,
+    "cad_bore_r_r2": 0.9906,
+    "cad_min_wall_r2": 0.6397,
+    "cad_section_area_r2": 0.8391,
+    "cad_genus_acc": 0.791,
+    "cad_genus_f1": 0.7564,
+    "dock_pose_r2": 0.4838,
+    "dock_clearance_r2": 0.538,
+    "dock_contact_acc": 0.843,
+    "dock_contact_f1": 0.3924,
+    "mean_score": 0.7617
+  },
+  "I-JEPA (EMA)": {
+    "cad_volume_r2": 0.9623,
+    "cad_bore_r_r2": 0.9741,
+    "cad_min_wall_r2": 0.52,
+    "cad_section_area_r2": 0.8397,
+    "cad_genus_acc": 0.813,
+    "cad_genus_f1": 0.782,
+    "dock_pose_r2": 0.6698,
+    "dock_clearance_r2": 0.6132,
+    "dock_contact_acc": 0.898,
+    "dock_contact_f1": 0.588,
+    "mean_score": 0.7863
+  },
+  "LeWM (AdamW)": {
+    "cad_volume_r2": 0.9791,
+    "cad_bore_r_r2": 0.9934,
+    "cad_min_wall_r2": 0.7213,
+    "cad_section_area_r2": 0.8929,
+    "cad_genus_acc": 0.805,
+    "cad_genus_f1": 0.778,
+    "dock_pose_r2": 0.8922,
+    "dock_clearance_r2": 0.9067,
+    "dock_contact_acc": 0.933,
+    "dock_contact_f1": 0.6659,
+    "mean_score": 0.8904
+  },
+  "LeWM-Muon (1.6)": {
+    "cad_volume_r2": 0.9817,
+    "cad_bore_r_r2": 0.9951,
+    "cad_min_wall_r2": 0.8852,
+    "cad_section_area_r2": 0.8956,
+    "cad_genus_acc": 0.813,
+    "cad_genus_f1": 0.7906,
+    "dock_pose_r2": 0.936,
+    "dock_clearance_r2": 0.933,
+    "dock_contact_acc": 0.943,
+    "dock_contact_f1": 0.7346,
+    "mean_score": 0.9228
+  },
+  "LpWM (RDMReg)": {
+    "cad_volume_r2": 0.9813,
+    "cad_bore_r_r2": 0.9943,
+    "cad_min_wall_r2": 0.5206,
+    "cad_section_area_r2": 0.9032,
+    "cad_genus_acc": 0.811,
+    "cad_genus_f1": 0.7902,
+    "dock_pose_r2": 0.8697,
+    "dock_clearance_r2": 0.8729,
+    "dock_contact_acc": 0.913,
+    "dock_contact_f1": 0.605,
+    "mean_score": 0.8583
+  },
+  "VICReg": {
+    "cad_volume_r2": 0.9831,
+    "cad_bore_r_r2": 0.9937,
+    "cad_min_wall_r2": 0.6215,
+    "cad_section_area_r2": 0.8971,
+    "cad_genus_acc": 0.8,
+    "cad_genus_f1": 0.7762,
+    "dock_pose_r2": 0.8354,
+    "dock_clearance_r2": 0.8741,
+    "dock_contact_acc": 0.918,
+    "dock_contact_f1": 0.601,
+    "mean_score": 0.8654
+  },
+  "Token-JEPA (Patches)": {
+    "cad_volume_r2": 0.9089,
+    "cad_bore_r_r2": 0.9649,
+    "cad_min_wall_r2": 0.6033,
+    "cad_section_area_r2": 0.8084,
+    "cad_genus_acc": 0.802,
+    "cad_genus_f1": 0.7661,
+    "dock_pose_r2": 0.7023,
+    "dock_clearance_r2": 0.7373,
+    "dock_contact_acc": 0.814,
+    "dock_contact_f1": 0.3818,
+    "mean_score": 0.7926
+  },
+  "_patch_spatial_coherence": {
+    "Untrained (Before)": {
+      "cad3d_coherence": 0.0675,
+      "dock3d_coherence": 0.1744
+    },
+    "No-Reg (Collapse)": {
+      "cad3d_coherence": 0.0169,
+      "dock3d_coherence": 0.1072
+    },
+    "I-JEPA (EMA)": {
+      "cad3d_coherence": 0.0347,
+      "dock3d_coherence": 0.1321
+    },
+    "LeWM (AdamW)": {
+      "cad3d_coherence": 0.169,
+      "dock3d_coherence": 0.1542
+    },
+    "LeWM-Muon (1.6)": {
+      "cad3d_coherence": 0.0511,
+      "dock3d_coherence": 0.0163
+    },
+    "LpWM (RDMReg)": {
+      "cad3d_coherence": 0.0982,
+      "dock3d_coherence": 0.1425
+    }
+  }
+}

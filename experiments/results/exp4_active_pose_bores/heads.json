@@ -1,0 +1,22 @@
+{
+  "trained_two": {
+    "epoch": 30,
+    "threshold": 0.22625622153282166,
+    "validation_correct": 277
+  },
+  "trained_first": {
+    "epoch": 5,
+    "threshold": 0.0184687077999115,
+    "validation_correct": 65
+  },
+  "random_two": {
+    "epoch": 30,
+    "threshold": 0.1501564085483551,
+    "validation_correct": 276
+  },
+  "random_first": {
+    "epoch": 5,
+    "threshold": -0.03461045026779175,
+    "validation_correct": 65
+  }
+}

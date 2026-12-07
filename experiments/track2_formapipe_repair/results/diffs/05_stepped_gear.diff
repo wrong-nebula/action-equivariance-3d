@@ -1,0 +1,15 @@
+--- a/05_stepped_gear.forma
++++ b/05_stepped_gear.forma
+@@ -7,8 +7,8 @@
+ bore_r = 6.0     # @pin  shaft bore radius (mm)
+ 
+-gear_h = 0.35    # @range(0.35, 10.0) spur gear face width (mm)
+-hub_h = 12.0     # @range(3.0, 18.0)  central hub extension height (mm)
+-hub_r = 12.0     # @range(8.5, 18.0)  central hub outer radius (mm)
+-lip_over = 10.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)
++gear_h = 7.89    # @range(0.35, 10.0) spur gear face width (mm)
++hub_h = 8.75     # @range(3.0, 18.0)  central hub extension height (mm)
++hub_r = 12.36    # @range(8.5, 18.0)  central hub outer radius (mm)
++lip_over = 12.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)
+ 
+ _gear = gear(z_teeth, m=mod_m, h=gear_h, bore=bore_r) | align_z0(0.0)

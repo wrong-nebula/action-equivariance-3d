@@ -1,0 +1,32 @@
+# Rust & Python build / cache artifacts
+**/target/
+.venv/
+.mplconfig/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+
+# Large checkpoints, raw buffers & ephemeral archives
+*.pt
+*.pth
+*.safetensors
+*.h5
+*.hdf5
+*.bin
+*.npy
+*.npz
+*.tar.gz
+*.tgz
+*.zip
+filmstrip*/
+
+# LaTeX build artifacts
+paper/_audit_pages/
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc

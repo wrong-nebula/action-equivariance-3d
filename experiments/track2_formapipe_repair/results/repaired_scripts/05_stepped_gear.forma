@@ -1,0 +1,23 @@
+# 05_stepped_gear.forma — Stepped Spur Drive Gear
+# Defect: critically thin gear face (0.35 mm) + severe unsupported upper flange overhang (10 mm)
+units("mm")
+
+z_teeth = 24     # @pin  involute tooth count
+mod_m = 2.4      # @pin  gear module (pitch dia = 57.6 mm)
+bore_r = 6.0     # @pin  shaft bore radius (mm)
+
+gear_h = 7.89    # @range(0.35, 10.0) spur gear face width (mm)
+hub_h = 8.75     # @range(3.0, 18.0)  central hub extension height (mm)
+hub_r = 12.36    # @range(8.5, 18.0)  central hub outer radius (mm)
+lip_over = 12.0  # @range(0.0, 12.0)  upper retaining lip overhang radial step (mm)
+
+_gear = gear(z_teeth, m=mod_m, h=gear_h, bore=bore_r) | align_z0(0.0)
+_hub = cyl(hub_r, gear_h + hub_h, segs=40, z0=0.0)
+_lip = cyl(hub_r + lip_over, 3.0, segs=40, z0=gear_h + hub_h - 3.0)
+
+stepped_gear = _gear
+  | add(_hub)
+  | add(_lip)
+  | cut(cyl(bore_r, gear_h + hub_h + 6.0, segs=36, z0=-2.0))
+  | align_z0(0.0)
+  | mat("gear_bronze", color=(0.72, 0.58, 0.36), metallic=0.35, roughness=0.4)

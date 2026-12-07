@@ -1,0 +1,189 @@
+{
+  "checkpoint_sha256": "43192233d70705808bb838bd84346491d7ab835ec3ea8457b377bd76fd4f6ab4",
+  "groups": {
+    "fit": 400,
+    "validation": 128,
+    "test": 256,
+    "reconstruction": 64
+  },
+  "exact_rgb_tie_pairs": {
+    "fit": {
+      "upper": 0,
+      "lower": 0,
+      "both": 0
+    },
+    "validation": {
+      "upper": 0,
+      "lower": 0,
+      "both": 0
+    },
+    "test": {
+      "upper": 0,
+      "lower": 0,
+      "both": 0
+    },
+    "reconstruction": {
+      "upper": 0,
+      "lower": 0,
+      "both": 0
+    }
+  },
+  "models": {
+    "extended": {
+      "upper": {
+        "alpha": 0.1,
+        "threshold": 0.462576738873014,
+        "validation_accuracy": 0.68359375,
+        "accuracy": 0.498046875,
+        "accuracy_ci95": [
+          0.494140625,
+          0.5
+        ],
+        "blind_correct": 32,
+        "through_correct": 223
+      },
+      "lower": {
+        "alpha": 0.1,
+        "threshold": 0.3522095360158428,
+        "validation_accuracy": 0.94921875,
+        "accuracy": 0.513671875,
+        "accuracy_ci95": [
+          0.50390625,
+          0.5234375
+        ],
+        "blind_correct": 224,
+        "through_correct": 39
+      },
+      "both": {
+        "alpha": 0.1,
+        "threshold": 0.37866891428821925,
+        "validation_accuracy": 0.984375,
+        "accuracy": 0.521484375,
+        "accuracy_ci95": [
+          0.509765625,
+          0.5332519531250002
+        ],
+        "blind_correct": 208,
+        "through_correct": 59
+      },
+      "both_minus_upper": {
+        "accuracy_delta": 0.0234375,
+        "paired_ci95": [
+          0.01171875,
+          0.037109375
+        ]
+      },
+      "both_minus_lower": {
+        "accuracy_delta": 0.0078125,
+        "paired_ci95": [
+          0.0,
+          0.017578125
+        ]
+      }
+    },
+    "random": {
+      "upper": {
+        "alpha": 1,
+        "threshold": 0.44515961395170256,
+        "validation_accuracy": 0.75390625,
+        "accuracy": 0.5703125,
+        "accuracy_ci95": [
+          0.55078125,
+          0.591796875
+        ],
+        "blind_correct": 57,
+        "through_correct": 235
+      },
+      "lower": {
+        "alpha": 0.1,
+        "threshold": 0.26833556893592736,
+        "validation_accuracy": 0.953125,
+        "accuracy": 0.5234375,
+        "accuracy_ci95": [
+          0.51171875,
+          0.537109375
+        ],
+        "blind_correct": 64,
+        "through_correct": 204
+      },
+      "both": {
+        "alpha": 0.1,
+        "threshold": 0.3473056190878999,
+        "validation_accuracy": 0.94921875,
+        "accuracy": 0.5078125,
+        "accuracy_ci95": [
+          0.5,
+          0.517578125
+        ],
+        "blind_correct": 64,
+        "through_correct": 196
+      },
+      "both_minus_upper": {
+        "accuracy_delta": -0.0625,
+        "paired_ci95": [
+          -0.0859375,
+          -0.0390625
+        ]
+      },
+      "both_minus_lower": {
+        "accuracy_delta": -0.015625,
+        "paired_ci95": [
+          -0.03125,
+          0.0
+        ]
+      }
+    },
+    "pixels": {
+      "upper": {
+        "alpha": 0.1,
+        "threshold": 0.44014278000647883,
+        "validation_accuracy": 0.640625,
+        "accuracy": 0.5,
+        "accuracy_ci95": [
+          0.5,
+          0.5
+        ],
+        "blind_correct": 256,
+        "through_correct": 0
+      },
+      "lower": {
+        "alpha": 0.1,
+        "threshold": 0.35164801016154434,
+        "validation_accuracy": 0.953125,
+        "accuracy": 0.5,
+        "accuracy_ci95": [
+          0.5,
+          0.5
+        ],
+        "blind_correct": 256,
+        "through_correct": 0
+      },
+      "both": {
+        "alpha": 0.1,
+        "threshold": 0.4535083823223077,
+        "validation_accuracy": 0.9453125,
+        "accuracy": 0.505859375,
+        "accuracy_ci95": [
+          0.4921875,
+          0.51953125
+        ],
+        "blind_correct": 208,
+        "through_correct": 51
+      },
+      "both_minus_upper": {
+        "accuracy_delta": 0.005859375,
+        "paired_ci95": [
+          -0.0078125,
+          0.01953125
+        ]
+      },
+      "both_minus_lower": {
+        "accuracy_delta": 0.005859375,
+        "paired_ci95": [
+          -0.0078125,
+          0.01953125
+        ]
+      }
+    }
+  }
+}

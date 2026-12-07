@@ -1,0 +1,42 @@
+{
+  "first": {
+    "shuffled_batch_byte_identical": true,
+    "through_depth_cases": 24,
+    "identical_at_both_overtravel_depths": 23,
+    "max_changed_pixels": 1,
+    "max_channel_delta": 1,
+    "strong_cases": 0
+  },
+  "0": {
+    "shuffled_batch_byte_identical": true,
+    "through_depth_cases": 24,
+    "identical_at_both_overtravel_depths": 23,
+    "max_changed_pixels": 1,
+    "max_channel_delta": 1,
+    "strong_cases": 0
+  },
+  "1": {
+    "shuffled_batch_byte_identical": true,
+    "through_depth_cases": 24,
+    "identical_at_both_overtravel_depths": 21,
+    "max_changed_pixels": 2,
+    "max_channel_delta": 1,
+    "strong_cases": 0
+  },
+  "2": {
+    "shuffled_batch_byte_identical": true,
+    "through_depth_cases": 24,
+    "identical_at_both_overtravel_depths": 19,
+    "max_changed_pixels": 2,
+    "max_channel_delta": 1,
+    "strong_cases": 0
+  },
+  "3": {
+    "shuffled_batch_byte_identical": true,
+    "through_depth_cases": 24,
+    "identical_at_both_overtravel_depths": 22,
+    "max_changed_pixels": 1,
+    "max_channel_delta": 1,
+    "strong_cases": 0
+  }
+}

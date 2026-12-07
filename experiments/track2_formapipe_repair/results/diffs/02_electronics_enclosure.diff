@@ -1,0 +1,15 @@
+--- a/02_electronics_enclosure.forma
++++ b/02_electronics_enclosure.forma
+@@ -7,8 +7,8 @@
+ port_h = 8.0     # @pin  front I/O port slot height (mm)
+ 
+-wall_t = 0.35    # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)
+-box_h = 24.0     # @range(14.0, 32.0) overall enclosure height (mm)
+-port_w = 34.0    # @range(5.0, 36.0)  front I/O port span width (mm)
+-port_z = 6.0     # @range(2.0, 10.0)  port sill offset above floor (mm)
++wall_t = 1.8     # @range(0.35, 4.0)  enclosure wall & floor thickness (mm)
++box_h = 22.09    # @range(14.0, 32.0) overall enclosure height (mm)
++port_w = 32.29   # @range(5.0, 36.0)  front I/O port span width (mm)
++port_z = 6.43    # @range(2.0, 10.0)  port sill offset above floor (mm)
+ 
+ _outer_w = pcb_w + 2.0 * wall_t

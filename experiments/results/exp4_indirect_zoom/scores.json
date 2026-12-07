@@ -1,0 +1,185 @@
+{
+  "checkpoint_sha256": "43192233d70705808bb838bd84346491d7ab835ec3ea8457b377bd76fd4f6ab4",
+  "fit_localizer_mean_error": {
+    "(0.04, 0.12)": 0.1648391807373011,
+    "(0.04, 0.2)": 0.1975720252312453,
+    "(0.04, 0.28)": 0.3383878536885061,
+    "(0.08, 0.12)": 0.15909503106729758,
+    "(0.08, 0.2)": 0.23897228434593432,
+    "(0.08, 0.28)": 0.30977227242150657
+  },
+  "selected_widths": [
+    0.08,
+    0.12
+  ],
+  "heads": {
+    "trained": {
+      "epoch": 30,
+      "threshold": 0.15757600963115692,
+      "validation_correct": 276
+    },
+    "random": {
+      "epoch": 30,
+      "threshold": -0.03521698713302612,
+      "validation_correct": 272
+    }
+  },
+  "panels": {
+    "reconstruction": {
+      "models": {
+        "trained": {
+          "correct": 67,
+          "parts": 128,
+          "blind_correct": 36,
+          "through_correct": 31,
+          "accuracy_ci95": [
+            0.484375,
+            0.5625
+          ]
+        },
+        "random": {
+          "correct": 65,
+          "parts": 128,
+          "blind_correct": 21,
+          "through_correct": 44,
+          "accuracy_ci95": [
+            0.46875,
+            0.546875
+          ]
+        }
+      },
+      "paired": {
+        "trained_zoom_minus_full": {
+          "full_correct": 65,
+          "difference": 0.015625,
+          "ci95": [
+            -0.0234375,
+            0.0546875
+          ]
+        },
+        "random_zoom_minus_full": {
+          "full_correct": 64,
+          "difference": 0.0078125,
+          "ci95": [
+            -0.03125,
+            0.046875
+          ]
+        },
+        "trained_minus_random": {
+          "difference": 0.015625,
+          "ci95": [
+            -0.0234375,
+            0.0625
+          ]
+        }
+      },
+      "mean_localization_error": 0.1594315083648089,
+      "median_localization_error": 0.11796934216052674,
+      "image_center_mean_error": 0.44040995553566004
+    },
+    "test": {
+      "models": {
+        "trained": {
+          "correct": 275,
+          "parts": 512,
+          "blind_correct": 141,
+          "through_correct": 134,
+          "accuracy_ci95": [
+            0.517578125,
+            0.556640625
+          ]
+        },
+        "random": {
+          "correct": 272,
+          "parts": 512,
+          "blind_correct": 104,
+          "through_correct": 168,
+          "accuracy_ci95": [
+            0.515625,
+            0.548828125
+          ]
+        }
+      },
+      "paired": {
+        "trained_zoom_minus_full": {
+          "full_correct": 257,
+          "difference": 0.03515625,
+          "ci95": [
+            0.013671875,
+            0.056640625
+          ]
+        },
+        "random_zoom_minus_full": {
+          "full_correct": 259,
+          "difference": 0.025390625,
+          "ci95": [
+            0.009765625,
+            0.04296875
+          ]
+        },
+        "trained_minus_random": {
+          "difference": 0.005859375,
+          "ci95": [
+            -0.015625,
+            0.02734375
+          ]
+        }
+      },
+      "mean_localization_error": 0.14397119971367814,
+      "median_localization_error": 0.11782012716145004,
+      "image_center_mean_error": 0.4464164514144735
+    },
+    "confirmation": {
+      "models": {
+        "trained": {
+          "correct": 269,
+          "parts": 512,
+          "blind_correct": 139,
+          "through_correct": 130,
+          "accuracy_ci95": [
+            0.5078125,
+            0.544921875
+          ]
+        },
+        "random": {
+          "correct": 272,
+          "parts": 512,
+          "blind_correct": 95,
+          "through_correct": 177,
+          "accuracy_ci95": [
+            0.51171875,
+            0.55078125
+          ]
+        }
+      },
+      "paired": {
+        "trained_zoom_minus_full": {
+          "full_correct": 260,
+          "difference": 0.017578125,
+          "ci95": [
+            -0.00390625,
+            0.0390625
+          ]
+        },
+        "random_zoom_minus_full": {
+          "full_correct": 255,
+          "difference": 0.033203125,
+          "ci95": [
+            0.01171875,
+            0.0546875
+          ]
+        },
+        "trained_minus_random": {
+          "difference": -0.005859375,
+          "ci95": [
+            -0.02734375,
+            0.017578125
+          ]
+        }
+      },
+      "mean_localization_error": 0.14676025357034717,
+      "median_localization_error": 0.1277051387910897,
+      "image_center_mean_error": 0.4566702275268242
+    }
+  }
+}

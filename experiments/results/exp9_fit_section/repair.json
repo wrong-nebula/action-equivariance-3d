@@ -1,0 +1,3755 @@
+{
+  "random_mutation": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 2.9,
+    "n_repaired_pass": 1,
+    "iter_pass_rates_pct": [
+      0.0,
+      8.57,
+      2.86,
+      5.71,
+      8.57,
+      2.86
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 2,
+        "elimination_pct": 20.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 3,
+        "elimination_pct": 15.8
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 2,
+        "elimination_pct": 20.0
+      }
+    },
+    "mean_min_wall_recovery_mm": 0.173,
+    "mean_min_wall_recovery_thin_parts_mm": 0.25,
+    "mean_overhang_reduction_mm2": -1.84,
+    "median_volume_overhead_pct": 0.0,
+    "sec_per_part": 0.005,
+    "loop_total_sec": 0.18,
+    "exp8_passes": 10,
+    "parts": [
+      {
+        "id": 0,
+        "family": 0,
+        "start": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "final": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 15.653527254399998,
+          "bore_x": 0.0,
+          "boss_diameter": 23.307427254399997,
+          "mount_plate": 0.677530228813842
+        },
+        "start_bounds_mm": [
+          -31.75519999999999,
+          -26.674367999999998,
+          0.0,
+          31.75519999999999,
+          26.674367999999998,
+          18.690960228813836
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 1,
+        "family": 1,
+        "start": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "final": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "fit_dimensions": {
+          "mount_width": 55.97728,
+          "mount_depth": 49.981895,
+          "upright_height": 48.2328
+        },
+        "start_bounds_mm": [
+          -27.988639999999997,
+          -24.9909475,
+          0.0,
+          27.988639999999997,
+          24.9909475,
+          49.19593318361399
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "start": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "final": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "fit_dimensions": {
+          "cavity_width": 59.779187550034806,
+          "cavity_depth": 51.9347715500348,
+          "floor": 0.7921662249825975,
+          "port_width": 46.439084067545004,
+          "port_height": 5.59886571008
+        },
+        "start_bounds_mm": [
+          -30.68176,
+          -26.759552,
+          0.0,
+          30.68176,
+          26.759552,
+          17.962400000000002
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 3,
+        "family": 3,
+        "start": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "final": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "fit_dimensions": {
+          "OD": 43.95352,
+          "ID": 42.485602527954676,
+          "length": 39.198,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -21.97676,
+          -19.599,
+          0.0,
+          21.97676,
+          19.599,
+          43.506136542142414
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 4,
+        "family": 4,
+        "start": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "final": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.332065,
+          "bore_diameter": 8.02525752358,
+          "face_width": 4.547666759233509
+        },
+        "start_bounds_mm": [
+          -13.99239,
+          -13.488502224157116,
+          0.0,
+          13.99239,
+          13.488502224157116,
+          11.74340675923351
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 5,
+        "family": 5,
+        "start": [
+          0.81371,
+          0.03718,
+          0.84774,
+          0.19956
+        ],
+        "final": [
+          0.81371,
+          0.1176,
+          0.84774,
+          0.19956
+        ],
+        "fit_dimensions": {
+          "base_diameter": 14.686132048608796,
+          "rim_diameter": 63.522290013908,
+          "height": 20.78504
+        },
+        "start_bounds_mm": [
+          -31.761145006954,
+          -31.437862346572597,
+          0.0,
+          31.761145006954,
+          31.437862346572597,
+          20.78504
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 6,
+        "family": 6,
+        "start": [
+          0.96237,
+          0.14488,
+          0.68854,
+          0.7743
+        ],
+        "final": [
+          0.96237,
+          0.14488,
+          0.49009,
+          0.99328
+        ],
+        "fit_dimensions": {
+          "base_width": 54.79584,
+          "base_depth": 47.02162,
+          "base_thickness": 0.65,
+          "tower_diameter": 11.1732,
+          "tower_x": -8.7673344,
+          "tower_y": -5.642594399999999
+        },
+        "start_bounds_mm": [
+          -27.39792,
+          -23.51081,
+          0.0,
+          27.39792,
+          23.51081,
+          31.262400000000007
+        ],
+        "max_bounds_delta_mm": 1.3793103441628318e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 7,
+        "family": 0,
+        "start": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "final": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.2901076,
+          "bore_x": 5.53608,
+          "boss_diameter": 23.8197076,
+          "mount_plate": 1.8631780161151321
+        },
+        "start_bounds_mm": [
+          -15.377999999999998,
+          -15.377999999999998,
+          0.0,
+          15.377999999999998,
+          15.377999999999998,
+          15.15454801611513
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 8,
+        "family": 1,
+        "start": [
+          0.87234,
+          0.82209,
+          0.48314,
+          0.37729
+        ],
+        "final": [
+          0.87234,
+          0.91896,
+          0.21738,
+          0.37729
+        ],
+        "fit_dimensions": {
+          "mount_width": 51.91488,
+          "mount_depth": 46.74467,
+          "upright_height": 32.33702
+        },
+        "start_bounds_mm": [
+          -25.95744,
+          -23.372335,
+          0.0,
+          25.95744,
+          23.372335,
+          32.33702
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 9,
+        "family": 2,
+        "start": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "final": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "fit_dimensions": {
+          "cavity_width": 56.67339988607662,
+          "cavity_depth": 43.95884788607662,
+          "floor": 2.4885200569616894,
+          "port_width": 33.5356591430366,
+          "port_height": 8.21247292448
+        },
+        "start_bounds_mm": [
+          -30.82522,
+          -24.467944,
+          0.0,
+          30.82522,
+          24.467944,
+          23.216600000000003
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 10,
+        "family": 3,
+        "start": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "final": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "fit_dimensions": {
+          "OD": 51.84688,
+          "ID": 50.143626259522414,
+          "length": 53.2652,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -25.92344,
+          -26.6326,
+          0.0,
+          25.92344,
+          26.6326,
+          51.319153518627694
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 11,
+        "family": 4,
+        "start": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "final": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.3721449999999997,
+          "bore_diameter": 10.22413531546,
+          "face_width": 1.62331759850716
+        },
+        "start_bounds_mm": [
+          -14.232869999999998,
+          -13.720322164486486,
+          0.0,
+          14.232869999999998,
+          13.720322164486486,
+          16.12561759850716
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 12,
+        "family": 5,
+        "start": [
+          0.88564,
+          0.17841,
+          0.92356,
+          0.01667
+        ],
+        "final": [
+          0.88564,
+          0.13421,
+          0.92356,
+          0.01667
+        ],
+        "fit_dimensions": {
+          "base_diameter": 12.321840036844797,
+          "rim_diameter": 70.767452699168,
+          "height": 14.56678
+        },
+        "start_bounds_mm": [
+          -35.383726349583995,
+          -35.02357103446558,
+          0.0,
+          35.383726349583995,
+          35.02357103446558,
+          14.56678
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 13,
+        "family": 6,
+        "start": [
+          0.88495,
+          0.23632,
+          0.89221,
+          0.33055
+        ],
+        "final": [
+          0.88495,
+          0.23632,
+          0.83564,
+          0.39297
+        ],
+        "fit_dimensions": {
+          "base_width": 52.3184,
+          "base_depth": 45.008700000000005,
+          "base_thickness": 0.8153246849380358,
+          "tower_diameter": 12.5448,
+          "tower_x": -8.370944,
+          "tower_y": 5.401044000000001
+        },
+        "start_bounds_mm": [
+          -26.1592,
+          -22.504350000000002,
+          0.0,
+          26.1592,
+          22.504350000000002,
+          27.04751089183459
+        ],
+        "max_bounds_delta_mm": 4.137931034620124e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 14,
+        "family": 0,
+        "start": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "final": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.398254296000001,
+          "bore_x": 8.987616000000001,
+          "boss_diameter": 25.968154296,
+          "mount_plate": 4.119876386407357
+        },
+        "start_bounds_mm": [
+          -24.965600000000002,
+          -24.965600000000002,
+          0.0,
+          24.965600000000002,
+          24.965600000000002,
+          29.725856386407358
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 15,
+        "family": 1,
+        "start": [
+          0.1337,
+          0.14197,
+          0.56329,
+          0.62658
+        ],
+        "final": [
+          0.1337,
+          0.47487,
+          0.32467,
+          0.62658
+        ],
+        "fit_dimensions": {
+          "mount_width": 28.2784,
+          "mount_depth": 27.90935,
+          "upright_height": 41.81004
+        },
+        "start_bounds_mm": [
+          -14.139199999999999,
+          -13.954675000000002,
+          0.0,
+          14.139199999999999,
+          13.954675000000002,
+          41.81004
+        ],
+        "max_bounds_delta_mm": 1.7763568394002505e-15,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 16,
+        "family": 2,
+        "start": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "final": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "fit_dimensions": {
+          "cavity_width": 45.95403595917625,
+          "cavity_depth": 41.07363595917625,
+          "floor": 1.6419820204118727,
+          "port_width": 36.53790348891178,
+          "port_height": 7.70227321472
+        },
+        "start_bounds_mm": [
+          -24.619,
+          -22.178800000000003,
+          0.0,
+          24.619,
+          22.178800000000003,
+          22.2572
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 17,
+        "family": 3,
+        "start": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "final": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "fit_dimensions": {
+          "clear_span": 39.830639999999995,
+          "underpass_height": 43.62964295142914,
+          "foot_width": 10.09447,
+          "depth": 29.9842
+        },
+        "start_bounds_mm": [
+          -30.009789999999995,
+          -14.992100000000004,
+          0.0,
+          30.009789999999995,
+          14.992100000000004,
+          44.16736
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 18,
+        "family": 6,
+        "start": [
+          0.05219,
+          0.01734,
+          0.61807,
+          0.46044
+        ],
+        "final": [
+          0.05219,
+          0.01734,
+          0.56741,
+          0.51634
+        ],
+        "fit_dimensions": {
+          "base_width": 25.67008,
+          "base_depth": 23.35694,
+          "base_thickness": 0.65,
+          "tower_diameter": 9.2601,
+          "tower_x": -4.1072128,
+          "tower_y": -2.8028328
+        },
+        "start_bounds_mm": [
+          -12.83504,
+          -11.67847,
+          0.0,
+          12.83504,
+          11.67847,
+          23.43
+        ],
+        "max_bounds_delta_mm": 1.3793103448733746e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 19,
+        "family": 0,
+        "start": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "final": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.3271795976,
+          "bore_x": 0.0,
+          "boss_diameter": 19.8429795976,
+          "mount_plate": 0.6535435069245007
+        },
+        "start_bounds_mm": [
+          -20.6946,
+          -17.383464,
+          0.0,
+          20.6946,
+          17.383464,
+          13.607233506924501
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 20,
+        "family": 1,
+        "start": [
+          0.36879,
+          0.15823,
+          0.89348,
+          0.86916
+        ],
+        "final": [
+          0.36879,
+          0.75495,
+          0.81022,
+          0.86916
+        ],
+        "fit_dimensions": {
+          "mount_width": 35.80128,
+          "mount_depth": 31.0637,
+          "upright_height": 51.02808
+        },
+        "start_bounds_mm": [
+          -17.90064,
+          -15.531850000000002,
+          0.0,
+          17.90064,
+          15.531850000000002,
+          51.02808
+        ],
+        "max_bounds_delta_mm": 1.7763568394002505e-15,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 21,
+        "family": 2,
+        "start": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "final": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "fit_dimensions": {
+          "cavity_width": 53.22299483306846,
+          "cavity_depth": 47.09713083306847,
+          "floor": 0.5550425834657674,
+          "port_width": 43.287469220863265,
+          "port_height": 12.68572288328
+        },
+        "start_bounds_mm": [
+          -27.166539999999994,
+          -24.103608,
+          0.0,
+          27.166539999999994,
+          24.103608,
+          30.682099999999995
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 22,
+        "family": 3,
+        "start": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "final": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "fit_dimensions": {
+          "OD": 45.14692,
+          "ID": 34.89826913343338,
+          "length": 36.4152,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -22.57346,
+          -18.2076,
+          0.0,
+          22.57346,
+          18.2076,
+          44.687389450883124
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 23,
+        "family": 6,
+        "start": [
+          0.21007,
+          0.91468,
+          0.99546,
+          0.60725
+        ],
+        "final": [
+          0.21007,
+          0.91468,
+          0.99546,
+          0.60725
+        ],
+        "fit_dimensions": {
+          "base_width": 30.72224,
+          "base_depth": 27.46182,
+          "base_thickness": 4.789366202945845,
+          "tower_diameter": 22.7202,
+          "tower_x": 4.9155584,
+          "tower_y": 3.2954184
+        },
+        "start_bounds_mm": [
+          -15.818389199999999,
+          -14.106921477496993,
+          0.0,
+          15.818389199999999,
+          14.106921477496993,
+          38.83417309949757
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 24,
+        "family": 0,
+        "start": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "final": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 19.358154471599995,
+          "bore_x": 0.0,
+          "boss_diameter": 27.695054471599995,
+          "mount_plate": 0.8097470676792933
+        },
+        "start_bounds_mm": [
+          -30.836599999999997,
+          -25.902743999999995,
+          0.0,
+          30.836599999999997,
+          25.902743999999995,
+          13.073377067679292
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 25,
+        "family": 1,
+        "start": [
+          0.03831,
+          0.5029,
+          0.33143,
+          0.90271
+        ],
+        "final": [
+          0.03831,
+          0.6835,
+          0.13957,
+          0.90271
+        ],
+        "fit_dimensions": {
+          "mount_width": 25.22592,
+          "mount_depth": 25.476905,
+          "upright_height": 52.30298
+        },
+        "start_bounds_mm": [
+          -12.612960000000001,
+          -12.7384525,
+          0.0,
+          12.612960000000001,
+          12.7384525,
+          52.30298
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 26,
+        "family": 2,
+        "start": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "final": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "fit_dimensions": {
+          "cavity_width": 58.64359382918186,
+          "cavity_depth": 46.28535382918186,
+          "floor": 0.7746030854090699,
+          "port_width": 33.07457240844385,
+          "port_height": 16.59337559072
+        },
+        "start_bounds_mm": [
+          -30.0964,
+          -23.91727999999999,
+          0.0,
+          30.0964,
+          23.91727999999999,
+          36.23779999999999
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 27,
+        "family": 3,
+        "start": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "final": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "fit_dimensions": {
+          "OD": 23.37448,
+          "ID": 22.303192187270042,
+          "length": 42.8484,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -11.68724,
+          -21.4242,
+          0.0,
+          11.68724,
+          21.4242,
+          23.136561496817027
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 28,
+        "family": 6,
+        "start": [
+          0.22278,
+          0.27749,
+          0.97224,
+          0.85982
+        ],
+        "final": [
+          0.22278,
+          0.27749,
+          1.0,
+          0.82919
+        ],
+        "fit_dimensions": {
+          "base_width": 31.12896,
+          "base_depth": 27.792279999999998,
+          "base_thickness": 0.9078171609210185,
+          "tower_diameter": 13.16235,
+          "tower_x": -4.9806336,
+          "tower_y": 3.3350736
+        },
+        "start_bounds_mm": [
+          -15.56448,
+          -13.896139999999999,
+          0.0,
+          15.56448,
+          13.896139999999999,
+          39.4915826781624
+        ],
+        "max_bounds_delta_mm": 3.448275861472894e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 29,
+        "family": 0,
+        "start": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "final": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 13.24543108,
+          "bore_x": 6.73128,
+          "boss_diameter": 21.613631079999998,
+          "mount_plate": 0.8163894067021692
+        },
+        "start_bounds_mm": [
+          -18.698,
+          -17.677377951189378,
+          0.0,
+          18.698,
+          17.677377951189378,
+          20.65093940670217
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 30,
+        "family": 1,
+        "start": [
+          0.79221,
+          0.19432,
+          0.28179,
+          0.78608
+        ],
+        "final": [
+          0.79221,
+          0.22193,
+          0.33286,
+          0.78608
+        ],
+        "fit_dimensions": {
+          "mount_width": 49.350719999999995,
+          "mount_depth": 43.7663,
+          "upright_height": 47.87104
+        },
+        "start_bounds_mm": [
+          -24.675359999999998,
+          -21.88315,
+          0.0,
+          24.675359999999998,
+          21.88315,
+          47.87104
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 31,
+        "family": 6,
+        "start": [
+          0.17065,
+          0.1976,
+          0.70776,
+          0.93607
+        ],
+        "final": [
+          0.17065,
+          0.1976,
+          1.0,
+          0.6136
+        ],
+        "fit_dimensions": {
+          "base_width": 29.4608,
+          "base_depth": 26.4369,
+          "base_thickness": 0.7369532946715714,
+          "tower_diameter": 11.964,
+          "tower_x": 4.713728,
+          "tower_y": -3.172428
+        },
+        "start_bounds_mm": [
+          -14.7304,
+          -13.21845,
+          0.0,
+          14.7304,
+          13.21845,
+          35.00891881191295
+        ],
+        "max_bounds_delta_mm": 3.4482758621834364e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 32,
+        "family": 0,
+        "start": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "final": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 16.88767562,
+          "bore_x": 8.209512,
+          "boss_diameter": 31.91077562,
+          "mount_plate": 4.637203648574045
+        },
+        "start_bounds_mm": [
+          -22.8042,
+          -22.8042,
+          0.0,
+          22.8042,
+          22.8042,
+          26.712033648574046
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 33,
+        "family": 1,
+        "start": [
+          0.77624,
+          0.04163,
+          0.89227,
+          0.96292
+        ],
+        "final": [
+          0.77624,
+          0.54302,
+          0.90376,
+          0.96292
+        ],
+        "fit_dimensions": {
+          "mount_width": 48.83968,
+          "mount_depth": 44.29412000000001,
+          "upright_height": 54.59096
+        },
+        "start_bounds_mm": [
+          -24.41984,
+          -22.147060000000003,
+          0.0,
+          24.41984,
+          22.147060000000003,
+          54.59096
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 34,
+        "family": 0,
+        "start": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "final": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.675331195999998,
+          "bore_x": 0.0,
+          "boss_diameter": 20.043731196,
+          "mount_plate": 0.8164320244811042
+        },
+        "start_bounds_mm": [
+          -15.337200000000001,
+          -15.337200000000001,
+          0.0,
+          15.337200000000001,
+          15.337200000000001,
+          7.133702024481104
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      }
+    ],
+    "retained": 1,
+    "max_bounds_delta_mm": 4.137931034620124e-05,
+    "envelope_rejections": 82
+  },
+  "forma_dfm_tiny": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 20.0,
+    "n_repaired_pass": 7,
+    "iter_pass_rates_pct": [
+      0.0,
+      8.57,
+      14.29,
+      17.14,
+      17.14,
+      20.0
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 3,
+        "elimination_pct": 30.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 4,
+        "elimination_pct": 16.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 1,
+        "elimination_pct": 5.3
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 4,
+        "elimination_pct": 40.0
+      }
+    },
+    "mean_min_wall_recovery_mm": -0.042,
+    "mean_min_wall_recovery_thin_parts_mm": 0.026,
+    "mean_overhang_reduction_mm2": 2.69,
+    "median_volume_overhead_pct": 0.0,
+    "sec_per_part": 0.68,
+    "loop_total_sec": 23.78,
+    "exp8_passes": 29,
+    "parts": [
+      {
+        "id": 0,
+        "family": 0,
+        "start": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "final": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 15.653527254399998,
+          "bore_x": 0.0,
+          "boss_diameter": 23.307427254399997,
+          "mount_plate": 0.677530228813842
+        },
+        "start_bounds_mm": [
+          -31.75519999999999,
+          -26.674367999999998,
+          0.0,
+          31.75519999999999,
+          26.674367999999998,
+          18.690960228813836
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 1,
+        "family": 1,
+        "start": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "final": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "fit_dimensions": {
+          "mount_width": 55.97728,
+          "mount_depth": 49.981895,
+          "upright_height": 48.2328
+        },
+        "start_bounds_mm": [
+          -27.988639999999997,
+          -24.9909475,
+          0.0,
+          27.988639999999997,
+          24.9909475,
+          49.19593318361399
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "start": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "final": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "fit_dimensions": {
+          "cavity_width": 59.779187550034806,
+          "cavity_depth": 51.9347715500348,
+          "floor": 0.7921662249825975,
+          "port_width": 46.439084067545004,
+          "port_height": 5.59886571008
+        },
+        "start_bounds_mm": [
+          -30.68176,
+          -26.759552,
+          0.0,
+          30.68176,
+          26.759552,
+          17.962400000000002
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 3,
+        "family": 3,
+        "start": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "final": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "fit_dimensions": {
+          "OD": 43.95352,
+          "ID": 42.485602527954676,
+          "length": 39.198,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -21.97676,
+          -19.599,
+          0.0,
+          21.97676,
+          19.599,
+          43.506136542142414
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 4,
+        "family": 4,
+        "start": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "final": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.332065,
+          "bore_diameter": 8.02525752358,
+          "face_width": 4.547666759233509
+        },
+        "start_bounds_mm": [
+          -13.99239,
+          -13.488502224157116,
+          0.0,
+          13.99239,
+          13.488502224157116,
+          11.74340675923351
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 5,
+        "family": 5,
+        "start": [
+          0.81371,
+          0.03718,
+          0.84774,
+          0.19956
+        ],
+        "final": [
+          0.81371,
+          0.02358,
+          0.84774,
+          0.19956
+        ],
+        "fit_dimensions": {
+          "base_diameter": 14.686132048608796,
+          "rim_diameter": 63.522290013908,
+          "height": 20.78504
+        },
+        "start_bounds_mm": [
+          -31.761145006954,
+          -31.437862346572597,
+          0.0,
+          31.761145006954,
+          31.437862346572597,
+          20.78504
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 6,
+        "family": 6,
+        "start": [
+          0.96237,
+          0.14488,
+          0.68854,
+          0.7743
+        ],
+        "final": [
+          0.96237,
+          0.14488,
+          0.53755,
+          0.94091
+        ],
+        "fit_dimensions": {
+          "base_width": 54.79584,
+          "base_depth": 47.02162,
+          "base_thickness": 0.65,
+          "tower_diameter": 11.1732,
+          "tower_x": -8.7673344,
+          "tower_y": -5.642594399999999
+        },
+        "start_bounds_mm": [
+          -27.39792,
+          -23.51081,
+          0.0,
+          27.39792,
+          23.51081,
+          31.262400000000007
+        ],
+        "max_bounds_delta_mm": 6.8965517172614454e-06,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 7,
+        "family": 0,
+        "start": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "final": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.2901076,
+          "bore_x": 5.53608,
+          "boss_diameter": 23.8197076,
+          "mount_plate": 1.8631780161151321
+        },
+        "start_bounds_mm": [
+          -15.377999999999998,
+          -15.377999999999998,
+          0.0,
+          15.377999999999998,
+          15.377999999999998,
+          15.15454801611513
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 8,
+        "family": 1,
+        "start": [
+          0.87234,
+          0.82209,
+          0.48314,
+          0.37729
+        ],
+        "final": [
+          0.87234,
+          0.44386,
+          0.03768,
+          0.37729
+        ],
+        "fit_dimensions": {
+          "mount_width": 51.91488,
+          "mount_depth": 46.74467,
+          "upright_height": 32.33702
+        },
+        "start_bounds_mm": [
+          -25.95744,
+          -23.372335,
+          0.0,
+          25.95744,
+          23.372335,
+          32.33702
+        ],
+        "max_bounds_delta_mm": 7.105427357601002e-15,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 9,
+        "family": 2,
+        "start": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "final": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "fit_dimensions": {
+          "cavity_width": 56.67339988607662,
+          "cavity_depth": 43.95884788607662,
+          "floor": 2.4885200569616894,
+          "port_width": 33.5356591430366,
+          "port_height": 8.21247292448
+        },
+        "start_bounds_mm": [
+          -30.82522,
+          -24.467944,
+          0.0,
+          30.82522,
+          24.467944,
+          23.216600000000003
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 10,
+        "family": 3,
+        "start": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "final": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "fit_dimensions": {
+          "OD": 51.84688,
+          "ID": 50.143626259522414,
+          "length": 53.2652,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -25.92344,
+          -26.6326,
+          0.0,
+          25.92344,
+          26.6326,
+          51.319153518627694
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 11,
+        "family": 4,
+        "start": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "final": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.3721449999999997,
+          "bore_diameter": 10.22413531546,
+          "face_width": 1.62331759850716
+        },
+        "start_bounds_mm": [
+          -14.232869999999998,
+          -13.720322164486486,
+          0.0,
+          14.232869999999998,
+          13.720322164486486,
+          16.12561759850716
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 12,
+        "family": 5,
+        "start": [
+          0.88564,
+          0.17841,
+          0.92356,
+          0.01667
+        ],
+        "final": [
+          0.88564,
+          0.0,
+          0.92356,
+          0.01667
+        ],
+        "fit_dimensions": {
+          "base_diameter": 12.321840036844797,
+          "rim_diameter": 70.767452699168,
+          "height": 14.56678
+        },
+        "start_bounds_mm": [
+          -35.383726349583995,
+          -35.02357103446558,
+          0.0,
+          35.383726349583995,
+          35.02357103446558,
+          14.56678
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 13,
+        "family": 6,
+        "start": [
+          0.88495,
+          0.23632,
+          0.89221,
+          0.33055
+        ],
+        "final": [
+          0.88495,
+          0.23632,
+          0.54075,
+          0.71837
+        ],
+        "fit_dimensions": {
+          "base_width": 52.3184,
+          "base_depth": 45.008700000000005,
+          "base_thickness": 0.8153246849380358,
+          "tower_diameter": 12.5448,
+          "tower_x": -8.370944,
+          "tower_y": 5.401044000000001
+        },
+        "start_bounds_mm": [
+          -26.1592,
+          -22.504350000000002,
+          0.0,
+          26.1592,
+          22.504350000000002,
+          27.04751089183459
+        ],
+        "max_bounds_delta_mm": 4.137931033909581e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 14,
+        "family": 0,
+        "start": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "final": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.398254296000001,
+          "bore_x": 8.987616000000001,
+          "boss_diameter": 25.968154296,
+          "mount_plate": 4.119876386407357
+        },
+        "start_bounds_mm": [
+          -24.965600000000002,
+          -24.965600000000002,
+          0.0,
+          24.965600000000002,
+          24.965600000000002,
+          29.725856386407358
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 15,
+        "family": 1,
+        "start": [
+          0.1337,
+          0.14197,
+          0.56329,
+          0.62658
+        ],
+        "final": [
+          0.1337,
+          0.05781,
+          0.04957,
+          0.62658
+        ],
+        "fit_dimensions": {
+          "mount_width": 28.2784,
+          "mount_depth": 27.90935,
+          "upright_height": 41.81004
+        },
+        "start_bounds_mm": [
+          -14.139199999999999,
+          -13.954675000000002,
+          0.0,
+          14.139199999999999,
+          13.954675000000002,
+          41.81004
+        ],
+        "max_bounds_delta_mm": 1.7763568394002505e-15,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 16,
+        "family": 2,
+        "start": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "final": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "fit_dimensions": {
+          "cavity_width": 45.95403595917625,
+          "cavity_depth": 41.07363595917625,
+          "floor": 1.6419820204118727,
+          "port_width": 36.53790348891178,
+          "port_height": 7.70227321472
+        },
+        "start_bounds_mm": [
+          -24.619,
+          -22.178800000000003,
+          0.0,
+          24.619,
+          22.178800000000003,
+          22.2572
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 17,
+        "family": 3,
+        "start": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "final": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "fit_dimensions": {
+          "clear_span": 39.830639999999995,
+          "underpass_height": 43.62964295142914,
+          "foot_width": 10.09447,
+          "depth": 29.9842
+        },
+        "start_bounds_mm": [
+          -30.009789999999995,
+          -14.992100000000004,
+          0.0,
+          30.009789999999995,
+          14.992100000000004,
+          44.16736
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 18,
+        "family": 6,
+        "start": [
+          0.05219,
+          0.01734,
+          0.61807,
+          0.46044
+        ],
+        "final": [
+          0.05219,
+          0.01734,
+          0.29387,
+          0.759
+        ],
+        "fit_dimensions": {
+          "base_width": 25.67008,
+          "base_depth": 23.35694,
+          "base_thickness": 0.65,
+          "tower_diameter": 9.2601,
+          "tower_x": -4.1072128,
+          "tower_y": -2.8028328
+        },
+        "start_bounds_mm": [
+          -12.83504,
+          -11.67847,
+          0.0,
+          12.83504,
+          11.67847,
+          23.43
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 19,
+        "family": 0,
+        "start": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "final": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.3271795976,
+          "bore_x": 0.0,
+          "boss_diameter": 19.8429795976,
+          "mount_plate": 0.6535435069245007
+        },
+        "start_bounds_mm": [
+          -20.6946,
+          -17.383464,
+          0.0,
+          20.6946,
+          17.383464,
+          13.607233506924501
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 20,
+        "family": 1,
+        "start": [
+          0.36879,
+          0.15823,
+          0.89348,
+          0.86916
+        ],
+        "final": [
+          0.36879,
+          0.22056,
+          0.0,
+          0.86916
+        ],
+        "fit_dimensions": {
+          "mount_width": 35.80128,
+          "mount_depth": 31.0637,
+          "upright_height": 51.02808
+        },
+        "start_bounds_mm": [
+          -17.90064,
+          -15.531850000000002,
+          0.0,
+          17.90064,
+          15.531850000000002,
+          51.02808
+        ],
+        "max_bounds_delta_mm": 3.552713678800501e-15,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 21,
+        "family": 2,
+        "start": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "final": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "fit_dimensions": {
+          "cavity_width": 53.22299483306846,
+          "cavity_depth": 47.09713083306847,
+          "floor": 0.5550425834657674,
+          "port_width": 43.287469220863265,
+          "port_height": 12.68572288328
+        },
+        "start_bounds_mm": [
+          -27.166539999999994,
+          -24.103608,
+          0.0,
+          27.166539999999994,
+          24.103608,
+          30.682099999999995
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 22,
+        "family": 3,
+        "start": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "final": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "fit_dimensions": {
+          "OD": 45.14692,
+          "ID": 34.89826913343338,
+          "length": 36.4152,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -22.57346,
+          -18.2076,
+          0.0,
+          22.57346,
+          18.2076,
+          44.687389450883124
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 23,
+        "family": 6,
+        "start": [
+          0.21007,
+          0.91468,
+          0.99546,
+          0.60725
+        ],
+        "final": [
+          0.21007,
+          0.91468,
+          0.65376,
+          0.9843
+        ],
+        "fit_dimensions": {
+          "base_width": 30.72224,
+          "base_depth": 27.46182,
+          "base_thickness": 4.789366202945845,
+          "tower_diameter": 22.7202,
+          "tower_x": 4.9155584,
+          "tower_y": 3.2954184
+        },
+        "start_bounds_mm": [
+          -15.818389199999999,
+          -14.106921477496993,
+          0.0,
+          15.818389199999999,
+          14.106921477496993,
+          38.83417309949757
+        ],
+        "max_bounds_delta_mm": 3.4482758621834364e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 24,
+        "family": 0,
+        "start": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "final": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 19.358154471599995,
+          "bore_x": 0.0,
+          "boss_diameter": 27.695054471599995,
+          "mount_plate": 0.8097470676792933
+        },
+        "start_bounds_mm": [
+          -30.836599999999997,
+          -25.902743999999995,
+          0.0,
+          30.836599999999997,
+          25.902743999999995,
+          13.073377067679292
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 25,
+        "family": 1,
+        "start": [
+          0.03831,
+          0.5029,
+          0.33143,
+          0.90271
+        ],
+        "final": [
+          0.03831,
+          0.7118,
+          0.0,
+          0.90271
+        ],
+        "fit_dimensions": {
+          "mount_width": 25.22592,
+          "mount_depth": 25.476905,
+          "upright_height": 52.30298
+        },
+        "start_bounds_mm": [
+          -12.612960000000001,
+          -12.7384525,
+          0.0,
+          12.612960000000001,
+          12.7384525,
+          52.30298
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 26,
+        "family": 2,
+        "start": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "final": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "fit_dimensions": {
+          "cavity_width": 58.64359382918186,
+          "cavity_depth": 46.28535382918186,
+          "floor": 0.7746030854090699,
+          "port_width": 33.07457240844385,
+          "port_height": 16.59337559072
+        },
+        "start_bounds_mm": [
+          -30.0964,
+          -23.91727999999999,
+          0.0,
+          30.0964,
+          23.91727999999999,
+          36.23779999999999
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 27,
+        "family": 3,
+        "start": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "final": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "fit_dimensions": {
+          "OD": 23.37448,
+          "ID": 22.303192187270042,
+          "length": 42.8484,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -11.68724,
+          -21.4242,
+          0.0,
+          11.68724,
+          21.4242,
+          23.136561496817027
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 28,
+        "family": 6,
+        "start": [
+          0.22278,
+          0.27749,
+          0.97224,
+          0.85982
+        ],
+        "final": [
+          0.22278,
+          0.27749,
+          0.88949,
+          0.95113
+        ],
+        "fit_dimensions": {
+          "base_width": 31.12896,
+          "base_depth": 27.792279999999998,
+          "base_thickness": 0.9078171609210185,
+          "tower_diameter": 13.16235,
+          "tower_x": -4.9806336,
+          "tower_y": 3.3350736
+        },
+        "start_bounds_mm": [
+          -15.56448,
+          -13.896139999999999,
+          0.0,
+          15.56448,
+          13.896139999999999,
+          39.4915826781624
+        ],
+        "max_bounds_delta_mm": 6.896551724366873e-06,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 29,
+        "family": 0,
+        "start": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "final": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 13.24543108,
+          "bore_x": 6.73128,
+          "boss_diameter": 21.613631079999998,
+          "mount_plate": 0.8163894067021692
+        },
+        "start_bounds_mm": [
+          -18.698,
+          -17.677377951189378,
+          0.0,
+          18.698,
+          17.677377951189378,
+          20.65093940670217
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 30,
+        "family": 1,
+        "start": [
+          0.79221,
+          0.19432,
+          0.28179,
+          0.78608
+        ],
+        "final": [
+          0.79221,
+          0.37353,
+          0.05683,
+          0.78608
+        ],
+        "fit_dimensions": {
+          "mount_width": 49.350719999999995,
+          "mount_depth": 43.7663,
+          "upright_height": 47.87104
+        },
+        "start_bounds_mm": [
+          -24.675359999999998,
+          -21.88315,
+          0.0,
+          24.675359999999998,
+          21.88315,
+          47.87104
+        ],
+        "max_bounds_delta_mm": 7.105427357601002e-15,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 31,
+        "family": 6,
+        "start": [
+          0.17065,
+          0.1976,
+          0.70776,
+          0.93607
+        ],
+        "final": [
+          0.17065,
+          0.1976,
+          0.66122,
+          0.98742
+        ],
+        "fit_dimensions": {
+          "base_width": 29.4608,
+          "base_depth": 26.4369,
+          "base_thickness": 0.7369532946715714,
+          "tower_diameter": 11.964,
+          "tower_x": 4.713728,
+          "tower_y": -3.172428
+        },
+        "start_bounds_mm": [
+          -14.7304,
+          -13.21845,
+          0.0,
+          14.7304,
+          13.21845,
+          35.00891881191295
+        ],
+        "max_bounds_delta_mm": 8.965517240966392e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 32,
+        "family": 0,
+        "start": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "final": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 16.88767562,
+          "bore_x": 8.209512,
+          "boss_diameter": 31.91077562,
+          "mount_plate": 4.637203648574045
+        },
+        "start_bounds_mm": [
+          -22.8042,
+          -22.8042,
+          0.0,
+          22.8042,
+          22.8042,
+          26.712033648574046
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 33,
+        "family": 1,
+        "start": [
+          0.77624,
+          0.04163,
+          0.89227,
+          0.96292
+        ],
+        "final": [
+          0.77624,
+          0.09162,
+          0.11186,
+          0.96292
+        ],
+        "fit_dimensions": {
+          "mount_width": 48.83968,
+          "mount_depth": 44.29412000000001,
+          "upright_height": 54.59096
+        },
+        "start_bounds_mm": [
+          -24.41984,
+          -22.147060000000003,
+          0.0,
+          24.41984,
+          22.147060000000003,
+          54.59096
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": false
+      },
+      {
+        "id": 34,
+        "family": 0,
+        "start": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "final": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.675331195999998,
+          "bore_x": 0.0,
+          "boss_diameter": 20.043731196,
+          "mount_plate": 0.8164320244811042
+        },
+        "start_bounds_mm": [
+          -15.337200000000001,
+          -15.337200000000001,
+          0.0,
+          15.337200000000001,
+          15.337200000000001,
+          7.133702024481104
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      }
+    ],
+    "retained": 6,
+    "max_bounds_delta_mm": 8.965517240966392e-05,
+    "envelope_rejections": 63
+  },
+  "dinov2_forma_jepa": {
+    "n_parts": 35,
+    "initial_pass_pct": 0.0,
+    "final_pass_pct": 20.0,
+    "n_repaired_pass": 7,
+    "iter_pass_rates_pct": [
+      0.0,
+      17.14,
+      17.14,
+      17.14,
+      20.0,
+      20.0
+    ],
+    "defect_elimination": {
+      "overhangs": {
+        "initial_count": 10,
+        "eliminated_count": 3,
+        "elimination_pct": 30.0
+      },
+      "bridges": {
+        "initial_count": 25,
+        "eliminated_count": 4,
+        "elimination_pct": 16.0
+      },
+      "thin_wall": {
+        "initial_count": 19,
+        "eliminated_count": 2,
+        "elimination_pct": 10.5
+      },
+      "bed_adhesion": {
+        "initial_count": 4,
+        "eliminated_count": 0,
+        "elimination_pct": 0.0
+      },
+      "floating_islands": {
+        "initial_count": 10,
+        "eliminated_count": 5,
+        "elimination_pct": 50.0
+      }
+    },
+    "mean_min_wall_recovery_mm": 0.091,
+    "mean_min_wall_recovery_thin_parts_mm": 0.068,
+    "mean_overhang_reduction_mm2": 4.11,
+    "median_volume_overhead_pct": 0.0,
+    "sec_per_part": 0.79,
+    "loop_total_sec": 27.65,
+    "exp8_passes": 31,
+    "parts": [
+      {
+        "id": 0,
+        "family": 0,
+        "start": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "final": [
+          0.93776,
+          0.16539,
+          0.47705,
+          0.62683
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 15.653527254399998,
+          "bore_x": 0.0,
+          "boss_diameter": 23.307427254399997,
+          "mount_plate": 0.677530228813842
+        },
+        "start_bounds_mm": [
+          -31.75519999999999,
+          -26.674367999999998,
+          0.0,
+          31.75519999999999,
+          26.674367999999998,
+          18.690960228813836
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 1,
+        "family": 1,
+        "start": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "final": [
+          0.99929,
+          0.57531,
+          0.79462,
+          0.7956
+        ],
+        "fit_dimensions": {
+          "mount_width": 55.97728,
+          "mount_depth": 49.981895,
+          "upright_height": 48.2328
+        },
+        "start_bounds_mm": [
+          -27.988639999999997,
+          -24.9909475,
+          0.0,
+          27.988639999999997,
+          24.9909475,
+          49.19593318361399
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 2,
+        "family": 2,
+        "start": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "final": [
+          0.98232,
+          0.22528,
+          0.95129,
+          0.13208
+        ],
+        "fit_dimensions": {
+          "cavity_width": 59.779187550034806,
+          "cavity_depth": 51.9347715500348,
+          "floor": 0.7921662249825975,
+          "port_width": 46.439084067545004,
+          "port_height": 5.59886571008
+        },
+        "start_bounds_mm": [
+          -30.68176,
+          -26.759552,
+          0.0,
+          30.68176,
+          26.759552,
+          17.962400000000002
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 3,
+        "family": 3,
+        "start": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "final": [
+          0.60982,
+          0.19604,
+          0.91748,
+          0.57995
+        ],
+        "fit_dimensions": {
+          "OD": 43.95352,
+          "ID": 42.485602527954676,
+          "length": 39.198,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -21.97676,
+          -19.599,
+          0.0,
+          21.97676,
+          19.599,
+          43.506136542142414
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 4,
+        "family": 4,
+        "start": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "final": [
+          0.55471,
+          0.89484,
+          0.61853,
+          0.19143
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.332065,
+          "bore_diameter": 8.02525752358,
+          "face_width": 4.547666759233509
+        },
+        "start_bounds_mm": [
+          -13.99239,
+          -13.488502224157116,
+          0.0,
+          13.99239,
+          13.488502224157116,
+          11.74340675923351
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 5,
+        "family": 5,
+        "start": [
+          0.81371,
+          0.03718,
+          0.84774,
+          0.19956
+        ],
+        "final": [
+          0.81371,
+          0.01721,
+          0.84774,
+          0.19956
+        ],
+        "fit_dimensions": {
+          "base_diameter": 14.686132048608796,
+          "rim_diameter": 63.522290013908,
+          "height": 20.78504
+        },
+        "start_bounds_mm": [
+          -31.761145006954,
+          -31.437862346572597,
+          0.0,
+          31.761145006954,
+          31.437862346572597,
+          20.78504
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 6,
+        "family": 6,
+        "start": [
+          0.96237,
+          0.14488,
+          0.68854,
+          0.7743
+        ],
+        "final": [
+          0.96237,
+          0.14488,
+          0.50227,
+          0.97984
+        ],
+        "fit_dimensions": {
+          "base_width": 54.79584,
+          "base_depth": 47.02162,
+          "base_thickness": 0.65,
+          "tower_diameter": 11.1732,
+          "tower_x": -8.7673344,
+          "tower_y": -5.642594399999999
+        },
+        "start_bounds_mm": [
+          -27.39792,
+          -23.51081,
+          0.0,
+          27.39792,
+          23.51081,
+          31.262400000000007
+        ],
+        "max_bounds_delta_mm": 1.3793103445181032e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 7,
+        "family": 0,
+        "start": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "final": [
+          0.1189,
+          0.55296,
+          0.6842,
+          0.40197
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.2901076,
+          "bore_x": 5.53608,
+          "boss_diameter": 23.8197076,
+          "mount_plate": 1.8631780161151321
+        },
+        "start_bounds_mm": [
+          -15.377999999999998,
+          -15.377999999999998,
+          0.0,
+          15.377999999999998,
+          15.377999999999998,
+          15.15454801611513
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 8,
+        "family": 1,
+        "start": [
+          0.87234,
+          0.82209,
+          0.48314,
+          0.37729
+        ],
+        "final": [
+          0.87234,
+          0.99143,
+          0.0,
+          0.37729
+        ],
+        "fit_dimensions": {
+          "mount_width": 51.91488,
+          "mount_depth": 46.74467,
+          "upright_height": 32.33702
+        },
+        "start_bounds_mm": [
+          -25.95744,
+          -23.372335,
+          0.0,
+          25.95744,
+          23.372335,
+          32.33702
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 9,
+        "family": 2,
+        "start": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "final": [
+          0.99029,
+          0.66384,
+          0.7411,
+          0.30722
+        ],
+        "fit_dimensions": {
+          "cavity_width": 56.67339988607662,
+          "cavity_depth": 43.95884788607662,
+          "floor": 2.4885200569616894,
+          "port_width": 33.5356591430366,
+          "port_height": 8.21247292448
+        },
+        "start_bounds_mm": [
+          -30.82522,
+          -24.467944,
+          0.0,
+          30.82522,
+          24.467944,
+          23.216600000000003
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 10,
+        "family": 3,
+        "start": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "final": [
+          0.82908,
+          0.25301,
+          0.9973,
+          0.93163
+        ],
+        "fit_dimensions": {
+          "OD": 51.84688,
+          "ID": 50.143626259522414,
+          "length": 53.2652,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -25.92344,
+          -26.6326,
+          0.0,
+          25.92344,
+          26.6326,
+          51.319153518627694
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 11,
+        "family": 4,
+        "start": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "final": [
+          0.58143,
+          0.50016,
+          0.96467,
+          0.59735
+        ],
+        "fit_dimensions": {
+          "teeth": 10,
+          "module": 2.3721449999999997,
+          "bore_diameter": 10.22413531546,
+          "face_width": 1.62331759850716
+        },
+        "start_bounds_mm": [
+          -14.232869999999998,
+          -13.720322164486486,
+          0.0,
+          14.232869999999998,
+          13.720322164486486,
+          16.12561759850716
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 12,
+        "family": 5,
+        "start": [
+          0.88564,
+          0.17841,
+          0.92356,
+          0.01667
+        ],
+        "final": [
+          0.88564,
+          0.70475,
+          0.92356,
+          0.01667
+        ],
+        "fit_dimensions": {
+          "base_diameter": 12.321840036844797,
+          "rim_diameter": 70.767452699168,
+          "height": 14.56678
+        },
+        "start_bounds_mm": [
+          -35.383726349583995,
+          -35.02357103446558,
+          0.0,
+          35.383726349583995,
+          35.02357103446558,
+          14.56678
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 13,
+        "family": 6,
+        "start": [
+          0.88495,
+          0.23632,
+          0.89221,
+          0.33055
+        ],
+        "final": [
+          0.88495,
+          0.23632,
+          0.27246,
+          0.93161
+        ],
+        "fit_dimensions": {
+          "base_width": 52.3184,
+          "base_depth": 45.008700000000005,
+          "base_thickness": 0.8153246849380358,
+          "tower_diameter": 12.5448,
+          "tower_x": -8.370944,
+          "tower_y": 5.401044000000001
+        },
+        "start_bounds_mm": [
+          -26.1592,
+          -22.504350000000002,
+          0.0,
+          26.1592,
+          22.504350000000002,
+          27.04751089183459
+        ],
+        "max_bounds_delta_mm": 1.3793103441628318e-05,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 14,
+        "family": 0,
+        "start": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "final": [
+          0.59828,
+          0.85699,
+          0.29941,
+          0.98838
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.398254296000001,
+          "bore_x": 8.987616000000001,
+          "boss_diameter": 25.968154296,
+          "mount_plate": 4.119876386407357
+        },
+        "start_bounds_mm": [
+          -24.965600000000002,
+          -24.965600000000002,
+          0.0,
+          24.965600000000002,
+          24.965600000000002,
+          29.725856386407358
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 15,
+        "family": 1,
+        "start": [
+          0.1337,
+          0.14197,
+          0.56329,
+          0.62658
+        ],
+        "final": [
+          0.1337,
+          0.48018,
+          0.04762,
+          0.62658
+        ],
+        "fit_dimensions": {
+          "mount_width": 28.2784,
+          "mount_depth": 27.90935,
+          "upright_height": 41.81004
+        },
+        "start_bounds_mm": [
+          -14.139199999999999,
+          -13.954675000000002,
+          0.0,
+          14.139199999999999,
+          13.954675000000002,
+          41.81004
+        ],
+        "max_bounds_delta_mm": 1.7763568394002505e-15,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 16,
+        "family": 2,
+        "start": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "final": [
+          0.6455,
+          0.50454,
+          0.97112,
+          0.27524
+        ],
+        "fit_dimensions": {
+          "cavity_width": 45.95403595917625,
+          "cavity_depth": 41.07363595917625,
+          "floor": 1.6419820204118727,
+          "port_width": 36.53790348891178,
+          "port_height": 7.70227321472
+        },
+        "start_bounds_mm": [
+          -24.619,
+          -22.178800000000003,
+          0.0,
+          24.619,
+          22.178800000000003,
+          22.2572
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 17,
+        "family": 3,
+        "start": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "final": [
+          0.79921,
+          0.07684,
+          0.89028,
+          0.88023
+        ],
+        "fit_dimensions": {
+          "clear_span": 39.830639999999995,
+          "underpass_height": 43.62964295142914,
+          "foot_width": 10.09447,
+          "depth": 29.9842
+        },
+        "start_bounds_mm": [
+          -30.009789999999995,
+          -14.992100000000004,
+          0.0,
+          30.009789999999995,
+          14.992100000000004,
+          44.16736
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 18,
+        "family": 6,
+        "start": [
+          0.05219,
+          0.01734,
+          0.61807,
+          0.46044
+        ],
+        "final": [
+          0.05219,
+          0.01734,
+          0.29387,
+          0.759
+        ],
+        "fit_dimensions": {
+          "base_width": 25.67008,
+          "base_depth": 23.35694,
+          "base_thickness": 0.65,
+          "tower_diameter": 9.2601,
+          "tower_x": -4.1072128,
+          "tower_y": -2.8028328
+        },
+        "start_bounds_mm": [
+          -12.83504,
+          -11.67847,
+          0.0,
+          12.83504,
+          11.67847,
+          23.43
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 19,
+        "family": 0,
+        "start": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "final": [
+          0.38473,
+          0.15158,
+          0.5709,
+          0.38589
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 12.3271795976,
+          "bore_x": 0.0,
+          "boss_diameter": 19.8429795976,
+          "mount_plate": 0.6535435069245007
+        },
+        "start_bounds_mm": [
+          -20.6946,
+          -17.383464,
+          0.0,
+          20.6946,
+          17.383464,
+          13.607233506924501
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 20,
+        "family": 1,
+        "start": [
+          0.36879,
+          0.15823,
+          0.89348,
+          0.86916
+        ],
+        "final": [
+          0.36879,
+          0.43371,
+          0.70208,
+          0.86916
+        ],
+        "fit_dimensions": {
+          "mount_width": 35.80128,
+          "mount_depth": 31.0637,
+          "upright_height": 51.02808
+        },
+        "start_bounds_mm": [
+          -17.90064,
+          -15.531850000000002,
+          0.0,
+          17.90064,
+          15.531850000000002,
+          51.02808
+        ],
+        "max_bounds_delta_mm": 1.7763568394002505e-15,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 21,
+        "family": 2,
+        "start": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "final": [
+          0.78703,
+          0.08899,
+          0.99238,
+          0.55607
+        ],
+        "fit_dimensions": {
+          "cavity_width": 53.22299483306846,
+          "cavity_depth": 47.09713083306847,
+          "floor": 0.5550425834657674,
+          "port_width": 43.287469220863265,
+          "port_height": 12.68572288328
+        },
+        "start_bounds_mm": [
+          -27.166539999999994,
+          -24.103608,
+          0.0,
+          27.166539999999994,
+          24.103608,
+          30.682099999999995
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 22,
+        "family": 3,
+        "start": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "final": [
+          0.64297,
+          0.94058,
+          0.90275,
+          0.51038
+        ],
+        "fit_dimensions": {
+          "OD": 45.14692,
+          "ID": 34.89826913343338,
+          "length": 36.4152,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -22.57346,
+          -18.2076,
+          0.0,
+          22.57346,
+          18.2076,
+          44.687389450883124
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 23,
+        "family": 6,
+        "start": [
+          0.21007,
+          0.91468,
+          0.99546,
+          0.60725
+        ],
+        "final": [
+          0.21007,
+          0.91468,
+          0.78707,
+          0.8372
+        ],
+        "fit_dimensions": {
+          "base_width": 30.72224,
+          "base_depth": 27.46182,
+          "base_thickness": 4.789366202945845,
+          "tower_diameter": 22.7202,
+          "tower_x": 4.9155584,
+          "tower_y": 3.2954184
+        },
+        "start_bounds_mm": [
+          -15.818389199999999,
+          -14.106921477496993,
+          0.0,
+          15.818389199999999,
+          14.106921477496993,
+          38.83417309949757
+        ],
+        "max_bounds_delta_mm": 4.827586207056811e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 24,
+        "family": 0,
+        "start": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "final": [
+          0.89183,
+          0.23369,
+          0.67765,
+          0.35303
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 19.358154471599995,
+          "bore_x": 0.0,
+          "boss_diameter": 27.695054471599995,
+          "mount_plate": 0.8097470676792933
+        },
+        "start_bounds_mm": [
+          -30.836599999999997,
+          -25.902743999999995,
+          0.0,
+          30.836599999999997,
+          25.902743999999995,
+          13.073377067679292
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 25,
+        "family": 1,
+        "start": [
+          0.03831,
+          0.5029,
+          0.33143,
+          0.90271
+        ],
+        "final": [
+          0.03831,
+          0.62375,
+          0.0,
+          0.90271
+        ],
+        "fit_dimensions": {
+          "mount_width": 25.22592,
+          "mount_depth": 25.476905,
+          "upright_height": 52.30298
+        },
+        "start_bounds_mm": [
+          -12.612960000000001,
+          -12.7384525,
+          0.0,
+          12.612960000000001,
+          12.7384525,
+          52.30298
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 26,
+        "family": 2,
+        "start": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "final": [
+          0.9498,
+          0.21669,
+          0.71055,
+          0.74126
+        ],
+        "fit_dimensions": {
+          "cavity_width": 58.64359382918186,
+          "cavity_depth": 46.28535382918186,
+          "floor": 0.7746030854090699,
+          "port_width": 33.07457240844385,
+          "port_height": 16.59337559072
+        },
+        "start_bounds_mm": [
+          -30.0964,
+          -23.91727999999999,
+          0.0,
+          30.0964,
+          23.91727999999999,
+          36.23779999999999
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 27,
+        "family": 3,
+        "start": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "final": [
+          0.03818,
+          0.07536,
+          0.63003,
+          0.67121
+        ],
+        "fit_dimensions": {
+          "OD": 23.37448,
+          "ID": 22.303192187270042,
+          "length": 42.8484,
+          "sideways": 1
+        },
+        "start_bounds_mm": [
+          -11.68724,
+          -21.4242,
+          0.0,
+          11.68724,
+          21.4242,
+          23.136561496817027
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 28,
+        "family": 6,
+        "start": [
+          0.22278,
+          0.27749,
+          0.97224,
+          0.85982
+        ],
+        "final": [
+          0.22278,
+          0.27749,
+          1.0,
+          0.82919
+        ],
+        "fit_dimensions": {
+          "base_width": 31.12896,
+          "base_depth": 27.792279999999998,
+          "base_thickness": 0.9078171609210185,
+          "tower_diameter": 13.16235,
+          "tower_x": -4.9806336,
+          "tower_y": 3.3350736
+        },
+        "start_bounds_mm": [
+          -15.56448,
+          -13.896139999999999,
+          0.0,
+          15.56448,
+          13.896139999999999,
+          39.4915826781624
+        ],
+        "max_bounds_delta_mm": 3.448275861472894e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 29,
+        "family": 0,
+        "start": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "final": [
+          0.2849,
+          0.23682,
+          0.7565,
+          0.71355
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 13.24543108,
+          "bore_x": 6.73128,
+          "boss_diameter": 21.613631079999998,
+          "mount_plate": 0.8163894067021692
+        },
+        "start_bounds_mm": [
+          -18.698,
+          -17.677377951189378,
+          0.0,
+          18.698,
+          17.677377951189378,
+          20.65093940670217
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": false
+      },
+      {
+        "id": 30,
+        "family": 1,
+        "start": [
+          0.79221,
+          0.19432,
+          0.28179,
+          0.78608
+        ],
+        "final": [
+          0.79221,
+          0.01314,
+          0.10061,
+          0.78608
+        ],
+        "fit_dimensions": {
+          "mount_width": 49.350719999999995,
+          "mount_depth": 43.7663,
+          "upright_height": 47.87104
+        },
+        "start_bounds_mm": [
+          -24.675359999999998,
+          -21.88315,
+          0.0,
+          24.675359999999998,
+          21.88315,
+          47.87104
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": true
+      },
+      {
+        "id": 31,
+        "family": 6,
+        "start": [
+          0.17065,
+          0.1976,
+          0.70776,
+          0.93607
+        ],
+        "final": [
+          0.17065,
+          0.1976,
+          0.66122,
+          0.98742
+        ],
+        "fit_dimensions": {
+          "base_width": 29.4608,
+          "base_depth": 26.4369,
+          "base_thickness": 0.7369532946715714,
+          "tower_diameter": 11.964,
+          "tower_x": 4.713728,
+          "tower_y": -3.172428
+        },
+        "start_bounds_mm": [
+          -14.7304,
+          -13.21845,
+          0.0,
+          14.7304,
+          13.21845,
+          35.00891881191295
+        ],
+        "max_bounds_delta_mm": 8.965517240966392e-05,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 32,
+        "family": 0,
+        "start": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "final": [
+          0.49021,
+          0.90231,
+          0.6561,
+          0.82023
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 16.88767562,
+          "bore_x": 8.209512,
+          "boss_diameter": 31.91077562,
+          "mount_plate": 4.637203648574045
+        },
+        "start_bounds_mm": [
+          -22.8042,
+          -22.8042,
+          0.0,
+          22.8042,
+          22.8042,
+          26.712033648574046
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      },
+      {
+        "id": 33,
+        "family": 1,
+        "start": [
+          0.77624,
+          0.04163,
+          0.89227,
+          0.96292
+        ],
+        "final": [
+          0.77624,
+          0.0,
+          0.10407,
+          0.96292
+        ],
+        "fit_dimensions": {
+          "mount_width": 48.83968,
+          "mount_depth": 44.29412000000001,
+          "upright_height": 54.59096
+        },
+        "start_bounds_mm": [
+          -24.41984,
+          -22.147060000000003,
+          0.0,
+          24.41984,
+          22.147060000000003,
+          54.59096
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": true,
+        "exp8_pass": false
+      },
+      {
+        "id": 34,
+        "family": 0,
+        "start": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "final": [
+          0.11686,
+          0.23684,
+          0.62393,
+          0.06987
+        ],
+        "fit_dimensions": {
+          "bore_diameter": 11.675331195999998,
+          "bore_x": 0.0,
+          "boss_diameter": 20.043731196,
+          "mount_plate": 0.8164320244811042
+        },
+        "start_bounds_mm": [
+          -15.337200000000001,
+          -15.337200000000001,
+          0.0,
+          15.337200000000001,
+          15.337200000000001,
+          7.133702024481104
+        ],
+        "max_bounds_delta_mm": 0.0,
+        "max_interface_delta": 0.0,
+        "pass": false,
+        "exp8_pass": true
+      }
+    ],
+    "retained": 6,
+    "max_bounds_delta_mm": 8.965517240966392e-05,
+    "envelope_rejections": 64
+  }
+}

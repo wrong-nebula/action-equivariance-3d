@@ -1,0 +1,24 @@
+[
+  {
+    "task": "thin_wall",
+    "index": 308,
+    "name": "common3d_cow.obj",
+    "size_mm": 62.0,
+    "pose": 2,
+    "camera": 2,
+    "faces": 5804,
+    "thin_faces": 556,
+    "bridge_faces": 35
+  },
+  {
+    "task": "unsupported_span",
+    "index": 260,
+    "name": "common3d_beetle.obj",
+    "size_mm": 62.0,
+    "pose": 2,
+    "camera": 2,
+    "faces": 2053,
+    "thin_faces": 173,
+    "bridge_faces": 70
+  }
+]

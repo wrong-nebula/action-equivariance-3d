@@ -1,0 +1,1348 @@
+{
+  "level": {
+    "test": {
+      "parts": 384,
+      "policies": {
+        "trained": {
+          "mean_value": 1271.7604166666667,
+          "mean_oracle_fraction": 0.8385925498536589,
+          "positive": 384,
+          "best": 224,
+          "positive_blind": 192,
+          "histogram": [
+            124,
+            74,
+            94,
+            92
+          ]
+        },
+        "random": {
+          "mean_value": 1198.6614583333333,
+          "mean_oracle_fraction": 0.795221576504085,
+          "positive": 384,
+          "best": 194,
+          "positive_blind": 192,
+          "histogram": [
+            92,
+            64,
+            108,
+            120
+          ]
+        },
+        "fixed": {
+          "mean_value": 712.9322916666666,
+          "mean_oracle_fraction": 0.5298082081196328,
+          "positive": 384,
+          "best": 104,
+          "positive_blind": 192,
+          "histogram": [
+            384,
+            0,
+            0,
+            0
+          ]
+        },
+        "uniform": {
+          "mean_value": 741.625,
+          "mean_oracle_fraction": 0.5155707368108843,
+          "positive": 384,
+          "best": 90,
+          "positive_blind": 192,
+          "histogram": [
+            94,
+            114,
+            72,
+            104
+          ]
+        },
+        "task_trained": {
+          "mean_value": 1084.0885416666667,
+          "mean_oracle_fraction": 0.7293309009320836,
+          "positive": 384,
+          "best": 176,
+          "positive_blind": 192,
+          "histogram": [
+            94,
+            140,
+            78,
+            72
+          ]
+        },
+        "task_random": {
+          "mean_value": 844.40625,
+          "mean_oracle_fraction": 0.6082438602329977,
+          "positive": 384,
+          "best": 126,
+          "positive_blind": 192,
+          "histogram": [
+            82,
+            116,
+            130,
+            56
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 214,
+          "blind": 125,
+          "through": 89
+        },
+        "trained.random": {
+          "correct": 209,
+          "blind": 127,
+          "through": 82
+        },
+        "random.trained": {
+          "correct": 210,
+          "blind": 123,
+          "through": 87
+        },
+        "random.random": {
+          "correct": 207,
+          "blind": 128,
+          "through": 79
+        },
+        "fixed.trained": {
+          "correct": 207,
+          "blind": 132,
+          "through": 75
+        },
+        "fixed.random": {
+          "correct": 200,
+          "blind": 132,
+          "through": 68
+        },
+        "uniform.trained": {
+          "correct": 198,
+          "blind": 133,
+          "through": 65
+        },
+        "uniform.random": {
+          "correct": 197,
+          "blind": 140,
+          "through": 57
+        },
+        "task_trained.trained": {
+          "correct": 209,
+          "blind": 137,
+          "through": 72
+        },
+        "task_trained.random": {
+          "correct": 203,
+          "blind": 134,
+          "through": 69
+        },
+        "task_random.trained": {
+          "correct": 205,
+          "blind": 121,
+          "through": 84
+        },
+        "task_random.random": {
+          "correct": 199,
+          "blind": 141,
+          "through": 58
+        },
+        "first.trained": {
+          "correct": 192
+        },
+        "first.random": {
+          "correct": 192
+        }
+      },
+      "uniform_expected_positive": 0.9986979166666666,
+      "uniform_expected_oracle_fraction": 0.5317384263202592,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            0.018229166666666668,
+            -0.013020833333333334,
+            0.049479166666666664
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            0.010416666666666666,
+            0.0,
+            0.0234375
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.018229166666666668,
+            -0.0078125,
+            0.044270833333333336
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.041666666666666664,
+            0.015625,
+            0.06770833333333333
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            0.013020833333333334,
+            -0.018229166666666668,
+            0.044270833333333336
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.057291666666666664,
+            0.03125,
+            0.08333333333333333
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            0.043370973349573995,
+            0.009434243623141833,
+            0.07889654151469745
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.3087843417340262,
+            0.25479288519857507,
+            0.3618874563492487
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.32302181304277455,
+            0.2619945907451711,
+            0.38407504615231997
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "confirmation": {
+      "parts": 384,
+      "policies": {
+        "trained": {
+          "mean_value": 1808.4947916666667,
+          "mean_oracle_fraction": 0.8185965334829833,
+          "positive": 384,
+          "best": 244,
+          "positive_blind": 192,
+          "histogram": [
+            106,
+            74,
+            108,
+            96
+          ]
+        },
+        "random": {
+          "mean_value": 1840.6822916666667,
+          "mean_oracle_fraction": 0.8382257282750651,
+          "positive": 384,
+          "best": 252,
+          "positive_blind": 192,
+          "histogram": [
+            100,
+            56,
+            128,
+            100
+          ]
+        },
+        "fixed": {
+          "mean_value": 954.625,
+          "mean_oracle_fraction": 0.47080597884016573,
+          "positive": 384,
+          "best": 80,
+          "positive_blind": 192,
+          "histogram": [
+            384,
+            0,
+            0,
+            0
+          ]
+        },
+        "uniform": {
+          "mean_value": 1183.3489583333333,
+          "mean_oracle_fraction": 0.5578158174947109,
+          "positive": 384,
+          "best": 118,
+          "positive_blind": 192,
+          "histogram": [
+            106,
+            106,
+            84,
+            88
+          ]
+        },
+        "task_trained": {
+          "mean_value": 1539.0572916666667,
+          "mean_oracle_fraction": 0.6977521593509509,
+          "positive": 384,
+          "best": 182,
+          "positive_blind": 192,
+          "histogram": [
+            82,
+            114,
+            52,
+            136
+          ]
+        },
+        "task_random": {
+          "mean_value": 1450.6197916666667,
+          "mean_oracle_fraction": 0.6258861793806936,
+          "positive": 384,
+          "best": 144,
+          "positive_blind": 192,
+          "histogram": [
+            132,
+            180,
+            68,
+            4
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 221,
+          "blind": 111,
+          "through": 110
+        },
+        "trained.random": {
+          "correct": 207,
+          "blind": 118,
+          "through": 89
+        },
+        "random.trained": {
+          "correct": 222,
+          "blind": 116,
+          "through": 106
+        },
+        "random.random": {
+          "correct": 208,
+          "blind": 112,
+          "through": 96
+        },
+        "fixed.trained": {
+          "correct": 208,
+          "blind": 137,
+          "through": 71
+        },
+        "fixed.random": {
+          "correct": 200,
+          "blind": 131,
+          "through": 69
+        },
+        "uniform.trained": {
+          "correct": 202,
+          "blind": 129,
+          "through": 73
+        },
+        "uniform.random": {
+          "correct": 204,
+          "blind": 127,
+          "through": 77
+        },
+        "task_trained.trained": {
+          "correct": 218,
+          "blind": 132,
+          "through": 86
+        },
+        "task_trained.random": {
+          "correct": 208,
+          "blind": 128,
+          "through": 80
+        },
+        "task_random.trained": {
+          "correct": 212,
+          "blind": 119,
+          "through": 93
+        },
+        "task_random.random": {
+          "correct": 207,
+          "blind": 105,
+          "through": 102
+        },
+        "first.trained": {
+          "correct": 192
+        },
+        "first.random": {
+          "correct": 192
+        }
+      },
+      "uniform_expected_positive": 0.9986979166666666,
+      "uniform_expected_oracle_fraction": 0.5030611154797693,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            0.033854166666666664,
+            -0.005208333333333333,
+            0.0703125
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            -0.0026041666666666665,
+            -0.020833333333333332,
+            0.013020833333333334
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.033854166666666664,
+            0.0078125,
+            0.059895833333333336
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.049479166666666664,
+            0.020833333333333332,
+            0.078125
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            0.036458333333333336,
+            0.0,
+            0.07291666666666667
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.07552083333333333,
+            0.046875,
+            0.10416666666666667
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            -0.019629194792081844,
+            -0.056341754331616915,
+            0.01764364093006777
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.34779055464281755,
+            0.28958125716296407,
+            0.4055921547873972
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.2607807159882724,
+            0.19882262983263926,
+            0.3230949388465316
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "reconstruction": {
+      "parts": 128,
+      "policies": {
+        "trained": {
+          "mean_value": 1463.609375,
+          "mean_oracle_fraction": 0.8173096727671686,
+          "positive": 128,
+          "best": 66,
+          "positive_blind": 64,
+          "histogram": [
+            34,
+            36,
+            24,
+            34
+          ]
+        },
+        "random": {
+          "mean_value": 1367.109375,
+          "mean_oracle_fraction": 0.7771961620407841,
+          "positive": 128,
+          "best": 64,
+          "positive_blind": 64,
+          "histogram": [
+            38,
+            26,
+            42,
+            22
+          ]
+        },
+        "fixed": {
+          "mean_value": 736.734375,
+          "mean_oracle_fraction": 0.46865187746449743,
+          "positive": 128,
+          "best": 20,
+          "positive_blind": 64,
+          "histogram": [
+            128,
+            0,
+            0,
+            0
+          ]
+        },
+        "uniform": {
+          "mean_value": 820.4375,
+          "mean_oracle_fraction": 0.5228976195689286,
+          "positive": 128,
+          "best": 28,
+          "positive_blind": 64,
+          "histogram": [
+            24,
+            40,
+            36,
+            28
+          ]
+        },
+        "task_trained": {
+          "mean_value": 1246.109375,
+          "mean_oracle_fraction": 0.7589046817836266,
+          "positive": 128,
+          "best": 64,
+          "positive_blind": 64,
+          "histogram": [
+            30,
+            50,
+            14,
+            34
+          ]
+        },
+        "task_random": {
+          "mean_value": 1207.90625,
+          "mean_oracle_fraction": 0.7181067963566676,
+          "positive": 128,
+          "best": 56,
+          "positive_blind": 64,
+          "histogram": [
+            50,
+            46,
+            26,
+            6
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 71,
+          "blind": 35,
+          "through": 36,
+          "bore_iou": 0.7297720553843319
+        },
+        "trained.random": {
+          "correct": 71,
+          "blind": 44,
+          "through": 27,
+          "bore_iou": 0.741341122677162
+        },
+        "random.trained": {
+          "correct": 71,
+          "blind": 34,
+          "through": 37,
+          "bore_iou": 0.7119674666392765
+        },
+        "random.random": {
+          "correct": 71,
+          "blind": 44,
+          "through": 27,
+          "bore_iou": 0.7332026311378259
+        },
+        "fixed.trained": {
+          "correct": 67,
+          "blind": 41,
+          "through": 26,
+          "bore_iou": 0.6720402775874448
+        },
+        "fixed.random": {
+          "correct": 68,
+          "blind": 41,
+          "through": 27,
+          "bore_iou": 0.6698384046740133
+        },
+        "uniform.trained": {
+          "correct": 67,
+          "blind": 40,
+          "through": 27,
+          "bore_iou": 0.6938305286851136
+        },
+        "uniform.random": {
+          "correct": 68,
+          "blind": 45,
+          "through": 23,
+          "bore_iou": 0.6959577094740379
+        },
+        "task_trained.trained": {
+          "correct": 72,
+          "blind": 41,
+          "through": 31,
+          "bore_iou": 0.7360339489366825
+        },
+        "task_trained.random": {
+          "correct": 69,
+          "blind": 40,
+          "through": 29,
+          "bore_iou": 0.7301420316087208
+        },
+        "task_random.trained": {
+          "correct": 72,
+          "blind": 35,
+          "through": 37,
+          "bore_iou": 0.7083666911707487
+        },
+        "task_random.random": {
+          "correct": 70,
+          "blind": 42,
+          "through": 28,
+          "bore_iou": 0.7147994251827814
+        },
+        "first.trained": {
+          "correct": 64
+        },
+        "first.random": {
+          "correct": 64
+        }
+      },
+      "uniform_expected_positive": 0.99609375,
+      "uniform_expected_oracle_fraction": 0.5209782131888531,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            0.0,
+            -0.0625,
+            0.0546875
+          ],
+          "bore_iou": [
+            -0.003430575753494077,
+            -0.03721534211722671,
+            0.030339299948148456
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            0.0,
+            -0.0234375,
+            0.0234375
+          ],
+          "bore_iou": [
+            0.01780458874505543,
+            0.0038364322284288547,
+            0.03491958680920462
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.03125,
+            -0.0078125,
+            0.078125
+          ],
+          "bore_iou": [
+            0.05773177779688712,
+            0.023493059913569272,
+            0.09383362408082824
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.03125,
+            0.0,
+            0.0703125
+          ],
+          "bore_iou": [
+            0.035941526699218296,
+            -0.0014063559600210652,
+            0.07297221944089195
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            0.0,
+            -0.0625,
+            0.0546875
+          ],
+          "bore_iou": [
+            -0.011569067292830193,
+            -0.043688679595792014,
+            0.021188361894609528
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.0546875,
+            0.015625,
+            0.1015625
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            0.04011351072638444,
+            -0.009350625201656644,
+            0.09495581463330172
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.34865779530267105,
+            0.2555365755133954,
+            0.4414232905030105
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.29441205319823993,
+            0.18395796569067416,
+            0.4002723093229745
+          ],
+          "positive_contrast": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "tilted": {
+    "test": {
+      "parts": 256,
+      "policies": {
+        "trained": {
+          "mean_value": 0.030378986302728887,
+          "mean_oracle_fraction": 0.9491341208838836,
+          "positive": 254,
+          "best": 230,
+          "positive_blind": 127,
+          "histogram": [
+            66,
+            66,
+            58,
+            66
+          ]
+        },
+        "random": {
+          "mean_value": 0.028842958050871226,
+          "mean_oracle_fraction": 0.9058635099167903,
+          "positive": 248,
+          "best": 206,
+          "positive_blind": 124,
+          "histogram": [
+            74,
+            64,
+            50,
+            68
+          ]
+        },
+        "fixed": {
+          "mean_value": 0.010577471366901639,
+          "mean_oracle_fraction": 0.3370495568394217,
+          "positive": 122,
+          "best": 64,
+          "positive_blind": 61,
+          "histogram": [
+            0,
+            0,
+            0,
+            256
+          ]
+        },
+        "uniform": {
+          "mean_value": 0.010375721138964707,
+          "mean_oracle_fraction": 0.3254499399409533,
+          "positive": 114,
+          "best": 66,
+          "positive_blind": 57,
+          "histogram": [
+            72,
+            74,
+            42,
+            68
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 148,
+          "blind": 96,
+          "through": 52
+        },
+        "trained.random": {
+          "correct": 140,
+          "blind": 81,
+          "through": 59
+        },
+        "random.trained": {
+          "correct": 150,
+          "blind": 98,
+          "through": 52
+        },
+        "random.random": {
+          "correct": 142,
+          "blind": 80,
+          "through": 62
+        },
+        "fixed.trained": {
+          "correct": 137,
+          "blind": 93,
+          "through": 44
+        },
+        "fixed.random": {
+          "correct": 130,
+          "blind": 72,
+          "through": 58
+        },
+        "uniform.trained": {
+          "correct": 134,
+          "blind": 92,
+          "through": 42
+        },
+        "uniform.random": {
+          "correct": 130,
+          "blind": 78,
+          "through": 52
+        },
+        "first.trained": {
+          "correct": 128
+        },
+        "first.random": {
+          "correct": 128
+        }
+      },
+      "floor_visible_expected_shuffled_within_rig": {
+        "trained": 0.474609375,
+        "random": 0.47412109375
+      },
+      "uniform_expected_positive": 0.470703125,
+      "uniform_expected_oracle_fraction": 0.33000474001347346,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            0.0234375,
+            0.0,
+            0.05078125
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            -0.0078125,
+            -0.03125,
+            0.01171875
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.04296875,
+            0.01953125,
+            0.0703125
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.0546875,
+            0.0234375,
+            0.0859375
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            0.03125,
+            0.01171875,
+            0.0546875
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.078125,
+            0.046875,
+            0.109375
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            0.04327061096709323,
+            -0.003956511364412151,
+            0.09176051335146233
+          ],
+          "floor_visible": [
+            0.0234375,
+            -0.0078125,
+            0.0546875
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.6120845640444619,
+            0.5288101523771757,
+            0.6939250446832264
+          ],
+          "floor_visible": [
+            0.515625,
+            0.4296875,
+            0.6015625
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.6236841809429302,
+            0.5455665139102739,
+            0.6988083699610326
+          ],
+          "floor_visible": [
+            0.546875,
+            0.4609375,
+            0.6328125
+          ]
+        }
+      }
+    },
+    "confirmation": {
+      "parts": 256,
+      "policies": {
+        "trained": {
+          "mean_value": 0.028976985204054263,
+          "mean_oracle_fraction": 0.9102113536905185,
+          "positive": 254,
+          "best": 210,
+          "positive_blind": 127,
+          "histogram": [
+            58,
+            84,
+            52,
+            62
+          ]
+        },
+        "random": {
+          "mean_value": 0.029352742581165294,
+          "mean_oracle_fraction": 0.9227697466874355,
+          "positive": 254,
+          "best": 212,
+          "positive_blind": 127,
+          "histogram": [
+            64,
+            82,
+            56,
+            54
+          ]
+        },
+        "fixed": {
+          "mean_value": 0.009220634387763606,
+          "mean_oracle_fraction": 0.30553889920513233,
+          "positive": 124,
+          "best": 54,
+          "positive_blind": 62,
+          "histogram": [
+            0,
+            0,
+            0,
+            256
+          ]
+        },
+        "uniform": {
+          "mean_value": 0.007857058635452843,
+          "mean_oracle_fraction": 0.2619719252710403,
+          "positive": 100,
+          "best": 54,
+          "positive_blind": 50,
+          "histogram": [
+            60,
+            76,
+            56,
+            64
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 147,
+          "blind": 93,
+          "through": 54
+        },
+        "trained.random": {
+          "correct": 144,
+          "blind": 73,
+          "through": 71
+        },
+        "random.trained": {
+          "correct": 147,
+          "blind": 89,
+          "through": 58
+        },
+        "random.random": {
+          "correct": 143,
+          "blind": 72,
+          "through": 71
+        },
+        "fixed.trained": {
+          "correct": 132,
+          "blind": 86,
+          "through": 46
+        },
+        "fixed.random": {
+          "correct": 133,
+          "blind": 67,
+          "through": 66
+        },
+        "uniform.trained": {
+          "correct": 136,
+          "blind": 103,
+          "through": 33
+        },
+        "uniform.random": {
+          "correct": 133,
+          "blind": 82,
+          "through": 51
+        },
+        "first.trained": {
+          "correct": 128
+        },
+        "first.random": {
+          "correct": 128
+        }
+      },
+      "floor_visible_expected_shuffled_within_rig": {
+        "trained": 0.487060546875,
+        "random": 0.487548828125
+      },
+      "uniform_expected_positive": 0.46875,
+      "uniform_expected_oracle_fraction": 0.3290274786943775,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            0.015625,
+            -0.01953125,
+            0.05078125
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            0.0,
+            -0.01171875,
+            0.01171875
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.05859375,
+            0.0234375,
+            0.09375
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.04296875,
+            0.0078125,
+            0.078125
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            0.01171875,
+            -0.0234375,
+            0.046875
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.07421875,
+            0.03515625,
+            0.11328125
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            -0.012558392996916917,
+            -0.04542315291273534,
+            0.017751910897393634
+          ],
+          "floor_visible": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.6046724544853861,
+            0.5202830440862719,
+            0.6855697594092567
+          ],
+          "floor_visible": [
+            0.5078125,
+            0.4140625,
+            0.59375
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.6482394284194781,
+            0.5662320114628602,
+            0.7247495148422487
+          ],
+          "floor_visible": [
+            0.6015625,
+            0.515625,
+            0.6875
+          ]
+        }
+      }
+    },
+    "reconstruction": {
+      "parts": 64,
+      "policies": {
+        "trained": {
+          "mean_value": 0.03203863923386541,
+          "mean_oracle_fraction": 0.9197664603150472,
+          "positive": 64,
+          "best": 56,
+          "positive_blind": 32,
+          "histogram": [
+            18,
+            18,
+            10,
+            18
+          ]
+        },
+        "random": {
+          "mean_value": 0.03129396721638189,
+          "mean_oracle_fraction": 0.8845693406245068,
+          "positive": 64,
+          "best": 54,
+          "positive_blind": 32,
+          "histogram": [
+            16,
+            20,
+            14,
+            14
+          ]
+        },
+        "fixed": {
+          "mean_value": 0.012344374574777973,
+          "mean_oracle_fraction": 0.36644621145469064,
+          "positive": 32,
+          "best": 22,
+          "positive_blind": 16,
+          "histogram": [
+            0,
+            0,
+            0,
+            64
+          ]
+        },
+        "uniform": {
+          "mean_value": 0.0055745218303913414,
+          "mean_oracle_fraction": 0.18104956948013645,
+          "positive": 26,
+          "best": 8,
+          "positive_blind": 13,
+          "histogram": [
+            14,
+            16,
+            20,
+            14
+          ]
+        }
+      },
+      "methods": {
+        "trained.trained": {
+          "correct": 37,
+          "blind": 22,
+          "through": 15,
+          "bore_iou": 0.7426299004529647
+        },
+        "trained.random": {
+          "correct": 38,
+          "blind": 16,
+          "through": 22,
+          "bore_iou": 0.7603342732298499
+        },
+        "random.trained": {
+          "correct": 37,
+          "blind": 22,
+          "through": 15,
+          "bore_iou": 0.7284237935201665
+        },
+        "random.random": {
+          "correct": 40,
+          "blind": 17,
+          "through": 23,
+          "bore_iou": 0.7651888176805802
+        },
+        "fixed.trained": {
+          "correct": 33,
+          "blind": 27,
+          "through": 6,
+          "bore_iou": 0.5917119729815573
+        },
+        "fixed.random": {
+          "correct": 33,
+          "blind": 21,
+          "through": 12,
+          "bore_iou": 0.614386871103056
+        },
+        "uniform.trained": {
+          "correct": 33,
+          "blind": 21,
+          "through": 12,
+          "bore_iou": 0.6232779664513908
+        },
+        "uniform.random": {
+          "correct": 33,
+          "blind": 17,
+          "through": 16,
+          "bore_iou": 0.6407343128017914
+        },
+        "first.trained": {
+          "correct": 32
+        },
+        "first.random": {
+          "correct": 32
+        }
+      },
+      "floor_visible_expected_shuffled_within_rig": {
+        "trained": 0.44921875,
+        "random": 0.443359375
+      },
+      "uniform_expected_positive": 0.4453125,
+      "uniform_expected_oracle_fraction": 0.29047445494493196,
+      "comparisons": {
+        "trained.trained minus random.random": {
+          "accuracy": [
+            -0.046875,
+            -0.109375,
+            0.015625
+          ],
+          "bore_iou": [
+            -0.0225589172276155,
+            -0.051335734872431066,
+            0.004112211766406513
+          ]
+        },
+        "trained.trained minus random.trained": {
+          "accuracy": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bore_iou": [
+            0.014206106932798319,
+            -0.007132453617317316,
+            0.044430320186288993
+          ]
+        },
+        "trained.trained minus fixed.trained": {
+          "accuracy": [
+            0.0625,
+            -0.015625,
+            0.140625
+          ],
+          "bore_iou": [
+            0.15091792747140745,
+            0.08555349131075503,
+            0.22116234773425245
+          ]
+        },
+        "trained.trained minus uniform.trained": {
+          "accuracy": [
+            0.0625,
+            -0.046875,
+            0.171875
+          ],
+          "bore_iou": [
+            0.11935193400157389,
+            0.05331568113155108,
+            0.18822659054642896
+          ]
+        },
+        "trained.trained minus trained.random": {
+          "accuracy": [
+            -0.015625,
+            -0.09375,
+            0.0625
+          ],
+          "bore_iou": [
+            -0.01770437277688515,
+            -0.04547335445678683,
+            0.0067237152270921965
+          ]
+        },
+        "trained.trained minus first.trained": {
+          "accuracy": [
+            0.078125,
+            -0.015625,
+            0.171875
+          ]
+        },
+        "trained camera minus random": {
+          "oracle_fraction": [
+            0.03519711969054045,
+            -0.04249787614321719,
+            0.12493130662998882
+          ],
+          "floor_visible": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "trained camera minus fixed": {
+          "oracle_fraction": [
+            0.5533202488603565,
+            0.3462088654650142,
+            0.7454439447552853
+          ],
+          "floor_visible": [
+            0.5,
+            0.34375,
+            0.65625
+          ]
+        },
+        "trained camera minus uniform": {
+          "oracle_fraction": [
+            0.7387168908349108,
+            0.5999573857799078,
+            0.867783569813395
+          ],
+          "floor_visible": [
+            0.59375,
+            0.4375,
+            0.75
+          ]
+        }
+      }
+    }
+  }
+}

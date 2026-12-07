@@ -1,0 +1,15 @@
+--- a/03_cantilever_bracket.forma
++++ b/03_cantilever_bracket.forma
+@@ -8,8 +8,8 @@
+ bracket_w = 52.0 # @pin  bracket width along X (mm)
+ 
+-web_t = 0.35     # @range(0.35, 6.0)  backplate & base thickness (mm)
+-base_d = 20.0    # @range(14.0, 34.0) bed footprint depth (mm)
+-shelf_len = 24.0 # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)
+-rib_drop = 5.0   # @range(1.0, 34.0)  underside chamfer support drop (mm)
++web_t = 4.76     # @range(0.35, 6.0)  backplate & base thickness (mm)
++base_d = 31.11   # @range(14.0, 34.0) bed footprint depth (mm)
++shelf_len = 5.0  # @range(4.0, 26.0)  upper sensor shelf overhang projection (mm)
++rib_drop = 5.92  # @range(1.0, 34.0)  underside chamfer support drop (mm)
+ 
+ def fmax(a, b) = 0.5 * (a + b + abs(a - b))

@@ -1,0 +1,1464 @@
+{
+  "checkpoint_sha256": "43192233d70705808bb838bd84346491d7ab835ec3ea8457b377bd76fd4f6ab4",
+  "offsets": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "selection": {
+    "fixed_action": 0,
+    "validation_fixed_accuracy": [
+      0.5416666666666666,
+      0.5390625,
+      0.5338541666666666,
+      0.5234375
+    ],
+    "policy_selection": {
+      "trained": {
+        "family": "linear",
+        "alpha": 1000,
+        "validation_utility": 0.7587464411979586
+      },
+      "random": {
+        "family": "radial",
+        "alpha": 1,
+        "validation_utility": 0.708694547072607
+      }
+    }
+  },
+  "heads": {
+    "trained_two": {
+      "epoch": 20,
+      "threshold": 0.10498103499412537,
+      "validation_correct": 410
+    },
+    "trained_first": {
+      "epoch": 5,
+      "threshold": -0.21193169057369232,
+      "validation_correct": 97
+    },
+    "random_two": {
+      "epoch": 30,
+      "threshold": 0.10150888562202454,
+      "validation_correct": 411
+    },
+    "random_first": {
+      "epoch": 5,
+      "threshold": -0.29506129026412964,
+      "validation_correct": 97
+    }
+  },
+  "panels": {
+    "reconstruction": {
+      "counts": {
+        "trained_trained": {
+          "n": 128,
+          "correct": 71,
+          "blind_correct": 35,
+          "through_correct": 36
+        },
+        "trained_random": {
+          "n": 128,
+          "correct": 71,
+          "blind_correct": 44,
+          "through_correct": 27
+        },
+        "random_trained": {
+          "n": 128,
+          "correct": 71,
+          "blind_correct": 34,
+          "through_correct": 37
+        },
+        "random_random": {
+          "n": 128,
+          "correct": 71,
+          "blind_correct": 44,
+          "through_correct": 27
+        },
+        "fixed_trained": {
+          "n": 128,
+          "correct": 67,
+          "blind_correct": 41,
+          "through_correct": 26
+        },
+        "fixed_random": {
+          "n": 128,
+          "correct": 68,
+          "blind_correct": 41,
+          "through_correct": 27
+        },
+        "uniform_trained": {
+          "n": 128,
+          "correct": 67,
+          "blind_correct": 40,
+          "through_correct": 27
+        },
+        "uniform_random": {
+          "n": 128,
+          "correct": 68,
+          "blind_correct": 45,
+          "through_correct": 23
+        },
+        "task_trained_trained": {
+          "n": 128,
+          "correct": 72,
+          "blind_correct": 41,
+          "through_correct": 31
+        },
+        "task_trained_random": {
+          "n": 128,
+          "correct": 69,
+          "blind_correct": 40,
+          "through_correct": 29
+        },
+        "task_random_trained": {
+          "n": 128,
+          "correct": 72,
+          "blind_correct": 35,
+          "through_correct": 37
+        },
+        "task_random_random": {
+          "n": 128,
+          "correct": 70,
+          "blind_correct": 42,
+          "through_correct": 28
+        },
+        "first_trained": {
+          "n": 128,
+          "correct": 64,
+          "blind_correct": 43,
+          "through_correct": 21
+        },
+        "first_random": {
+          "n": 128,
+          "correct": 64,
+          "blind_correct": 21,
+          "through_correct": 43
+        }
+      },
+      "paired": {
+        "trained_trained_minus_fixed_trained": {
+          "gain": 0.03125,
+          "ci95": [
+            -0.0078125,
+            0.078125
+          ]
+        },
+        "trained_trained_minus_uniform_trained": {
+          "gain": 0.03125,
+          "ci95": [
+            0.0,
+            0.0703125
+          ]
+        },
+        "trained_trained_minus_first_trained": {
+          "gain": 0.0546875,
+          "ci95": [
+            0.015625,
+            0.1015625
+          ]
+        },
+        "trained_trained_minus_random_trained": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0234375,
+            0.0234375
+          ]
+        },
+        "trained_random_minus_fixed_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            -0.03125,
+            0.078125
+          ]
+        },
+        "trained_random_minus_uniform_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            0.0,
+            0.04707031250000071
+          ]
+        },
+        "trained_random_minus_first_random": {
+          "gain": 0.0546875,
+          "ci95": [
+            0.015625,
+            0.1015625
+          ]
+        },
+        "trained_random_minus_random_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0234375,
+            0.0234375
+          ]
+        },
+        "trained_trained_minus_trained_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0546875,
+            0.0546875
+          ]
+        },
+        "random_trained_minus_fixed_trained": {
+          "gain": 0.03125,
+          "ci95": [
+            -0.0078125,
+            0.078125
+          ]
+        },
+        "random_trained_minus_uniform_trained": {
+          "gain": 0.03125,
+          "ci95": [
+            0.0,
+            0.0703125
+          ]
+        },
+        "random_trained_minus_first_trained": {
+          "gain": 0.0546875,
+          "ci95": [
+            0.015625,
+            0.1015625
+          ]
+        },
+        "random_random_minus_fixed_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            -0.03125,
+            0.078125
+          ]
+        },
+        "random_random_minus_uniform_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            -0.0078125,
+            0.0546875
+          ]
+        },
+        "random_random_minus_first_random": {
+          "gain": 0.0546875,
+          "ci95": [
+            0.015625,
+            0.1015625
+          ]
+        },
+        "random_trained_minus_random_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0546875,
+            0.0546875
+          ]
+        },
+        "fixed_trained_minus_uniform_trained": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0390625,
+            0.0390625
+          ]
+        },
+        "fixed_trained_minus_first_trained": {
+          "gain": 0.0234375,
+          "ci95": [
+            0.0,
+            0.0546875
+          ]
+        },
+        "fixed_trained_minus_random_trained": {
+          "gain": -0.03125,
+          "ci95": [
+            -0.078125,
+            0.0078125
+          ]
+        },
+        "fixed_random_minus_uniform_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.046875,
+            0.046875
+          ]
+        },
+        "fixed_random_minus_first_random": {
+          "gain": 0.03125,
+          "ci95": [
+            0.0078125,
+            0.0625
+          ]
+        },
+        "fixed_random_minus_random_random": {
+          "gain": -0.0234375,
+          "ci95": [
+            -0.078125,
+            0.03125
+          ]
+        },
+        "fixed_trained_minus_fixed_random": {
+          "gain": -0.0078125,
+          "ci95": [
+            -0.046875,
+            0.03125
+          ]
+        },
+        "uniform_trained_minus_fixed_trained": {
+          "gain": 0.0,
+          "ci95": [
+            -0.0390625,
+            0.0390625
+          ]
+        },
+        "uniform_trained_minus_first_trained": {
+          "gain": 0.0234375,
+          "ci95": [
+            0.0,
+            0.0546875
+          ]
+        },
+        "uniform_trained_minus_random_trained": {
+          "gain": -0.03125,
+          "ci95": [
+            -0.0703125,
+            0.0
+          ]
+        },
+        "uniform_random_minus_fixed_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.046875,
+            0.046875
+          ]
+        },
+        "uniform_random_minus_first_random": {
+          "gain": 0.03125,
+          "ci95": [
+            -0.0078125,
+            0.0703125
+          ]
+        },
+        "uniform_random_minus_random_random": {
+          "gain": -0.0234375,
+          "ci95": [
+            -0.0546875,
+            0.0078125
+          ]
+        },
+        "uniform_trained_minus_uniform_random": {
+          "gain": -0.0078125,
+          "ci95": [
+            -0.046875,
+            0.0234375
+          ]
+        },
+        "task_trained_trained_minus_fixed_trained": {
+          "gain": 0.0390625,
+          "ci95": [
+            -0.0078125,
+            0.0859375
+          ]
+        },
+        "task_trained_trained_minus_uniform_trained": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.0078125,
+            0.078125
+          ]
+        },
+        "task_trained_trained_minus_first_trained": {
+          "gain": 0.0625,
+          "ci95": [
+            0.0234375,
+            0.109375
+          ]
+        },
+        "task_trained_trained_minus_random_trained": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.03125,
+            0.046875
+          ]
+        },
+        "task_trained_random_minus_fixed_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.0390625,
+            0.0625
+          ]
+        },
+        "task_trained_random_minus_uniform_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.015625,
+            0.03144531250000071
+          ]
+        },
+        "task_trained_random_minus_first_random": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "task_trained_random_minus_random_random": {
+          "gain": -0.015625,
+          "ci95": [
+            -0.046875,
+            0.015625
+          ]
+        },
+        "task_trained_trained_minus_task_trained_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            -0.0234375,
+            0.0703125
+          ]
+        },
+        "task_random_trained_minus_fixed_trained": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.0,
+            0.078125
+          ]
+        },
+        "task_random_trained_minus_uniform_trained": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.0078125,
+            0.0703125
+          ]
+        },
+        "task_random_trained_minus_first_trained": {
+          "gain": 0.0625,
+          "ci95": [
+            0.0234375,
+            0.1015625
+          ]
+        },
+        "task_random_trained_minus_random_trained": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.0234375,
+            0.046875
+          ]
+        },
+        "task_random_random_minus_fixed_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.0234375,
+            0.0625
+          ]
+        },
+        "task_random_random_minus_uniform_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.0234375,
+            0.0546875
+          ]
+        },
+        "task_random_random_minus_first_random": {
+          "gain": 0.046875,
+          "ci95": [
+            0.0078125,
+            0.0859375
+          ]
+        },
+        "task_random_random_minus_random_random": {
+          "gain": -0.0078125,
+          "ci95": [
+            -0.0390625,
+            0.0234375
+          ]
+        },
+        "task_random_trained_minus_task_random_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.0390625,
+            0.0703125
+          ]
+        }
+      },
+      "distinct_second_renders_by_action": [
+        128,
+        84,
+        70,
+        64
+      ],
+      "action_histograms": {
+        "trained": [
+          34,
+          36,
+          24,
+          34
+        ],
+        "random": [
+          38,
+          26,
+          42,
+          22
+        ],
+        "fixed": [
+          128,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          24,
+          40,
+          36,
+          28
+        ],
+        "task_trained": [
+          30,
+          50,
+          14,
+          34
+        ],
+        "task_random": [
+          50,
+          46,
+          26,
+          6
+        ]
+      }
+    },
+    "test": {
+      "counts": {
+        "trained_trained": {
+          "n": 384,
+          "correct": 214,
+          "blind_correct": 125,
+          "through_correct": 89
+        },
+        "trained_random": {
+          "n": 384,
+          "correct": 209,
+          "blind_correct": 127,
+          "through_correct": 82
+        },
+        "random_trained": {
+          "n": 384,
+          "correct": 210,
+          "blind_correct": 123,
+          "through_correct": 87
+        },
+        "random_random": {
+          "n": 384,
+          "correct": 207,
+          "blind_correct": 128,
+          "through_correct": 79
+        },
+        "fixed_trained": {
+          "n": 384,
+          "correct": 207,
+          "blind_correct": 132,
+          "through_correct": 75
+        },
+        "fixed_random": {
+          "n": 384,
+          "correct": 200,
+          "blind_correct": 132,
+          "through_correct": 68
+        },
+        "uniform_trained": {
+          "n": 384,
+          "correct": 198,
+          "blind_correct": 133,
+          "through_correct": 65
+        },
+        "uniform_random": {
+          "n": 384,
+          "correct": 197,
+          "blind_correct": 140,
+          "through_correct": 57
+        },
+        "task_trained_trained": {
+          "n": 384,
+          "correct": 209,
+          "blind_correct": 137,
+          "through_correct": 72
+        },
+        "task_trained_random": {
+          "n": 384,
+          "correct": 203,
+          "blind_correct": 134,
+          "through_correct": 69
+        },
+        "task_random_trained": {
+          "n": 384,
+          "correct": 205,
+          "blind_correct": 121,
+          "through_correct": 84
+        },
+        "task_random_random": {
+          "n": 384,
+          "correct": 199,
+          "blind_correct": 141,
+          "through_correct": 58
+        },
+        "first_trained": {
+          "n": 384,
+          "correct": 192,
+          "blind_correct": 79,
+          "through_correct": 113
+        },
+        "first_random": {
+          "n": 384,
+          "correct": 192,
+          "blind_correct": 87,
+          "through_correct": 105
+        }
+      },
+      "paired": {
+        "trained_trained_minus_fixed_trained": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            -0.0078125,
+            0.044270833333333336
+          ]
+        },
+        "trained_trained_minus_uniform_trained": {
+          "gain": 0.041666666666666664,
+          "ci95": [
+            0.015625,
+            0.06770833333333333
+          ]
+        },
+        "trained_trained_minus_first_trained": {
+          "gain": 0.057291666666666664,
+          "ci95": [
+            0.033854166666666664,
+            0.08333333333333333
+          ]
+        },
+        "trained_trained_minus_random_trained": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            0.0,
+            0.0234375
+          ]
+        },
+        "trained_random_minus_fixed_random": {
+          "gain": 0.0234375,
+          "ci95": [
+            0.005208333333333333,
+            0.044270833333333336
+          ]
+        },
+        "trained_random_minus_uniform_random": {
+          "gain": 0.03125,
+          "ci95": [
+            0.005208333333333333,
+            0.057291666666666664
+          ]
+        },
+        "trained_random_minus_first_random": {
+          "gain": 0.044270833333333336,
+          "ci95": [
+            0.020833333333333332,
+            0.06770833333333333
+          ]
+        },
+        "trained_random_minus_random_random": {
+          "gain": 0.005208333333333333,
+          "ci95": [
+            -0.005208333333333333,
+            0.015625
+          ]
+        },
+        "trained_trained_minus_trained_random": {
+          "gain": 0.013020833333333334,
+          "ci95": [
+            -0.018229166666666668,
+            0.044270833333333336
+          ]
+        },
+        "random_trained_minus_fixed_trained": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.015625,
+            0.03125
+          ]
+        },
+        "random_trained_minus_uniform_trained": {
+          "gain": 0.03125,
+          "ci95": [
+            0.0078125,
+            0.0546875
+          ]
+        },
+        "random_trained_minus_first_trained": {
+          "gain": 0.046875,
+          "ci95": [
+            0.0234375,
+            0.0703125
+          ]
+        },
+        "random_random_minus_fixed_random": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            -0.0026041666666666665,
+            0.0390625
+          ]
+        },
+        "random_random_minus_uniform_random": {
+          "gain": 0.026041666666666668,
+          "ci95": [
+            0.0026041666666666665,
+            0.052083333333333336
+          ]
+        },
+        "random_random_minus_first_random": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.015625,
+            0.0625
+          ]
+        },
+        "random_trained_minus_random_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.0234375,
+            0.036458333333333336
+          ]
+        },
+        "fixed_trained_minus_uniform_trained": {
+          "gain": 0.0234375,
+          "ci95": [
+            0.0,
+            0.049479166666666664
+          ]
+        },
+        "fixed_trained_minus_first_trained": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.018229166666666668,
+            0.059895833333333336
+          ]
+        },
+        "fixed_trained_minus_random_trained": {
+          "gain": -0.0078125,
+          "ci95": [
+            -0.03125,
+            0.015625
+          ]
+        },
+        "fixed_random_minus_uniform_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.018229166666666668,
+            0.033854166666666664
+          ]
+        },
+        "fixed_random_minus_first_random": {
+          "gain": 0.020833333333333332,
+          "ci95": [
+            0.005208333333333333,
+            0.0390625
+          ]
+        },
+        "fixed_random_minus_random_random": {
+          "gain": -0.018229166666666668,
+          "ci95": [
+            -0.0390625,
+            0.0026041666666666665
+          ]
+        },
+        "fixed_trained_minus_fixed_random": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            -0.0078125,
+            0.044270833333333336
+          ]
+        },
+        "uniform_trained_minus_fixed_trained": {
+          "gain": -0.0234375,
+          "ci95": [
+            -0.049479166666666664,
+            0.0
+          ]
+        },
+        "uniform_trained_minus_first_trained": {
+          "gain": 0.015625,
+          "ci95": [
+            0.0,
+            0.033854166666666664
+          ]
+        },
+        "uniform_trained_minus_random_trained": {
+          "gain": -0.03125,
+          "ci95": [
+            -0.0546875,
+            -0.0078125
+          ]
+        },
+        "uniform_random_minus_fixed_random": {
+          "gain": -0.0078125,
+          "ci95": [
+            -0.033854166666666664,
+            0.018229166666666668
+          ]
+        },
+        "uniform_random_minus_first_random": {
+          "gain": 0.013020833333333334,
+          "ci95": [
+            -0.005208333333333333,
+            0.033854166666666664
+          ]
+        },
+        "uniform_random_minus_random_random": {
+          "gain": -0.026041666666666668,
+          "ci95": [
+            -0.052083333333333336,
+            -0.0026041666666666665
+          ]
+        },
+        "uniform_trained_minus_uniform_random": {
+          "gain": 0.0026041666666666665,
+          "ci95": [
+            -0.020833333333333332,
+            0.026041666666666668
+          ]
+        },
+        "task_trained_trained_minus_fixed_trained": {
+          "gain": 0.005208333333333333,
+          "ci95": [
+            -0.020833333333333332,
+            0.03125
+          ]
+        },
+        "task_trained_trained_minus_uniform_trained": {
+          "gain": 0.028645833333333332,
+          "ci95": [
+            0.005208333333333333,
+            0.052083333333333336
+          ]
+        },
+        "task_trained_trained_minus_first_trained": {
+          "gain": 0.044270833333333336,
+          "ci95": [
+            0.0234375,
+            0.06510416666666667
+          ]
+        },
+        "task_trained_trained_minus_random_trained": {
+          "gain": -0.0026041666666666665,
+          "ci95": [
+            -0.026041666666666668,
+            0.0234375
+          ]
+        },
+        "task_trained_random_minus_fixed_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.010416666666666666,
+            0.026041666666666668
+          ]
+        },
+        "task_trained_random_minus_uniform_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.0078125,
+            0.041666666666666664
+          ]
+        },
+        "task_trained_random_minus_first_random": {
+          "gain": 0.028645833333333332,
+          "ci95": [
+            0.0078125,
+            0.049479166666666664
+          ]
+        },
+        "task_trained_random_minus_random_random": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.03125,
+            0.010416666666666666
+          ]
+        },
+        "task_trained_trained_minus_task_trained_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.01048177083333331,
+            0.044270833333333336
+          ]
+        },
+        "task_random_trained_minus_fixed_trained": {
+          "gain": -0.005208333333333333,
+          "ci95": [
+            -0.028645833333333332,
+            0.018229166666666668
+          ]
+        },
+        "task_random_trained_minus_uniform_trained": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            0.0,
+            0.0390625
+          ]
+        },
+        "task_random_trained_minus_first_trained": {
+          "gain": 0.033854166666666664,
+          "ci95": [
+            0.018229166666666668,
+            0.052083333333333336
+          ]
+        },
+        "task_random_trained_minus_random_trained": {
+          "gain": -0.013020833333333334,
+          "ci95": [
+            -0.0390625,
+            0.015625
+          ]
+        },
+        "task_random_random_minus_fixed_random": {
+          "gain": -0.0026041666666666665,
+          "ci95": [
+            -0.020833333333333332,
+            0.015625
+          ]
+        },
+        "task_random_random_minus_uniform_random": {
+          "gain": 0.005208333333333333,
+          "ci95": [
+            -0.020833333333333332,
+            0.03125
+          ]
+        },
+        "task_random_random_minus_first_random": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            -0.0026041666666666665,
+            0.0390625
+          ]
+        },
+        "task_random_random_minus_random_random": {
+          "gain": -0.020833333333333332,
+          "ci95": [
+            -0.041666666666666664,
+            -0.0026041666666666665
+          ]
+        },
+        "task_random_trained_minus_task_random_random": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.0078125,
+            0.041666666666666664
+          ]
+        }
+      },
+      "distinct_second_renders_by_action": [
+        384,
+        260,
+        264,
+        212
+      ],
+      "action_histograms": {
+        "trained": [
+          124,
+          74,
+          94,
+          92
+        ],
+        "random": [
+          92,
+          64,
+          108,
+          120
+        ],
+        "fixed": [
+          384,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          94,
+          114,
+          72,
+          104
+        ],
+        "task_trained": [
+          94,
+          140,
+          78,
+          72
+        ],
+        "task_random": [
+          82,
+          116,
+          130,
+          56
+        ]
+      }
+    },
+    "confirmation": {
+      "counts": {
+        "trained_trained": {
+          "n": 384,
+          "correct": 221,
+          "blind_correct": 111,
+          "through_correct": 110
+        },
+        "trained_random": {
+          "n": 384,
+          "correct": 207,
+          "blind_correct": 118,
+          "through_correct": 89
+        },
+        "random_trained": {
+          "n": 384,
+          "correct": 222,
+          "blind_correct": 116,
+          "through_correct": 106
+        },
+        "random_random": {
+          "n": 384,
+          "correct": 208,
+          "blind_correct": 112,
+          "through_correct": 96
+        },
+        "fixed_trained": {
+          "n": 384,
+          "correct": 208,
+          "blind_correct": 137,
+          "through_correct": 71
+        },
+        "fixed_random": {
+          "n": 384,
+          "correct": 200,
+          "blind_correct": 131,
+          "through_correct": 69
+        },
+        "uniform_trained": {
+          "n": 384,
+          "correct": 202,
+          "blind_correct": 129,
+          "through_correct": 73
+        },
+        "uniform_random": {
+          "n": 384,
+          "correct": 204,
+          "blind_correct": 127,
+          "through_correct": 77
+        },
+        "task_trained_trained": {
+          "n": 384,
+          "correct": 218,
+          "blind_correct": 132,
+          "through_correct": 86
+        },
+        "task_trained_random": {
+          "n": 384,
+          "correct": 208,
+          "blind_correct": 128,
+          "through_correct": 80
+        },
+        "task_random_trained": {
+          "n": 384,
+          "correct": 212,
+          "blind_correct": 119,
+          "through_correct": 93
+        },
+        "task_random_random": {
+          "n": 384,
+          "correct": 207,
+          "blind_correct": 105,
+          "through_correct": 102
+        },
+        "first_trained": {
+          "n": 384,
+          "correct": 192,
+          "blind_correct": 117,
+          "through_correct": 75
+        },
+        "first_random": {
+          "n": 384,
+          "correct": 192,
+          "blind_correct": 52,
+          "through_correct": 140
+        }
+      },
+      "paired": {
+        "trained_trained_minus_fixed_trained": {
+          "gain": 0.033854166666666664,
+          "ci95": [
+            0.0078125,
+            0.059895833333333336
+          ]
+        },
+        "trained_trained_minus_uniform_trained": {
+          "gain": 0.049479166666666664,
+          "ci95": [
+            0.0234375,
+            0.078125
+          ]
+        },
+        "trained_trained_minus_first_trained": {
+          "gain": 0.07552083333333333,
+          "ci95": [
+            0.046875,
+            0.10416666666666667
+          ]
+        },
+        "trained_trained_minus_random_trained": {
+          "gain": -0.0026041666666666665,
+          "ci95": [
+            -0.020833333333333332,
+            0.013020833333333334
+          ]
+        },
+        "trained_random_minus_fixed_random": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            -0.005208333333333333,
+            0.041666666666666664
+          ]
+        },
+        "trained_random_minus_uniform_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.013020833333333334,
+            0.028645833333333332
+          ]
+        },
+        "trained_random_minus_first_random": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.015625,
+            0.06510416666666667
+          ]
+        },
+        "trained_random_minus_random_random": {
+          "gain": -0.0026041666666666665,
+          "ci95": [
+            -0.0234375,
+            0.015625
+          ]
+        },
+        "trained_trained_minus_trained_random": {
+          "gain": 0.036458333333333336,
+          "ci95": [
+            0.0,
+            0.07291666666666667
+          ]
+        },
+        "random_trained_minus_fixed_trained": {
+          "gain": 0.036458333333333336,
+          "ci95": [
+            0.010416666666666666,
+            0.06510416666666667
+          ]
+        },
+        "random_trained_minus_uniform_trained": {
+          "gain": 0.052083333333333336,
+          "ci95": [
+            0.0234375,
+            0.08072916666666667
+          ]
+        },
+        "random_trained_minus_first_trained": {
+          "gain": 0.078125,
+          "ci95": [
+            0.049479166666666664,
+            0.10677083333333333
+          ]
+        },
+        "random_random_minus_fixed_random": {
+          "gain": 0.020833333333333332,
+          "ci95": [
+            -0.005208333333333333,
+            0.046875
+          ]
+        },
+        "random_random_minus_uniform_random": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            -0.013020833333333334,
+            0.03391927083333357
+          ]
+        },
+        "random_random_minus_first_random": {
+          "gain": 0.041666666666666664,
+          "ci95": [
+            0.018229166666666668,
+            0.06770833333333333
+          ]
+        },
+        "random_trained_minus_random_random": {
+          "gain": 0.036458333333333336,
+          "ci95": [
+            0.0026041666666666665,
+            0.07291666666666667
+          ]
+        },
+        "fixed_trained_minus_uniform_trained": {
+          "gain": 0.015625,
+          "ci95": [
+            -0.010416666666666666,
+            0.041666666666666664
+          ]
+        },
+        "fixed_trained_minus_first_trained": {
+          "gain": 0.041666666666666664,
+          "ci95": [
+            0.020833333333333332,
+            0.0625
+          ]
+        },
+        "fixed_trained_minus_random_trained": {
+          "gain": -0.036458333333333336,
+          "ci95": [
+            -0.06510416666666667,
+            -0.010416666666666666
+          ]
+        },
+        "fixed_random_minus_uniform_random": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.03125,
+            0.010416666666666666
+          ]
+        },
+        "fixed_random_minus_first_random": {
+          "gain": 0.020833333333333332,
+          "ci95": [
+            0.0026041666666666665,
+            0.041666666666666664
+          ]
+        },
+        "fixed_random_minus_random_random": {
+          "gain": -0.020833333333333332,
+          "ci95": [
+            -0.046875,
+            0.005208333333333333
+          ]
+        },
+        "fixed_trained_minus_fixed_random": {
+          "gain": 0.020833333333333332,
+          "ci95": [
+            -0.005208333333333333,
+            0.046875
+          ]
+        },
+        "uniform_trained_minus_fixed_trained": {
+          "gain": -0.015625,
+          "ci95": [
+            -0.041666666666666664,
+            0.010416666666666666
+          ]
+        },
+        "uniform_trained_minus_first_trained": {
+          "gain": 0.026041666666666668,
+          "ci95": [
+            0.005208333333333333,
+            0.046875
+          ]
+        },
+        "uniform_trained_minus_random_trained": {
+          "gain": -0.052083333333333336,
+          "ci95": [
+            -0.08072916666666667,
+            -0.0234375
+          ]
+        },
+        "uniform_random_minus_fixed_random": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            -0.010416666666666666,
+            0.03125
+          ]
+        },
+        "uniform_random_minus_first_random": {
+          "gain": 0.03125,
+          "ci95": [
+            0.013020833333333334,
+            0.052083333333333336
+          ]
+        },
+        "uniform_random_minus_random_random": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.033919270833333307,
+            0.013020833333333334
+          ]
+        },
+        "uniform_trained_minus_uniform_random": {
+          "gain": -0.005208333333333333,
+          "ci95": [
+            -0.033854166666666664,
+            0.0234375
+          ]
+        },
+        "task_trained_trained_minus_fixed_trained": {
+          "gain": 0.026041666666666668,
+          "ci95": [
+            0.0026041666666666665,
+            0.052083333333333336
+          ]
+        },
+        "task_trained_trained_minus_uniform_trained": {
+          "gain": 0.041666666666666664,
+          "ci95": [
+            0.018229166666666668,
+            0.06770833333333333
+          ]
+        },
+        "task_trained_trained_minus_first_trained": {
+          "gain": 0.06770833333333333,
+          "ci95": [
+            0.041666666666666664,
+            0.09635416666666667
+          ]
+        },
+        "task_trained_trained_minus_random_trained": {
+          "gain": -0.010416666666666666,
+          "ci95": [
+            -0.036458333333333336,
+            0.013020833333333334
+          ]
+        },
+        "task_trained_random_minus_fixed_random": {
+          "gain": 0.020833333333333332,
+          "ci95": [
+            -0.0026041666666666665,
+            0.044270833333333336
+          ]
+        },
+        "task_trained_random_minus_uniform_random": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            -0.010416666666666666,
+            0.03125
+          ]
+        },
+        "task_trained_random_minus_first_random": {
+          "gain": 0.041666666666666664,
+          "ci95": [
+            0.020833333333333332,
+            0.06510416666666667
+          ]
+        },
+        "task_trained_random_minus_random_random": {
+          "gain": 0.0,
+          "ci95": [
+            -0.026041666666666668,
+            0.0234375
+          ]
+        },
+        "task_trained_trained_minus_task_trained_random": {
+          "gain": 0.026041666666666668,
+          "ci95": [
+            -0.0078125,
+            0.059895833333333336
+          ]
+        },
+        "task_random_trained_minus_fixed_trained": {
+          "gain": 0.010416666666666666,
+          "ci95": [
+            -0.018229166666666668,
+            0.036458333333333336
+          ]
+        },
+        "task_random_trained_minus_uniform_trained": {
+          "gain": 0.026041666666666668,
+          "ci95": [
+            0.0,
+            0.052083333333333336
+          ]
+        },
+        "task_random_trained_minus_first_trained": {
+          "gain": 0.052083333333333336,
+          "ci95": [
+            0.026041666666666668,
+            0.08072916666666667
+          ]
+        },
+        "task_random_trained_minus_random_trained": {
+          "gain": -0.026041666666666668,
+          "ci95": [
+            -0.052083333333333336,
+            -0.0026041666666666665
+          ]
+        },
+        "task_random_random_minus_fixed_random": {
+          "gain": 0.018229166666666668,
+          "ci95": [
+            0.0,
+            0.036458333333333336
+          ]
+        },
+        "task_random_random_minus_uniform_random": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.0078125,
+            0.026041666666666668
+          ]
+        },
+        "task_random_random_minus_first_random": {
+          "gain": 0.0390625,
+          "ci95": [
+            0.020833333333333332,
+            0.059895833333333336
+          ]
+        },
+        "task_random_random_minus_random_random": {
+          "gain": -0.0026041666666666665,
+          "ci95": [
+            -0.026041666666666668,
+            0.020833333333333332
+          ]
+        },
+        "task_random_trained_minus_task_random_random": {
+          "gain": 0.013020833333333334,
+          "ci95": [
+            -0.020833333333333332,
+            0.046875
+          ]
+        }
+      },
+      "distinct_second_renders_by_action": [
+        384,
+        284,
+        212,
+        236
+      ],
+      "action_histograms": {
+        "trained": [
+          106,
+          74,
+          108,
+          96
+        ],
+        "random": [
+          100,
+          56,
+          128,
+          100
+        ],
+        "fixed": [
+          384,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          106,
+          106,
+          84,
+          88
+        ],
+        "task_trained": [
+          82,
+          114,
+          52,
+          136
+        ],
+        "task_random": [
+          132,
+          180,
+          68,
+          4
+        ]
+      }
+    }
+  }
+}

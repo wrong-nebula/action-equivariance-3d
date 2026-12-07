@@ -1,0 +1,206 @@
+{
+  "methods": {
+    "random_mutation": {
+      "reachable": {
+        "before": 16,
+        "after": 19,
+        "gained": [
+          9,
+          16,
+          26
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "forma_dfm_tiny": {
+      "reachable": {
+        "before": 20,
+        "after": 23,
+        "gained": [
+          9,
+          16,
+          26
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 16,
+        "after": 16,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "dinov2_forma_jepa": {
+      "reachable": {
+        "before": 19,
+        "after": 22,
+        "gained": [
+          9,
+          16,
+          26
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 12,
+        "after": 13,
+        "gained": [
+          16
+        ],
+        "lost": []
+      }
+    },
+    "either_learned_critic": {
+      "reachable": {
+        "before": 22,
+        "after": 25,
+        "gained": [
+          9,
+          16,
+          26
+        ],
+        "lost": []
+      },
+      "selected": {
+        "before": 18,
+        "after": 19,
+        "gained": [
+          16
+        ],
+        "lost": []
+      }
+    }
+  },
+  "targets": {
+    "2": {
+      "clearance_checked": 142,
+      "new_edits": 101,
+      "new_passes": 0,
+      "failed_checks": {
+        "overhangs": 98,
+        "bridges": 29
+      },
+      "crown_width_mm": [
+        11.999999999999995,
+        20.276399999999995
+      ],
+      "crown_stock_mm": [
+        0.9252107977682584,
+        1.4998759144960019
+      ],
+      "shallower_flank_degrees": [
+        17.060468705170322,
+        28.842214937472406
+      ],
+      "top_growth_mm": null,
+      "flank_angle_gain_over_paired_edge_arch_degrees": [
+        11.334722808737379,
+        16.791578705447794
+      ]
+    },
+    "9": {
+      "clearance_checked": 142,
+      "new_edits": 102,
+      "new_passes": 21,
+      "failed_checks": {
+        "bridges": 81
+      },
+      "crown_width_mm": [
+        11.999999999999993,
+        18.88066
+      ],
+      "crown_stock_mm": [
+        1.1261371866287,
+        1.6739391537760078
+      ],
+      "shallower_flank_degrees": [
+        31.854231304048543,
+        54.631126680200644
+      ],
+      "top_growth_mm": null,
+      "flank_angle_gain_over_paired_edge_arch_degrees": [
+        22.858758330955663,
+        40.09035029190919
+      ]
+    },
+    "16": {
+      "clearance_checked": 123,
+      "new_edits": 109,
+      "new_passes": 56,
+      "failed_checks": {
+        "bridges": 53
+      },
+      "crown_width_mm": [
+        11.999999999999991,
+        17.263095
+      ],
+      "crown_stock_mm": [
+        1.1809414579491317,
+        1.6438039392640036
+      ],
+      "shallower_flank_degrees": [
+        27.51810586780726,
+        39.37422357112803
+      ],
+      "top_growth_mm": null,
+      "flank_angle_gain_over_paired_edge_arch_degrees": [
+        19.1267242986792,
+        30.363278679447173
+      ]
+    },
+    "17": {
+      "clearance_checked": 108,
+      "new_edits": 74,
+      "new_passes": 0,
+      "failed_checks": {
+        "bridges": 74
+      },
+      "crown_width_mm": [
+        8.7627408,
+        15.22123924536
+      ],
+      "crown_stock_mm": [
+        0.4730920628054207,
+        0.526962707599445
+      ],
+      "shallower_flank_degrees": null,
+      "top_growth_mm": [
+        -7.105427357601002e-15,
+        0.0
+      ],
+      "flank_angle_gain_over_paired_edge_arch_degrees": null
+    },
+    "26": {
+      "clearance_checked": 144,
+      "new_edits": 68,
+      "new_passes": 39,
+      "failed_checks": {
+        "bridges": 29
+      },
+      "crown_width_mm": [
+        11.999999999999996,
+        16.286115
+      ],
+      "crown_stock_mm": [
+        1.269807222354359,
+        2.010123620463993
+      ],
+      "shallower_flank_degrees": [
+        41.210071359119894,
+        51.85886154309583
+      ],
+      "top_growth_mm": null,
+      "flank_angle_gain_over_paired_edge_arch_degrees": [
+        29.326649597741202,
+        39.096428910107115
+      ]
+    }
+  },
+  "matched_control_rows": 5490
+}

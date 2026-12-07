@@ -1,0 +1,1647 @@
+{
+  "splits": {
+    "fit": [
+      640,
+      810221
+    ],
+    "validation": [
+      192,
+      810223
+    ],
+    "test": [
+      512,
+      810229
+    ]
+  },
+  "cameras": [
+    [
+      35,
+      18
+    ],
+    [
+      146,
+      22
+    ],
+    [
+      215,
+      76
+    ],
+    [
+      312,
+      80
+    ]
+  ],
+  "checkpoint_sha256": {
+    "original": "b908f15b8bc917de537126ced762b4f6d39f304ead769ac50cf655cd12a3f41f",
+    "extended": "6ac9a358cd3f4097a1414f61ab7182cb6ce5a4f966d8fb365a21404a12758046"
+  },
+  "ridge_alpha": {
+    "pixels": {
+      "radius": 0.1,
+      "edge_ligament": 0.1,
+      "volume": 0.1,
+      "section_area": 0.1,
+      "breakthrough": 0.1
+    },
+    "untrained": {
+      "radius": 0.1,
+      "edge_ligament": 0.1,
+      "volume": 0.1,
+      "section_area": 0.1,
+      "breakthrough": 0.1
+    },
+    "original": {
+      "radius": 0.1,
+      "edge_ligament": 0.1,
+      "volume": 0.1,
+      "section_area": 0.1,
+      "breakthrough": 100.0
+    },
+    "extended": {
+      "radius": 0.1,
+      "edge_ligament": 0.1,
+      "volume": 0.1,
+      "section_area": 0.1,
+      "breakthrough": 100.0
+    }
+  },
+  "metrics": [
+    {
+      "model": "pixels",
+      "condition": "reference",
+      "target": "radius",
+      "score": 0.9554006184009403,
+      "ci95": [
+        0.9399347564782591,
+        0.9667209398475888
+      ],
+      "delta_from_original": 0.020598275500151697,
+      "paired_delta_ci95": [
+        0.006155515259654196,
+        0.03356346440655618
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "reference",
+      "target": "edge_ligament",
+      "score": 0.8241114393892184,
+      "ci95": [
+        0.7945030299270439,
+        0.8479739490454129
+      ],
+      "delta_from_original": -0.09951369535654275,
+      "paired_delta_ci95": [
+        -0.12385973419728769,
+        -0.07840252145405498
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "reference",
+      "target": "volume",
+      "score": 0.9460543006827901,
+      "ci95": [
+        0.9322624228324682,
+        0.9569002880828283
+      ],
+      "delta_from_original": 0.019123018317807272,
+      "paired_delta_ci95": [
+        0.004961151393579222,
+        0.032573790097049124
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "reference",
+      "target": "section_area",
+      "score": 0.775280283900457,
+      "ci95": [
+        0.7527088977095869,
+        0.7940181084257356
+      ],
+      "delta_from_original": -0.06486152812488821,
+      "paired_delta_ci95": [
+        -0.08263317839616614,
+        -0.04717297426235573
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "reference",
+      "target": "breakthrough",
+      "score": 0.919921875,
+      "ci95": [
+        0.89453125,
+        0.943359375
+      ],
+      "delta_from_original": -0.001953125,
+      "paired_delta_ci95": [
+        -0.017578125,
+        0.013671875
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera",
+      "target": "radius",
+      "score": -203.5527236077924,
+      "ci95": [
+        -225.15364710943606,
+        -182.5756738117494
+      ],
+      "delta_from_original": -195.58393260616518,
+      "paired_delta_ci95": [
+        -216.78731677722885,
+        -175.16931381800467
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera",
+      "target": "edge_ligament",
+      "score": -215.89264032832108,
+      "ci95": [
+        -247.4683148265881,
+        -190.97598456329945
+      ],
+      "delta_from_original": -207.34444588188566,
+      "paired_delta_ci95": [
+        -237.89688432083793,
+        -183.20253143942924
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera",
+      "target": "volume",
+      "score": -60.13970702208069,
+      "ci95": [
+        -67.72548051302132,
+        -53.68162001757963
+      ],
+      "delta_from_original": -46.31523253688353,
+      "paired_delta_ci95": [
+        -52.69367024694338,
+        -40.669924337389105
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera",
+      "target": "section_area",
+      "score": -39.71233480221281,
+      "ci95": [
+        -44.410800228118255,
+        -35.94869859095754
+      ],
+      "delta_from_original": -27.748157319516032,
+      "paired_delta_ci95": [
+        -31.363865819471485,
+        -24.881695098673326
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera",
+      "target": "breakthrough",
+      "score": 0.560546875,
+      "ci95": [
+        0.51953125,
+        0.60546875
+      ],
+      "delta_from_original": -0.12890625,
+      "paired_delta_ci95": [
+        -0.173828125,
+        -0.083984375
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "finish",
+      "target": "radius",
+      "score": -5.9992615891546075,
+      "ci95": [
+        -6.682832172897962,
+        -5.453491660576346
+      ],
+      "delta_from_original": -3.502614974796728,
+      "paired_delta_ci95": [
+        -4.18313830550643,
+        -2.9375575553133237
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "finish",
+      "target": "edge_ligament",
+      "score": -7.708005390792541,
+      "ci95": [
+        -8.704948561638746,
+        -6.856243062722285
+      ],
+      "delta_from_original": -5.577937530698011,
+      "paired_delta_ci95": [
+        -6.400966650713567,
+        -4.863907644563294
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "finish",
+      "target": "volume",
+      "score": -1.3764736838313216,
+      "ci95": [
+        -1.4983590030993947,
+        -1.2610935316724654
+      ],
+      "delta_from_original": 0.4151891885183048,
+      "paired_delta_ci95": [
+        0.2847964739732664,
+        0.5612433826698993
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "finish",
+      "target": "section_area",
+      "score": -5.370160117537773,
+      "ci95": [
+        -5.839337651482517,
+        -4.963579875356222
+      ],
+      "delta_from_original": -3.994191460610317,
+      "paired_delta_ci95": [
+        -4.385641710334959,
+        -3.6721995787628616
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "finish",
+      "target": "breakthrough",
+      "score": 0.8046875,
+      "ci95": [
+        0.771484375,
+        0.8359375
+      ],
+      "delta_from_original": -0.021484375,
+      "paired_delta_ci95": [
+        -0.064501953125,
+        0.0234375
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera_finish",
+      "target": "radius",
+      "score": -279.9264679699379,
+      "ci95": [
+        -314.5015176499323,
+        -246.72262478311106
+      ],
+      "delta_from_original": -277.9922870367742,
+      "paired_delta_ci95": [
+        -312.46420222800697,
+        -244.87224366359527
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera_finish",
+      "target": "edge_ligament",
+      "score": -228.4524336867184,
+      "ci95": [
+        -262.7827413656692,
+        -196.45648881789506
+      ],
+      "delta_from_original": -227.462484998562,
+      "paired_delta_ci95": [
+        -261.7534164648471,
+        -195.62675778038718
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera_finish",
+      "target": "volume",
+      "score": -60.35091347044945,
+      "ci95": [
+        -68.49286065280292,
+        -52.59839198687766
+      ],
+      "delta_from_original": -57.237381559305575,
+      "paired_delta_ci95": [
+        -65.22361282290235,
+        -49.59807545325408
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera_finish",
+      "target": "section_area",
+      "score": -49.730956176585885,
+      "ci95": [
+        -55.971699604708554,
+        -44.18369347190306
+      ],
+      "delta_from_original": -43.67838813556911,
+      "paired_delta_ci95": [
+        -49.658882608187554,
+        -38.51935735729318
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "camera_finish",
+      "target": "breakthrough",
+      "score": 0.3095703125,
+      "ci95": [
+        0.2685546875,
+        0.349609375
+      ],
+      "delta_from_original": -0.3828125,
+      "paired_delta_ci95": [
+        -0.431640625,
+        -0.33203125
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "double_camera_finish",
+      "target": "radius",
+      "score": -269.43207274240956,
+      "ci95": [
+        -302.77668192924347,
+        -237.53355434333977
+      ],
+      "delta_from_original": -267.37061959182324,
+      "paired_delta_ci95": [
+        -300.5851372399283,
+        -235.51621462216934
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "double_camera_finish",
+      "target": "edge_ligament",
+      "score": -223.2400112692724,
+      "ci95": [
+        -256.3534609724622,
+        -191.81786687616872
+      ],
+      "delta_from_original": -222.49113478010037,
+      "paired_delta_ci95": [
+        -255.61559022075443,
+        -191.16593031725301
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "double_camera_finish",
+      "target": "volume",
+      "score": -57.70958344958396,
+      "ci95": [
+        -65.52078733297685,
+        -50.18398988336749
+      ],
+      "delta_from_original": -54.87013301899729,
+      "paired_delta_ci95": [
+        -62.547782497996025,
+        -47.546670119418486
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "double_camera_finish",
+      "target": "section_area",
+      "score": -47.27835451327316,
+      "ci95": [
+        -53.293435279778116,
+        -41.95408021437997
+      ],
+      "delta_from_original": -42.69401231980759,
+      "paired_delta_ci95": [
+        -48.45499848769399,
+        -37.675574002890144
+      ]
+    },
+    {
+      "model": "pixels",
+      "condition": "double_camera_finish",
+      "target": "breakthrough",
+      "score": 0.3076171875,
+      "ci95": [
+        0.2675537109375,
+        0.34765625
+      ],
+      "delta_from_original": -0.380859375,
+      "paired_delta_ci95": [
+        -0.43359375,
+        -0.330078125
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "reference",
+      "target": "radius",
+      "score": 0.934295692358228,
+      "ci95": [
+        0.9269609365501288,
+        0.941190245923517
+      ],
+      "delta_from_original": -0.0005066505425606049,
+      "paired_delta_ci95": [
+        -0.010663699409353255,
+        0.010947592819213018
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "reference",
+      "target": "edge_ligament",
+      "score": 0.5970477441055086,
+      "ci95": [
+        0.5442590252316765,
+        0.6385835419685125
+      ],
+      "delta_from_original": -0.3265773906402525,
+      "paired_delta_ci95": [
+        -0.3757132853734935,
+        -0.2879475005578997
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "reference",
+      "target": "volume",
+      "score": 0.9182828540175777,
+      "ci95": [
+        0.9093257896476008,
+        0.9260206880419214
+      ],
+      "delta_from_original": -0.00864842834740509,
+      "paired_delta_ci95": [
+        -0.018434912378550862,
+        0.002346372131292135
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "reference",
+      "target": "section_area",
+      "score": 0.7150492890795426,
+      "ci95": [
+        0.6886140682332322,
+        0.7396564039441799
+      ],
+      "delta_from_original": -0.12509252294580264,
+      "paired_delta_ci95": [
+        -0.14709481764009077,
+        -0.1034917174861876
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "reference",
+      "target": "breakthrough",
+      "score": 0.89453125,
+      "ci95": [
+        0.8671875,
+        0.919921875
+      ],
+      "delta_from_original": -0.02734375,
+      "paired_delta_ci95": [
+        -0.0546875,
+        -0.001953125
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera",
+      "target": "radius",
+      "score": -6.579356049482207,
+      "ci95": [
+        -7.42481253503917,
+        -5.814965432845317
+      ],
+      "delta_from_original": 1.3894349521449953,
+      "paired_delta_ci95": [
+        0.7808794160687598,
+        2.0733246011355684
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera",
+      "target": "edge_ligament",
+      "score": -0.6059570298754324,
+      "ci95": [
+        -0.841490481086464,
+        -0.4048246569258114
+      ],
+      "delta_from_original": 7.942237416559998,
+      "paired_delta_ci95": [
+        6.920580515691438,
+        9.132337924489551
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera",
+      "target": "volume",
+      "score": -7.498375059855437,
+      "ci95": [
+        -8.44466811146811,
+        -6.657356095949309
+      ],
+      "delta_from_original": 6.326099425341729,
+      "paired_delta_ci95": [
+        5.249996314248092,
+        7.614905885465854
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera",
+      "target": "section_area",
+      "score": -8.904910881469801,
+      "ci95": [
+        -9.96686545222972,
+        -7.998138991708164
+      ],
+      "delta_from_original": 3.059266601226973,
+      "paired_delta_ci95": [
+        2.114427407247518,
+        4.128523679562541
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera",
+      "target": "breakthrough",
+      "score": 0.751953125,
+      "ci95": [
+        0.71484375,
+        0.787158203125
+      ],
+      "delta_from_original": 0.0625,
+      "paired_delta_ci95": [
+        0.017578125,
+        0.103515625
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "finish",
+      "target": "radius",
+      "score": -3.29164320946727,
+      "ci95": [
+        -3.6577876255687336,
+        -3.0052772505435024
+      ],
+      "delta_from_original": -0.7949965951093905,
+      "paired_delta_ci95": [
+        -1.024791004419302,
+        -0.590911530279478
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "finish",
+      "target": "edge_ligament",
+      "score": -0.8206107912640781,
+      "ci95": [
+        -1.0765465013050604,
+        -0.6176794048804491
+      ],
+      "delta_from_original": 1.309457068830452,
+      "paired_delta_ci95": [
+        1.0706929833781413,
+        1.5581463810538672
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "finish",
+      "target": "volume",
+      "score": -3.0291477398961915,
+      "ci95": [
+        -3.33548305167283,
+        -2.7821113316051065
+      ],
+      "delta_from_original": -1.237484867546565,
+      "paired_delta_ci95": [
+        -1.4745938801725784,
+        -1.0315300438484551
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "finish",
+      "target": "section_area",
+      "score": -2.3031967697087055,
+      "ci95": [
+        -2.5740976517650385,
+        -2.065091552547277
+      ],
+      "delta_from_original": -0.9272281127812496,
+      "paired_delta_ci95": [
+        -1.144340641202118,
+        -0.7339686795944933
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "finish",
+      "target": "breakthrough",
+      "score": 0.826171875,
+      "ci95": [
+        0.794921875,
+        0.859375
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        -0.039111328125,
+        0.0390625
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera_finish",
+      "target": "radius",
+      "score": -16.971060918262374,
+      "ci95": [
+        -18.995099523678537,
+        -15.100239181229698
+      ],
+      "delta_from_original": -15.03687998509869,
+      "paired_delta_ci95": [
+        -16.769054949364012,
+        -13.483646788627315
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera_finish",
+      "target": "edge_ligament",
+      "score": -9.911056856452335,
+      "ci95": [
+        -11.673585346969887,
+        -8.479798204685487
+      ],
+      "delta_from_original": -8.921108168295934,
+      "paired_delta_ci95": [
+        -10.563826845418012,
+        -7.574116177595781
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera_finish",
+      "target": "volume",
+      "score": -19.66079894439956,
+      "ci95": [
+        -21.76595943983627,
+        -17.919584493572714
+      ],
+      "delta_from_original": -16.547267033255682,
+      "paired_delta_ci95": [
+        -18.387859425669202,
+        -15.031484867884188
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera_finish",
+      "target": "section_area",
+      "score": -19.886034582371344,
+      "ci95": [
+        -21.8751500354894,
+        -18.271108654505237
+      ],
+      "delta_from_original": -13.833466541354571,
+      "paired_delta_ci95": [
+        -15.412693684489566,
+        -12.509620301525889
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "camera_finish",
+      "target": "breakthrough",
+      "score": 0.7099609375,
+      "ci95": [
+        0.6708984375,
+        0.7470703125
+      ],
+      "delta_from_original": 0.017578125,
+      "paired_delta_ci95": [
+        -0.025390625,
+        0.05859375
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "double_camera_finish",
+      "target": "radius",
+      "score": -17.181661036898817,
+      "ci95": [
+        -19.456233688680225,
+        -15.06626180016993
+      ],
+      "delta_from_original": -15.120207886312507,
+      "paired_delta_ci95": [
+        -17.011451373964434,
+        -13.430076497761833
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "double_camera_finish",
+      "target": "edge_ligament",
+      "score": -10.874859881929183,
+      "ci95": [
+        -12.740154956592118,
+        -9.359942910051446
+      ],
+      "delta_from_original": -10.125983392757147,
+      "paired_delta_ci95": [
+        -11.972763161236557,
+        -8.667615425352734
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "double_camera_finish",
+      "target": "volume",
+      "score": -19.120619110410992,
+      "ci95": [
+        -21.209466412111418,
+        -17.294219320985587
+      ],
+      "delta_from_original": -16.281168679824322,
+      "paired_delta_ci95": [
+        -18.18131121733446,
+        -14.667217277612831
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "double_camera_finish",
+      "target": "section_area",
+      "score": -18.959921237132818,
+      "ci95": [
+        -20.917315023617483,
+        -17.435359653611307
+      ],
+      "delta_from_original": -14.375579043667251,
+      "paired_delta_ci95": [
+        -15.991914439917615,
+        -13.101846987040352
+      ]
+    },
+    {
+      "model": "untrained",
+      "condition": "double_camera_finish",
+      "target": "breakthrough",
+      "score": 0.7060546875,
+      "ci95": [
+        0.6669677734375,
+        0.744140625
+      ],
+      "delta_from_original": 0.017578125,
+      "paired_delta_ci95": [
+        -0.0234375,
+        0.058642578124999956
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "reference",
+      "target": "radius",
+      "score": 0.9348023429007886,
+      "ci95": [
+        0.9233259460642601,
+        0.9442223588622753
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "reference",
+      "target": "edge_ligament",
+      "score": 0.9236251347457611,
+      "ci95": [
+        0.9099554927291744,
+        0.9358531615836369
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "reference",
+      "target": "volume",
+      "score": 0.9269312823649828,
+      "ci95": [
+        0.9162191270225366,
+        0.9356194501599966
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "reference",
+      "target": "section_area",
+      "score": 0.8401418120253452,
+      "ci95": [
+        0.8181266246608848,
+        0.8590988157828358
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "reference",
+      "target": "breakthrough",
+      "score": 0.921875,
+      "ci95": [
+        0.898388671875,
+        0.943359375
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera",
+      "target": "radius",
+      "score": -7.968791001627203,
+      "ci95": [
+        -9.117899724501438,
+        -7.0170673209668335
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera",
+      "target": "edge_ligament",
+      "score": -8.54819444643543,
+      "ci95": [
+        -9.926619765312642,
+        -7.392576609960112
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera",
+      "target": "volume",
+      "score": -13.824474485197166,
+      "ci95": [
+        -15.784933624360768,
+        -12.197160753379311
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera",
+      "target": "section_area",
+      "score": -11.964177482696774,
+      "ci95": [
+        -13.687050610350076,
+        -10.503564821202028
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera",
+      "target": "breakthrough",
+      "score": 0.689453125,
+      "ci95": [
+        0.650390625,
+        0.728515625
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "finish",
+      "target": "radius",
+      "score": -2.4966466143578794,
+      "ci95": [
+        -2.8682572809860503,
+        -2.1714328523503585
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "finish",
+      "target": "edge_ligament",
+      "score": -2.13006786009453,
+      "ci95": [
+        -2.565904308241588,
+        -1.7582282428737441
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "finish",
+      "target": "volume",
+      "score": -1.7916628723496264,
+      "ci95": [
+        -1.9984251359590262,
+        -1.6002076963133778
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "finish",
+      "target": "section_area",
+      "score": -1.3759686569274558,
+      "ci95": [
+        -1.5707926743671639,
+        -1.1913050224278008
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "finish",
+      "target": "breakthrough",
+      "score": 0.826171875,
+      "ci95": [
+        0.791015625,
+        0.857470703125
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera_finish",
+      "target": "radius",
+      "score": -1.934180933163685,
+      "ci95": [
+        -2.3578382497183417,
+        -1.5805466408227755
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera_finish",
+      "target": "edge_ligament",
+      "score": -0.9899486881564006,
+      "ci95": [
+        -1.2725902478631728,
+        -0.7546235691606095
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera_finish",
+      "target": "volume",
+      "score": -3.113531911143876,
+      "ci95": [
+        -3.445682757937051,
+        -2.8180268883949093
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera_finish",
+      "target": "section_area",
+      "score": -6.052568041016774,
+      "ci95": [
+        -6.696109471629451,
+        -5.490433096227215
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "camera_finish",
+      "target": "breakthrough",
+      "score": 0.6923828125,
+      "ci95": [
+        0.65234375,
+        0.7294921875
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "double_camera_finish",
+      "target": "radius",
+      "score": -2.0614531505863094,
+      "ci95": [
+        -2.539574667063052,
+        -1.6630431015555807
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "double_camera_finish",
+      "target": "edge_ligament",
+      "score": -0.7488764891720361,
+      "ci95": [
+        -0.9834311803245931,
+        -0.5559803303075744
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "double_camera_finish",
+      "target": "volume",
+      "score": -2.839450430586671,
+      "ci95": [
+        -3.1679718272729627,
+        -2.5498183607332283
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "double_camera_finish",
+      "target": "section_area",
+      "score": -4.584342193465567,
+      "ci95": [
+        -5.095394202257456,
+        -4.136921635534958
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "original",
+      "condition": "double_camera_finish",
+      "target": "breakthrough",
+      "score": 0.6884765625,
+      "ci95": [
+        0.6484130859375,
+        0.7265625
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "reference",
+      "target": "radius",
+      "score": 0.9731768935775834,
+      "ci95": [
+        0.9693502327624086,
+        0.9765359381909119
+      ],
+      "delta_from_original": 0.03837455067679485,
+      "paired_delta_ci95": [
+        0.028307254644372153,
+        0.05006845746224129
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "reference",
+      "target": "edge_ligament",
+      "score": 0.9623979219700379,
+      "ci95": [
+        0.956688269928867,
+        0.9674504883050554
+      ],
+      "delta_from_original": 0.038772787224276795,
+      "paired_delta_ci95": [
+        0.026442497894430417,
+        0.051327406056594804
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "reference",
+      "target": "volume",
+      "score": 0.9568939334600779,
+      "ci95": [
+        0.9503231317504841,
+        0.961917057621175
+      ],
+      "delta_from_original": 0.029962651095095105,
+      "paired_delta_ci95": [
+        0.020979506016782987,
+        0.04006586684703831
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "reference",
+      "target": "section_area",
+      "score": 0.813748411141906,
+      "ci95": [
+        0.7902057808278986,
+        0.8359840088572382
+      ],
+      "delta_from_original": -0.026393400883439222,
+      "paired_delta_ci95": [
+        -0.04718201283523933,
+        -0.004561505698189832
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "reference",
+      "target": "breakthrough",
+      "score": 0.921875,
+      "ci95": [
+        0.8984375,
+        0.9453125
+      ],
+      "delta_from_original": 0.0,
+      "paired_delta_ci95": [
+        -0.017626953124999997,
+        0.017578125
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera",
+      "target": "radius",
+      "score": -10.564668215326998,
+      "ci95": [
+        -11.952438187514861,
+        -9.391043433256758
+      ],
+      "delta_from_original": -2.5958772136997954,
+      "paired_delta_ci95": [
+        -3.377923735147457,
+        -1.9536390694348507
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera",
+      "target": "edge_ligament",
+      "score": -6.9005597732838595,
+      "ci95": [
+        -8.080775203574692,
+        -5.976509736496697
+      ],
+      "delta_from_original": 1.64763467315157,
+      "paired_delta_ci95": [
+        1.0147602976562768,
+        2.288696911495203
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera",
+      "target": "volume",
+      "score": -75.67285576300942,
+      "ci95": [
+        -86.78796876172954,
+        -65.85853048509865
+      ],
+      "delta_from_original": -61.84838127781226,
+      "paired_delta_ci95": [
+        -71.64615663240713,
+        -53.39376569153917
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera",
+      "target": "section_area",
+      "score": -74.40383731680143,
+      "ci95": [
+        -85.11121812673329,
+        -64.84081684769558
+      ],
+      "delta_from_original": -62.43965983410465,
+      "paired_delta_ci95": [
+        -71.65369655703344,
+        -53.75733761348122
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera",
+      "target": "breakthrough",
+      "score": 0.716796875,
+      "ci95": [
+        0.677685546875,
+        0.755859375
+      ],
+      "delta_from_original": 0.02734375,
+      "paired_delta_ci95": [
+        -0.005859375,
+        0.060546875
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "finish",
+      "target": "radius",
+      "score": -17.648286756450567,
+      "ci95": [
+        -19.16428874528678,
+        -16.378345249817514
+      ],
+      "delta_from_original": -15.151640142092688,
+      "paired_delta_ci95": [
+        -16.50824896706714,
+        -14.068641289969278
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "finish",
+      "target": "edge_ligament",
+      "score": -0.39605085922560934,
+      "ci95": [
+        -0.6223899445779485,
+        -0.21472070606170815
+      ],
+      "delta_from_original": 1.7340170008689209,
+      "paired_delta_ci95": [
+        1.4677250482337234,
+        2.0194735186760715
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "finish",
+      "target": "volume",
+      "score": -7.636776600004172,
+      "ci95": [
+        -8.293772555317108,
+        -7.095953090602821
+      ],
+      "delta_from_original": -5.845113727654546,
+      "paired_delta_ci95": [
+        -6.408818203565307,
+        -5.379820126289502
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "finish",
+      "target": "section_area",
+      "score": -17.175031894567933,
+      "ci95": [
+        -18.86397389281914,
+        -15.792422056137138
+      ],
+      "delta_from_original": -15.799063237640478,
+      "paired_delta_ci95": [
+        -17.387521098869414,
+        -14.53384102284357
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "finish",
+      "target": "breakthrough",
+      "score": 0.8125,
+      "ci95": [
+        0.775390625,
+        0.84765625
+      ],
+      "delta_from_original": -0.013671875,
+      "paired_delta_ci95": [
+        -0.0546875,
+        0.025390625
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera_finish",
+      "target": "radius",
+      "score": -15.466213862264865,
+      "ci95": [
+        -17.639425447180425,
+        -13.431445540116808
+      ],
+      "delta_from_original": -13.532032929101181,
+      "paired_delta_ci95": [
+        -15.520454372227746,
+        -11.617736263996445
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera_finish",
+      "target": "edge_ligament",
+      "score": -5.8317691260729445,
+      "ci95": [
+        -6.719704361448891,
+        -5.106387977474839
+      ],
+      "delta_from_original": -4.841820437916544,
+      "paired_delta_ci95": [
+        -5.66467707699384,
+        -4.1526791961185605
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera_finish",
+      "target": "volume",
+      "score": -91.80781176118548,
+      "ci95": [
+        -103.88318484638525,
+        -81.31631145943923
+      ],
+      "delta_from_original": -88.6942798500416,
+      "paired_delta_ci95": [
+        -100.5483424110306,
+        -78.56148370354569
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera_finish",
+      "target": "section_area",
+      "score": -101.74098778173901,
+      "ci95": [
+        -113.55757175084004,
+        -91.82508299618542
+      ],
+      "delta_from_original": -95.68841974072224,
+      "paired_delta_ci95": [
+        -106.9957058535323,
+        -86.01351707948957
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "camera_finish",
+      "target": "breakthrough",
+      "score": 0.4775390625,
+      "ci95": [
+        0.435546875,
+        0.521484375
+      ],
+      "delta_from_original": -0.21484375,
+      "paired_delta_ci95": [
+        -0.259814453125,
+        -0.166015625
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "double_camera_finish",
+      "target": "radius",
+      "score": -14.84479879950172,
+      "ci95": [
+        -16.946611141480858,
+        -12.78856457520963
+      ],
+      "delta_from_original": -12.783345648915411,
+      "paired_delta_ci95": [
+        -14.746333616570043,
+        -10.966694652963533
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "double_camera_finish",
+      "target": "edge_ligament",
+      "score": -7.089241356924433,
+      "ci95": [
+        -8.063039098241058,
+        -6.264057057304048
+      ],
+      "delta_from_original": -6.340364867752396,
+      "paired_delta_ci95": [
+        -7.3018587585174615,
+        -5.552835211946798
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "double_camera_finish",
+      "target": "volume",
+      "score": -92.25304497055073,
+      "ci95": [
+        -104.38635301437539,
+        -81.64315706599828
+      ],
+      "delta_from_original": -89.41359453996407,
+      "paired_delta_ci95": [
+        -101.27871856610476,
+        -78.94228354847613
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "double_camera_finish",
+      "target": "section_area",
+      "score": -97.76981638401703,
+      "ci95": [
+        -109.2727012520536,
+        -87.7393706813668
+      ],
+      "delta_from_original": -93.18547419055147,
+      "paired_delta_ci95": [
+        -104.45634707702351,
+        -83.37290283597194
+      ]
+    },
+    {
+      "model": "extended",
+      "condition": "double_camera_finish",
+      "target": "breakthrough",
+      "score": 0.5009765625,
+      "ci95": [
+        0.4609130859375,
+        0.5458984375
+      ],
+      "delta_from_original": -0.1875,
+      "paired_delta_ci95": [
+        -0.234375,
+        -0.134765625
+      ]
+    }
+  ],
+  "retrieval": {
+    "pixels": {
+      "camera": {
+        "top1": 0.005859375,
+        "top10": 0.03515625,
+        "median_rank": 272.0
+      },
+      "finish": {
+        "top1": 0.017578125,
+        "top10": 0.1669921875,
+        "median_rank": 51.0
+      },
+      "camera_finish": {
+        "top1": 0.001953125,
+        "top10": 0.0302734375,
+        "median_rank": 262.0
+      }
+    },
+    "untrained": {
+      "camera": {
+        "top1": 0.001953125,
+        "top10": 0.02734375,
+        "median_rank": 242.5
+      },
+      "finish": {
+        "top1": 0.0498046875,
+        "top10": 0.181640625,
+        "median_rank": 61.0
+      },
+      "camera_finish": {
+        "top1": 0.0009765625,
+        "top10": 0.0185546875,
+        "median_rank": 253.5
+      }
+    },
+    "original": {
+      "camera": {
+        "top1": 0.0048828125,
+        "top10": 0.025390625,
+        "median_rank": 235.0
+      },
+      "finish": {
+        "top1": 0.013671875,
+        "top10": 0.0771484375,
+        "median_rank": 140.0
+      },
+      "camera_finish": {
+        "top1": 0.0029296875,
+        "top10": 0.01953125,
+        "median_rank": 254.5
+      }
+    },
+    "extended": {
+      "camera": {
+        "top1": 0.0009765625,
+        "top10": 0.0234375,
+        "median_rank": 230.0
+      },
+      "finish": {
+        "top1": 0.001953125,
+        "top10": 0.0205078125,
+        "median_rank": 240.5
+      },
+      "camera_finish": {
+        "top1": 0.0009765625,
+        "top10": 0.0126953125,
+        "median_rank": 242.0
+      }
+    }
+  },
+  "exact_rgb_tie_pairs": {
+    "reference": 0,
+    "camera": 0,
+    "finish": 0,
+    "camera_finish": 1,
+    "double_camera_finish": 1
+  }
+}

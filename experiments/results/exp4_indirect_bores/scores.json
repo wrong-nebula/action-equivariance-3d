@@ -1,0 +1,133 @@
+{
+  "checkpoint_sha256": "43192233d70705808bb838bd84346491d7ab835ec3ea8457b377bd76fd4f6ab4",
+  "primary_random_seed": 99,
+  "sensitivity_seed": 7,
+  "heads": {
+    "trained": {
+      "epoch": 20,
+      "threshold": -0.11267373710870743,
+      "validation_correct": 263
+    },
+    "random": {
+      "epoch": 20,
+      "threshold": -0.1601380854845047,
+      "validation_correct": 263
+    },
+    "random_7": {
+      "epoch": 10,
+      "threshold": -0.05644305422902107,
+      "validation_correct": 261
+    }
+  },
+  "panels": {
+    "test": {
+      "models": {
+        "trained": {
+          "n": 512,
+          "correct": 257,
+          "blind_correct": 161,
+          "through_correct": 96,
+          "accuracy_ci95": [
+            0.4921875,
+            0.51171875
+          ]
+        },
+        "random": {
+          "n": 512,
+          "correct": 259,
+          "blind_correct": 57,
+          "through_correct": 202,
+          "accuracy_ci95": [
+            0.498046875,
+            0.515625
+          ]
+        },
+        "random_7": {
+          "n": 512,
+          "correct": 257,
+          "blind_correct": 65,
+          "through_correct": 192,
+          "accuracy_ci95": [
+            0.5,
+            0.505859375
+          ]
+        }
+      },
+      "paired": {
+        "trained_minus_random": {
+          "gain": -0.00390625,
+          "ci95": [
+            -0.017578125,
+            0.009765625
+          ]
+        },
+        "trained_minus_random_7": {
+          "gain": 0.0,
+          "ci95": [
+            -0.009765625,
+            0.01171875
+          ]
+        }
+      }
+    },
+    "confirmation": {
+      "models": {
+        "trained": {
+          "n": 512,
+          "correct": 260,
+          "blind_correct": 153,
+          "through_correct": 107,
+          "accuracy_ci95": [
+            0.5,
+            0.517578125
+          ]
+        },
+        "random": {
+          "n": 512,
+          "correct": 255,
+          "blind_correct": 94,
+          "through_correct": 161,
+          "accuracy_ci95": [
+            0.490234375,
+            0.505859375
+          ]
+        },
+        "random_7": {
+          "n": 512,
+          "correct": 256,
+          "blind_correct": 117,
+          "through_correct": 139,
+          "accuracy_ci95": [
+            0.4921875,
+            0.5078125
+          ]
+        }
+      },
+      "paired": {
+        "trained_minus_random": {
+          "gain": 0.009765625,
+          "ci95": [
+            -4.882812499998335e-05,
+            0.021484375
+          ]
+        },
+        "trained_minus_random_7": {
+          "gain": 0.0078125,
+          "ci95": [
+            -0.00390625,
+            0.021484375
+          ]
+        }
+      }
+    }
+  },
+  "native_size": [
+    128,
+    128
+  ],
+  "reconstruction_correct": {
+    "trained": 65,
+    "random": 64,
+    "random_7": 64
+  }
+}

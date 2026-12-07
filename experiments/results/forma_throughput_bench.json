@@ -1,0 +1,11 @@
+[
+  {"env": "pose3d", "size": 64,  "ms_per_frame_1t": 0.076, "fps_1t": 13097, "threads": 8, "fps_mt": 41166},
+  {"env": "dock3d", "size": 64,  "ms_per_frame_1t": 0.200, "fps_1t": 5000,  "threads": 8, "fps_mt": 11014},
+  {"env": "cad3d",  "size": 64,  "ms_per_frame_1t": 0.980, "fps_1t": 1020,  "threads": 8, "fps_mt": 6878},
+  {"env": "pose3d", "size": 128, "ms_per_frame_1t": 0.138, "fps_1t": 7252,  "threads": 8, "fps_mt": 27647},
+  {"env": "dock3d", "size": 128, "ms_per_frame_1t": 0.272, "fps_1t": 3682,  "threads": 8, "fps_mt": 12082},
+  {"env": "cad3d",  "size": 128, "ms_per_frame_1t": 0.844, "fps_1t": 1185,  "threads": 8, "fps_mt": 4987},
+  {"env": "pose3d", "size": 224, "ms_per_frame_1t": 0.287, "fps_1t": 3485,  "threads": 8, "fps_mt": 15367},
+  {"env": "dock3d", "size": 224, "ms_per_frame_1t": 0.382, "fps_1t": 2615,  "threads": 8, "fps_mt": 11853},
+  {"env": "cad3d",  "size": 224, "ms_per_frame_1t": 1.793, "fps_1t": 558,   "threads": 8, "fps_mt": 3926}
+]

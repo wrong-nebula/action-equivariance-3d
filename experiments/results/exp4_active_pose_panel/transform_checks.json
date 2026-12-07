@@ -1,0 +1,10 @@
+{
+  "stocks": 80,
+  "min_silhouette_iou": 0.9497041420118343,
+  "mean_silhouette_iou": 0.9723702438047219,
+  "max_world_to_native_vertex_discrepancy_px": 2.842170943040401e-14,
+  "max_fixation_error_px": 0.0,
+  "max_world_light_dot_error": 1.1102230246251565e-16,
+  "unchanged_left_right_background": true,
+  "stock_invariant_to_state": true
+}

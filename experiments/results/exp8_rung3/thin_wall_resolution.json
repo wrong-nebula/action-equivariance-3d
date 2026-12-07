@@ -1,0 +1,21 @@
+{
+  "all": {
+    "configs": 704,
+    "meshes": 88,
+    "thin_wall_flags": 288,
+    "auroc": {
+      "224": 0.5899,
+      "128": 0.6064
+    }
+  },
+  "wall_0.6_to_1.0_mm": {
+    "configs": 28,
+    "meshes": 7,
+    "thin_wall_flags": 16,
+    "auroc": {
+      "224": 0.5573,
+      "128": 0.5781
+    }
+  },
+  "reference_224_auroc": 0.5899
+}

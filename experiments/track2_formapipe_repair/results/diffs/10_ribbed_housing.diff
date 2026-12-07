@@ -1,0 +1,15 @@
+--- a/10_ribbed_housing.forma
++++ b/10_ribbed_housing.forma
+@@ -7,8 +7,8 @@
+ bore_r = 7.0      # @pin  central bearing shaft bore radius (mm)
+ 
+-wall_t = 0.35     # @range(0.35, 4.5)  housing shell & floor thickness (mm)
+-body_h = 26.0     # @range(16.0, 34.0) overall housing height (mm)
+-rib_t = 2.5       # @range(1.5, 5.5)   internal stiffening rib width (mm)
+-orient_rx = 180.0 # @orient            build-plate X rotation (deg: 0, 90, 180, 270)
++wall_t = 1.57     # @range(0.35, 4.5)  housing shell & floor thickness (mm)
++body_h = 25.0     # @range(16.0, 34.0) overall housing height (mm)
++rib_t = 2.48      # @range(1.5, 5.5)   internal stiffening rib width (mm)
++orient_rx = 0.0   # @orient            build-plate X rotation (deg: 0, 90, 180, 270)
+ orient_ry = 0.0   # @orient            build-plate Y rotation (deg: 0, 90, 180, 270)
+ 

@@ -1,0 +1,13 @@
+--- a/01_thin_flange.forma
++++ b/01_thin_flange.forma
+@@ -8,7 +8,7 @@
+ bolt_hole = 2.6  # @pin  M5 clearance hole radius (mm)
+ 
+-plate_t = 0.35   # @range(0.35, 6.0)  base flange thickness (mm)
+-boss_h = 8.0     # central shaft collar height (mm) — auto-discovered tunable scalar
+-boss_wall = 0.35 # @range(0.35, 6.0)  central collar wall thickness (mm)
++plate_t = 2.38   # @range(0.35, 6.0)  base flange thickness (mm)
++boss_h = 4.6     # central shaft collar height (mm) — auto-discovered tunable scalar
++boss_wall = 3.82 # @range(0.35, 6.0)  central collar wall thickness (mm)
+ 
+ _base = cyl(outer_r, plate_t, segs=48, z0=0.0)

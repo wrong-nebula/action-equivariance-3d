@@ -1,0 +1,14 @@
+{
+  "upper": {
+    "n": 64,
+    "identical_effective_through_cuts": 51,
+    "max_fraction_changed": 0.000732421875,
+    "mean_absolute_RGB_difference_0_to_255": 2.0345052083333332e-05
+  },
+  "lower": {
+    "n": 64,
+    "identical_effective_through_cuts": 48,
+    "max_fraction_changed": 0.00042724609375,
+    "mean_absolute_RGB_difference_0_to_255": 1.2079874674479164e-05
+  }
+}
