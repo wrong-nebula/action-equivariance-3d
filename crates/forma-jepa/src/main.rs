@@ -1087,6 +1087,8 @@ fn main() {
             let mut per_frame_dr = false;
             let mut paired_clean = false;
             let mut include_wrist = false;
+            let mut include_rgbd = false;
+            let mut v2_lighting = false;
             let mut out = PathBuf::from("dock6d_out");
             let mut i = 2;
             while i < args.len() {
@@ -1099,12 +1101,26 @@ fn main() {
                     "--per-frame-dr" => { per_frame_dr = true; }
                     "--paired-clean" => { paired_clean = true; }
                     "--wrist" => { include_wrist = true; }
+                    "--rgbd" => { include_rgbd = true; }
+                    "--v2-lighting" | "--v2-aug" => { v2_lighting = true; }
                     "--out" => { i += 1; out = PathBuf::from(&args[i]); }
                     other => { eprintln!("unknown arg {other}"); std::process::exit(1); }
                 }
                 i += 1;
             }
-            dock6d::generate_dock6d(episodes, steps, size, seed, domain_rand, per_frame_dr, paired_clean, include_wrist, out)
+            dock6d::generate_dock6d(dock6d::Dock6dGenOptions {
+                episodes,
+                steps,
+                size,
+                seed,
+                domain_rand,
+                per_frame_dr,
+                paired_clean,
+                include_wrist,
+                include_rgbd,
+                v2_lighting,
+                out_dir: out,
+            })
         }
         "server-dock6d" => dock6d::run_server_dock6d(),
         "check-dock6d" => dock6d::check_dock6d(),

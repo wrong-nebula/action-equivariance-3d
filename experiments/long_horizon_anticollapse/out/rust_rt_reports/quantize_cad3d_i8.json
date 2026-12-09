@@ -1,0 +1,16 @@
+{
+  "compression_x": 3.75,
+  "dtype": "i8",
+  "files": [
+    {
+      "compression_x": 3.75,
+      "file": "model.safetensors",
+      "in_mb": 1.891,
+      "out_mb": 0.504
+    }
+  ],
+  "in_dir": "experiments/long_horizon_anticollapse/out/export_conv_wm_cad3d",
+  "out_dir": "experiments/long_horizon_anticollapse/out/export_conv_wm_cad3d_i8",
+  "total_in_mb": 1.891,
+  "total_out_mb": 0.504
+}

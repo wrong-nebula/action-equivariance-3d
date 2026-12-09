@@ -1,0 +1,18 @@
+{
+  "arch": "conv_mlp_wm_v1",
+  "binary_bytes": 1183392,
+  "binary_mb": 1.183,
+  "cold_load_ms": 0.711,
+  "e2e_1frame_plus_32step_ms": 4.056,
+  "encode_1frame_median_us": 3334.229,
+  "env": "dock3d",
+  "horizon_steps": 32,
+  "imagined_steps_per_sec": 41480.0,
+  "mpc_batch_rollout_median_ms": 49.373,
+  "mpc_candidates": 64,
+  "precision": "int8_w8_a32",
+  "rollout_1x32_median_us": 721.521,
+  "weights_bytes": 504144,
+  "weights_kb": 492.328,
+  "wm_params": 470996
+}
