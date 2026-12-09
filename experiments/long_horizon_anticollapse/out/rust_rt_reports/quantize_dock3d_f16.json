@@ -1,0 +1,16 @@
+{
+  "compression_x": 1.968,
+  "dtype": "f16",
+  "files": [
+    {
+      "compression_x": 1.968,
+      "file": "model.safetensors",
+      "in_mb": 1.89,
+      "out_mb": 0.96
+    }
+  ],
+  "in_dir": "experiments/long_horizon_anticollapse/out/export_conv_wm_dock3d",
+  "out_dir": "experiments/long_horizon_anticollapse/out/export_conv_wm_dock3d_f16",
+  "total_in_mb": 1.89,
+  "total_out_mb": 0.96
+}

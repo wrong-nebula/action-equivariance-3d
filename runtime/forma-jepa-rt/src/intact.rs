@@ -8,8 +8,11 @@ use safetensors::SafeTensors;
 use serde::Deserialize;
 
 use crate::error::{RtError, RtResult};
-use crate::ops::{gelu_inplace, gemm_nt, layer_norm};
-use crate::vit::read_f32_tensor;
+use crate::ops::{
+    add_bias_rows, gelu_inplace, gemm_nn_strided, gemm_nt_strided, gemm_nt_weight, layer_norm,
+    softmax_rows_inplace, WeightMatrix,
+};
+use crate::vit::{read_f32_tensor, read_weight_matrix};
 
 #[derive(Debug, Deserialize)]
 #[serde(tag = "type", rename_all = "lowercase")]
@@ -55,7 +58,24 @@ pub struct IntactConfig {
     pub projector_act: String,
     #[serde(default = "default_silu")]
     pub action_encoder_act: String,
+    #[serde(default)]
+    pub contact_dim: usize,
+    #[serde(default = "default_one")]
+    pub chunk_steps: usize,
+    #[serde(default)]
+    pub num_queries: usize,
+    #[serde(default)]
+    pub cross_dim: usize,
+    #[serde(default)]
+    pub cross_heads: usize,
+    #[serde(default)]
+    pub head_hidden: usize,
+    #[serde(default)]
     layers: Vec<RawActorLayer>,
+}
+
+fn default_one() -> usize {
+    1
 }
 
 fn default_num_views() -> usize {
@@ -82,7 +102,7 @@ enum ActorLayer {
     Linear {
         in_features: usize,
         out_features: usize,
-        weight: Box<[f32]>,
+        weight: WeightMatrix,
         bias: Box<[f32]>,
     },
     LayerNorm {
@@ -97,11 +117,332 @@ enum ActorLayer {
 }
 
 #[derive(Debug)]
+struct DenseCrossAttnHead {
+    vit_dim: usize,
+    cross_dim: usize,
+    num_queries: usize,
+    num_heads: usize,
+    ffn_dim: usize,
+    head_hidden: usize,
+    chunk_steps: usize,
+    action_dim: usize,
+    contact_dim: usize,
+    eps: f32,
+    kv_proj_w: WeightMatrix,
+    kv_proj_b: Box<[f32]>,
+    view_embed: Box<[f32]>,
+    query_tokens: Box<[f32]>,
+    ctx_proj_w: WeightMatrix,
+    ctx_proj_b: Box<[f32]>,
+    q_norm_w: Box<[f32]>,
+    q_norm_b: Box<[f32]>,
+    kv_norm_w: Box<[f32]>,
+    kv_norm_b: Box<[f32]>,
+    q_proj_w: WeightMatrix,
+    q_proj_b: Box<[f32]>,
+    k_proj_w: WeightMatrix,
+    k_proj_b: Box<[f32]>,
+    v_proj_w: WeightMatrix,
+    v_proj_b: Box<[f32]>,
+    out_proj_w: WeightMatrix,
+    out_proj_b: Box<[f32]>,
+    ffn_norm_w: Box<[f32]>,
+    ffn_norm_b: Box<[f32]>,
+    ffn0_w: WeightMatrix,
+    ffn0_b: Box<[f32]>,
+    ffn2_w: WeightMatrix,
+    ffn2_b: Box<[f32]>,
+    head_norm_w: Box<[f32]>,
+    head_norm_b: Box<[f32]>,
+    head0_w: WeightMatrix,
+    head0_b: Box<[f32]>,
+    head2_w: WeightMatrix,
+    head2_b: Box<[f32]>,
+}
+
+impl DenseCrossAttnHead {
+    fn load(st: &SafeTensors<'_>, cfg: &IntactConfig) -> RtResult<Self> {
+        let d = cfg.embed_dim;
+        let dc = cfg.cross_dim;
+        let q = cfg.num_queries;
+        let h = cfg.cross_heads;
+        let hh = cfg.head_hidden;
+        let k_steps = cfg.chunk_steps.max(1);
+        let a = cfg.action_dim;
+        let cdim = cfg.contact_dim;
+        if dc == 0 || q == 0 || h == 0 || !dc.is_multiple_of(h) {
+            return Err(RtError::invalid(format!(
+                "invalid dense_cross_attn config: cross_dim={dc} num_queries={q} cross_heads={h}"
+            )));
+        }
+        let ffn_dim = 2 * dc;
+        let ctx_in = 4 * d + cfg.action_emb_dim + cdim;
+        let flat_q = q * dc;
+        Ok(Self {
+            vit_dim: d,
+            cross_dim: dc,
+            num_queries: q,
+            num_heads: h,
+            ffn_dim,
+            head_hidden: hh,
+            chunk_steps: k_steps,
+            action_dim: a,
+            contact_dim: cdim,
+            eps: 1e-5,
+            kv_proj_w: read_weight_matrix(st, "kv_proj.weight", &[dc, 2 * d])?,
+            kv_proj_b: read_f32_tensor(st, "kv_proj.bias", &[dc])?,
+            view_embed: read_f32_tensor(st, "view_embed", &[2, dc])?,
+            query_tokens: read_f32_tensor(st, "query_tokens", &[q, dc])?,
+            ctx_proj_w: read_weight_matrix(st, "ctx_proj.weight", &[dc, ctx_in])?,
+            ctx_proj_b: read_f32_tensor(st, "ctx_proj.bias", &[dc])?,
+            q_norm_w: read_f32_tensor(st, "q_norm.weight", &[dc])?,
+            q_norm_b: read_f32_tensor(st, "q_norm.bias", &[dc])?,
+            kv_norm_w: read_f32_tensor(st, "kv_norm.weight", &[dc])?,
+            kv_norm_b: read_f32_tensor(st, "kv_norm.bias", &[dc])?,
+            q_proj_w: read_weight_matrix(st, "q_proj.weight", &[dc, dc])?,
+            q_proj_b: read_f32_tensor(st, "q_proj.bias", &[dc])?,
+            k_proj_w: read_weight_matrix(st, "k_proj.weight", &[dc, dc])?,
+            k_proj_b: read_f32_tensor(st, "k_proj.bias", &[dc])?,
+            v_proj_w: read_weight_matrix(st, "v_proj.weight", &[dc, dc])?,
+            v_proj_b: read_f32_tensor(st, "v_proj.bias", &[dc])?,
+            out_proj_w: read_weight_matrix(st, "out_proj.weight", &[dc, dc])?,
+            out_proj_b: read_f32_tensor(st, "out_proj.bias", &[dc])?,
+            ffn_norm_w: read_f32_tensor(st, "ffn_norm.weight", &[dc])?,
+            ffn_norm_b: read_f32_tensor(st, "ffn_norm.bias", &[dc])?,
+            ffn0_w: read_weight_matrix(st, "ffn_0.weight", &[ffn_dim, dc])?,
+            ffn0_b: read_f32_tensor(st, "ffn_0.bias", &[ffn_dim])?,
+            ffn2_w: read_weight_matrix(st, "ffn_2.weight", &[dc, ffn_dim])?,
+            ffn2_b: read_f32_tensor(st, "ffn_2.bias", &[dc])?,
+            head_norm_w: read_f32_tensor(st, "head_norm.weight", &[flat_q])?,
+            head_norm_b: read_f32_tensor(st, "head_norm.bias", &[flat_q])?,
+            head0_w: read_weight_matrix(st, "head_0.weight", &[hh, flat_q])?,
+            head0_b: read_f32_tensor(st, "head_0.bias", &[hh])?,
+            head2_w: read_weight_matrix(st, "head_2.weight", &[k_steps * a, hh])?,
+            head2_b: read_f32_tensor(st, "head_2.bias", &[k_steps * a])?,
+        })
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    fn forward(
+        &self,
+        obs_g_tokens: &[f32],
+        obs_w_tokens: &[f32],
+        goal_g_tokens: &[f32],
+        goal_w_tokens: &[f32],
+        n_prefix: usize,
+        prev_emb: &[f32],
+        contact_sensor: Option<&[f32]>,
+    ) -> RtResult<Vec<f32>> {
+        let d = self.vit_dim;
+        let dc = self.cross_dim;
+        let seq = obs_g_tokens.len() / d;
+        if obs_w_tokens.len() != seq * d
+            || goal_g_tokens.len() != seq * d
+            || goal_w_tokens.len() != seq * d
+            || seq <= n_prefix
+        {
+            return Err(RtError::invalid("dense_cross_attn token length mismatch"));
+        }
+        let n_patches = seq - n_prefix;
+        let n_kv = 2 * n_patches;
+
+        // 1. Build paired [obs_patch, goal_patch - obs_patch] -> (2*P, 2*D)
+        let mut kv_in = vec![0.0_f32; n_kv * 2 * d];
+        for (v_idx, (o_tok, g_tok)) in
+            [(obs_g_tokens, goal_g_tokens), (obs_w_tokens, goal_w_tokens)]
+                .iter()
+                .enumerate()
+        {
+            for p in 0..n_patches {
+                let src = (n_prefix + p) * d;
+                let dst = (v_idx * n_patches + p) * (2 * d);
+                for j in 0..d {
+                    let ov = o_tok[src + j];
+                    kv_in[dst + j] = ov;
+                    kv_in[dst + d + j] = g_tok[src + j] - ov;
+                }
+            }
+        }
+        let mut kv = vec![0.0_f32; n_kv * dc];
+        gemm_nt_weight(n_kv, dc, 2 * d, &kv_in, &self.kv_proj_w, &mut kv);
+        add_bias_rows(&mut kv, &self.kv_proj_b, dc);
+        for p in 0..n_patches {
+            let r_g = p * dc;
+            let r_w = (n_patches + p) * dc;
+            for j in 0..dc {
+                kv[r_g + j] += self.view_embed[j];
+                kv[r_w + j] += self.view_embed[dc + j];
+            }
+        }
+
+        // 2. Context-conditioned queries Q: (num_queries, dc)
+        let mut ctx_in = Vec::with_capacity(4 * d + prev_emb.len() + self.contact_dim);
+        ctx_in.extend_from_slice(&obs_g_tokens[0..d]);
+        ctx_in.extend_from_slice(&obs_w_tokens[0..d]);
+        for j in 0..d {
+            ctx_in.push(goal_g_tokens[j] - obs_g_tokens[j]);
+        }
+        for j in 0..d {
+            ctx_in.push(goal_w_tokens[j] - obs_w_tokens[j]);
+        }
+        ctx_in.extend_from_slice(prev_emb);
+        if self.contact_dim > 0 {
+            if let Some(cs) = contact_sensor {
+                if cs.len() != self.contact_dim {
+                    return Err(RtError::invalid(format!(
+                        "contact_sensor len {} != expected {}",
+                        cs.len(),
+                        self.contact_dim
+                    )));
+                }
+                ctx_in.extend_from_slice(cs);
+            } else {
+                ctx_in.extend(std::iter::repeat_n(0.0_f32, self.contact_dim));
+            }
+        }
+        let mut ctx_emb = vec![0.0_f32; dc];
+        gemm_nt_weight(1, dc, ctx_in.len(), &ctx_in, &self.ctx_proj_w, &mut ctx_emb);
+        for (v, &b) in ctx_emb.iter_mut().zip(self.ctx_proj_b.iter()) {
+            *v += b;
+        }
+        let mut q_state = self.query_tokens.to_vec();
+        add_bias_rows(&mut q_state, &ctx_emb, dc);
+
+        // 3. Multi-head Cross-Attention (Pre-LN)
+        let nq = self.num_queries;
+        let mut q_normed = vec![0.0_f32; nq * dc];
+        let mut kv_normed = vec![0.0_f32; n_kv * dc];
+        layer_norm(
+            &q_state,
+            &mut q_normed,
+            &self.q_norm_w,
+            &self.q_norm_b,
+            dc,
+            self.eps,
+        );
+        layer_norm(
+            &kv,
+            &mut kv_normed,
+            &self.kv_norm_w,
+            &self.kv_norm_b,
+            dc,
+            self.eps,
+        );
+
+        let mut q_mat = vec![0.0_f32; nq * dc];
+        let mut k_mat = vec![0.0_f32; n_kv * dc];
+        let mut v_mat = vec![0.0_f32; n_kv * dc];
+        gemm_nt_weight(nq, dc, dc, &q_normed, &self.q_proj_w, &mut q_mat);
+        add_bias_rows(&mut q_mat, &self.q_proj_b, dc);
+        gemm_nt_weight(n_kv, dc, dc, &kv_normed, &self.k_proj_w, &mut k_mat);
+        add_bias_rows(&mut k_mat, &self.k_proj_b, dc);
+        gemm_nt_weight(n_kv, dc, dc, &kv_normed, &self.v_proj_w, &mut v_mat);
+        add_bias_rows(&mut v_mat, &self.v_proj_b, dc);
+
+        let dim_head = dc / self.num_heads;
+        let scale = 1.0_f32 / (dim_head as f32).sqrt();
+        let mut scores = vec![0.0_f32; nq * n_kv];
+        let mut attn_out = vec![0.0_f32; nq * dc];
+        for hd in 0..self.num_heads {
+            let off = hd * dim_head;
+            gemm_nt_strided(
+                nq,
+                n_kv,
+                dim_head,
+                scale,
+                &q_mat[off..],
+                dc,
+                &k_mat[off..],
+                dc,
+                &mut scores,
+            );
+            softmax_rows_inplace(&mut scores, n_kv);
+            gemm_nn_strided(
+                nq,
+                dim_head,
+                n_kv,
+                &scores,
+                &v_mat[off..],
+                dc,
+                &mut attn_out[off..],
+                dc,
+            );
+        }
+
+        let mut proj = vec![0.0_f32; nq * dc];
+        gemm_nt_weight(nq, dc, dc, &attn_out, &self.out_proj_w, &mut proj);
+        add_bias_rows(&mut proj, &self.out_proj_b, dc);
+        for (qv, &pv) in q_state.iter_mut().zip(proj.iter()) {
+            *qv += pv;
+        }
+
+        // 4. Query FFN (Pre-LN + GELU + residual)
+        layer_norm(
+            &q_state,
+            &mut q_normed,
+            &self.ffn_norm_w,
+            &self.ffn_norm_b,
+            dc,
+            self.eps,
+        );
+        let mut ffn_hid = vec![0.0_f32; nq * self.ffn_dim];
+        gemm_nt_weight(nq, self.ffn_dim, dc, &q_normed, &self.ffn0_w, &mut ffn_hid);
+        add_bias_rows(&mut ffn_hid, &self.ffn0_b, self.ffn_dim);
+        gelu_inplace(&mut ffn_hid);
+        gemm_nt_weight(nq, dc, self.ffn_dim, &ffn_hid, &self.ffn2_w, &mut proj);
+        add_bias_rows(&mut proj, &self.ffn2_b, dc);
+        for (qv, &pv) in q_state.iter_mut().zip(proj.iter()) {
+            *qv += pv;
+        }
+
+        // 5. Action Chunk Head: Flatten(Q, dc) -> LN -> Linear -> SiLU -> Linear(K * A)
+        let flat_q = nq * dc;
+        let mut flat_norm = vec![0.0_f32; flat_q];
+        layer_norm(
+            &q_state,
+            &mut flat_norm,
+            &self.head_norm_w,
+            &self.head_norm_b,
+            flat_q,
+            self.eps,
+        );
+        let mut h_out = vec![0.0_f32; self.head_hidden];
+        gemm_nt_weight(
+            1,
+            self.head_hidden,
+            flat_q,
+            &flat_norm,
+            &self.head0_w,
+            &mut h_out,
+        );
+        for (v, &b) in h_out.iter_mut().zip(self.head0_b.iter()) {
+            *v += b;
+        }
+        silu_inplace(&mut h_out);
+
+        let out_dim = self.chunk_steps * self.action_dim;
+        let mut chunk_norm = vec![0.0_f32; out_dim];
+        gemm_nt_weight(
+            1,
+            out_dim,
+            self.head_hidden,
+            &h_out,
+            &self.head2_w,
+            &mut chunk_norm,
+        );
+        for (v, &b) in chunk_norm.iter_mut().zip(self.head2_b.iter()) {
+            *v += b;
+        }
+        Ok(chunk_norm)
+    }
+}
+
+#[derive(Debug)]
 struct MlpProjector {
     in_dim: usize,
     hidden_dim: usize,
     out_dim: usize,
-    fc1_w: Box<[f32]>,
+    fc1_w: WeightMatrix,
     fc1_b: Box<[f32]>,
     bn_w: Box<[f32]>,
     bn_b: Box<[f32]>,
@@ -109,7 +450,7 @@ struct MlpProjector {
     bn_var: Box<[f32]>,
     bn_eps: f32,
     use_silu: bool,
-    fc2_w: Box<[f32]>,
+    fc2_w: WeightMatrix,
     fc2_b: Box<[f32]>,
 }
 
@@ -125,13 +466,13 @@ impl MlpProjector {
             )));
         }
         let hidden_dim = shape[0];
-        let fc1_w = read_f32_tensor(st, "projector.net.0.weight", &[hidden_dim, embed_dim])?;
+        let fc1_w = read_weight_matrix(st, "projector.net.0.weight", &[hidden_dim, embed_dim])?;
         let fc1_b = read_f32_tensor(st, "projector.net.0.bias", &[hidden_dim])?;
         let bn_w = read_f32_tensor(st, "projector.net.1.weight", &[hidden_dim])?;
         let bn_b = read_f32_tensor(st, "projector.net.1.bias", &[hidden_dim])?;
         let bn_mean = read_f32_tensor(st, "projector.net.1.running_mean", &[hidden_dim])?;
         let bn_var = read_f32_tensor(st, "projector.net.1.running_var", &[hidden_dim])?;
-        let fc2_w = read_f32_tensor(st, "projector.net.3.weight", &[embed_dim, hidden_dim])?;
+        let fc2_w = read_weight_matrix(st, "projector.net.3.weight", &[embed_dim, hidden_dim])?;
         let fc2_b = read_f32_tensor(st, "projector.net.3.bias", &[embed_dim])?;
         Ok(Self {
             in_dim: embed_dim,
@@ -152,7 +493,7 @@ impl MlpProjector {
 
     fn forward(&self, x: &[f32]) -> Vec<f32> {
         let mut h = vec![0.0_f32; self.hidden_dim];
-        gemm_nt(1, self.hidden_dim, self.in_dim, x, &self.fc1_w, &mut h);
+        gemm_nt_weight(1, self.hidden_dim, self.in_dim, x, &self.fc1_w, &mut h);
         for (i, slot) in h.iter_mut().enumerate().take(self.hidden_dim) {
             let v = *slot + self.fc1_b[i];
             let norm = (f64::from(v) - f64::from(self.bn_mean[i]))
@@ -165,7 +506,7 @@ impl MlpProjector {
             gelu_inplace(&mut h);
         }
         let mut out = vec![0.0_f32; self.out_dim];
-        gemm_nt(1, self.out_dim, self.hidden_dim, &h, &self.fc2_w, &mut out);
+        gemm_nt_weight(1, self.out_dim, self.hidden_dim, &h, &self.fc2_w, &mut out);
         for (o, &b) in out.iter_mut().zip(self.fc2_b.iter()) {
             *o += b;
         }
@@ -177,18 +518,24 @@ impl MlpProjector {
 struct ActionEncoder {
     action_dim: usize,
     embed_dim: usize,
-    fc1_w: Box<[f32]>,
+    fc1_w: WeightMatrix,
     fc1_b: Box<[f32]>,
-    fc2_w: Box<[f32]>,
+    fc2_w: WeightMatrix,
     fc2_b: Box<[f32]>,
     use_gelu: bool,
 }
 
 impl ActionEncoder {
-    fn load(st: &SafeTensors<'_>, action_dim: usize, embed_dim: usize, act: &str) -> RtResult<Self> {
-        let fc1_w = read_f32_tensor(st, "action_encoder.net.0.weight", &[embed_dim, action_dim])?;
+    fn load(
+        st: &SafeTensors<'_>,
+        action_dim: usize,
+        embed_dim: usize,
+        act: &str,
+    ) -> RtResult<Self> {
+        let fc1_w =
+            read_weight_matrix(st, "action_encoder.net.0.weight", &[embed_dim, action_dim])?;
         let fc1_b = read_f32_tensor(st, "action_encoder.net.0.bias", &[embed_dim])?;
-        let fc2_w = read_f32_tensor(st, "action_encoder.net.2.weight", &[embed_dim, embed_dim])?;
+        let fc2_w = read_weight_matrix(st, "action_encoder.net.2.weight", &[embed_dim, embed_dim])?;
         let fc2_b = read_f32_tensor(st, "action_encoder.net.2.bias", &[embed_dim])?;
         Ok(Self {
             action_dim,
@@ -203,7 +550,14 @@ impl ActionEncoder {
 
     fn forward(&self, act_norm: &[f32]) -> Vec<f32> {
         let mut h = vec![0.0_f32; self.embed_dim];
-        gemm_nt(1, self.embed_dim, self.action_dim, act_norm, &self.fc1_w, &mut h);
+        gemm_nt_weight(
+            1,
+            self.embed_dim,
+            self.action_dim,
+            act_norm,
+            &self.fc1_w,
+            &mut h,
+        );
         for (v, &b) in h.iter_mut().zip(self.fc1_b.iter()) {
             *v += b;
         }
@@ -213,7 +567,7 @@ impl ActionEncoder {
             silu_inplace(&mut h);
         }
         let mut out = vec![0.0_f32; self.embed_dim];
-        gemm_nt(1, self.embed_dim, self.embed_dim, &h, &self.fc2_w, &mut out);
+        gemm_nt_weight(1, self.embed_dim, self.embed_dim, &h, &self.fc2_w, &mut out);
         for (v, &b) in out.iter_mut().zip(self.fc2_b.iter()) {
             *v += b;
         }
@@ -221,19 +575,23 @@ impl ActionEncoder {
     }
 }
 
-/// Complete Pure-Rust `INTACT` 6-DoF direct actor (projector + action_encoder + dynamic MLP).
+/// Output of `act_dense`: `(step0_mean_norm, step0_raw_clipped, full_chunk_raw)`.
+pub type DenseActionOut = (Vec<f32>, Vec<f32>, Vec<Vec<f32>>);
+
+/// Complete Pure-Rust `INTACT` (v1 MLP or v2 Dense Cross-Attention Chunking) 6-DoF direct actor.
 #[derive(Debug)]
 pub struct IntactActor {
     pub config: IntactConfig,
     projector: Option<MlpProjector>,
     action_encoder: ActionEncoder,
     layers: Vec<ActorLayer>,
+    cross_attn: Option<DenseCrossAttnHead>,
     pub actor_file_bytes: u64,
 }
 
 impl IntactActor {
-    /// Load `projector` + `action_encoder` from `model.safetensors` and dynamic actor layers
-    /// from `intact_actor.safetensors` + `intact_config.json`.
+    /// Load `projector` + `action_encoder` from `model.safetensors` / `intact_actor.safetensors`
+    /// and actor weights from `intact_actor.safetensors` + `intact_config.json`.
     pub fn load_dir(dir: &Path) -> RtResult<Self> {
         let cfg_text = fs::read_to_string(dir.join("intact_config.json"))?;
         let config: IntactConfig = serde_json::from_str(&cfg_text)?;
@@ -245,7 +603,12 @@ impl IntactActor {
 
         let model_bytes = fs::read(dir.join("model.safetensors"))?;
         let model_st = SafeTensors::deserialize(&model_bytes)?;
-        let projector = if config.use_projector {
+        let actor_bytes = fs::read(dir.join("intact_actor.safetensors"))?;
+        let actor_file_bytes = actor_bytes.len() as u64;
+        let actor_st = SafeTensors::deserialize(&actor_bytes)?;
+
+        let is_cross = config.feature_mode == "dense_cross_attn";
+        let projector = if config.use_projector && !is_cross {
             let per_view_dim = config.embed_dim / config.num_views.max(1);
             Some(MlpProjector::load(
                 &model_st,
@@ -256,63 +619,84 @@ impl IntactActor {
         } else {
             None
         };
-        let action_encoder = ActionEncoder::load(
-            &model_st,
-            config.action_dim,
-            config.action_emb_dim,
-            &config.action_encoder_act,
-        )?;
+        let action_encoder = if actor_st.tensor("action_encoder.net.0.weight").is_ok() {
+            ActionEncoder::load(
+                &actor_st,
+                config.action_dim,
+                config.action_emb_dim,
+                &config.action_encoder_act,
+            )?
+        } else {
+            ActionEncoder::load(
+                &model_st,
+                config.action_dim,
+                config.action_emb_dim,
+                &config.action_encoder_act,
+            )?
+        };
 
-        let actor_bytes = fs::read(dir.join("intact_actor.safetensors"))?;
-        let actor_file_bytes = actor_bytes.len() as u64;
-        let actor_st = SafeTensors::deserialize(&actor_bytes)?;
-
-        let mut layers = Vec::with_capacity(config.layers.len());
-        for raw in &config.layers {
-            match raw {
-                RawActorLayer::Linear {
-                    in_features,
-                    out_features,
-                    weight,
-                    bias,
-                } => {
-                    let w = read_f32_tensor(&actor_st, weight, &[*out_features, *in_features])?;
-                    let b = read_f32_tensor(&actor_st, bias, &[*out_features])?;
-                    layers.push(ActorLayer::Linear {
-                        in_features: *in_features,
-                        out_features: *out_features,
-                        weight: w,
-                        bias: b,
-                    });
+        let (layers, cross_attn) = if is_cross {
+            (
+                Vec::new(),
+                Some(DenseCrossAttnHead::load(&actor_st, &config)?),
+            )
+        } else {
+            let mut layers = Vec::with_capacity(config.layers.len());
+            for raw in &config.layers {
+                match raw {
+                    RawActorLayer::Linear {
+                        in_features,
+                        out_features,
+                        weight,
+                        bias,
+                    } => {
+                        let w =
+                            read_weight_matrix(&actor_st, weight, &[*out_features, *in_features])?;
+                        let b = read_f32_tensor(&actor_st, bias, &[*out_features])?;
+                        layers.push(ActorLayer::Linear {
+                            in_features: *in_features,
+                            out_features: *out_features,
+                            weight: w,
+                            bias: b,
+                        });
+                    }
+                    RawActorLayer::LayerNorm {
+                        dim,
+                        eps,
+                        weight,
+                        bias,
+                    } => {
+                        let w = read_f32_tensor(&actor_st, weight, &[*dim])?;
+                        let b = read_f32_tensor(&actor_st, bias, &[*dim])?;
+                        layers.push(ActorLayer::LayerNorm {
+                            dim: *dim,
+                            eps: *eps,
+                            weight: w,
+                            bias: b,
+                        });
+                    }
+                    RawActorLayer::Gelu {} => layers.push(ActorLayer::Gelu),
+                    RawActorLayer::Silu {} => layers.push(ActorLayer::Silu),
+                    RawActorLayer::Tanh {} => layers.push(ActorLayer::Tanh),
                 }
-                RawActorLayer::LayerNorm {
-                    dim,
-                    eps,
-                    weight,
-                    bias,
-                } => {
-                    let w = read_f32_tensor(&actor_st, weight, &[*dim])?;
-                    let b = read_f32_tensor(&actor_st, bias, &[*dim])?;
-                    layers.push(ActorLayer::LayerNorm {
-                        dim: *dim,
-                        eps: *eps,
-                        weight: w,
-                        bias: b,
-                    });
-                }
-                RawActorLayer::Gelu {} => layers.push(ActorLayer::Gelu),
-                RawActorLayer::Silu {} => layers.push(ActorLayer::Silu),
-                RawActorLayer::Tanh {} => layers.push(ActorLayer::Tanh),
             }
-        }
+            (layers, None)
+        };
 
         Ok(Self {
             config,
             projector,
             action_encoder,
             layers,
+            cross_attn,
             actor_file_bytes,
         })
+    }
+
+    /// Whether this actor uses `dense_cross_attn` over full global+wrist patch sequences.
+    #[must_use]
+    pub fn is_dense_cross_attn(&self) -> bool {
+        self.cross_attn.is_some()
     }
 
     /// Whether this actor expects spatial grid tokens (`[CLS, Q_00..Q_{g-1,g-1}]`) instead of projector CLS.
@@ -382,7 +766,7 @@ impl IntactActor {
                     bias,
                 } => {
                     let mut next = vec![0.0_f32; *out_features];
-                    gemm_nt(1, *out_features, *in_features, &cur, weight, &mut next);
+                    gemm_nt_weight(1, *out_features, *in_features, &cur, weight, &mut next);
                     for (v, &b) in next.iter_mut().zip(bias.iter()) {
                         *v += b;
                     }
@@ -420,9 +804,67 @@ impl IntactActor {
         let hi = self.config.action_clip[1];
         let mut raw = vec![0.0_f32; a];
         for i in 0..a {
-            raw[i] = (mean_norm[i] * self.config.act_std[i] + self.config.act_mean[i]).clamp(lo, hi);
+            raw[i] =
+                (mean_norm[i] * self.config.act_std[i] + self.config.act_mean[i]).clamp(lo, hi);
         }
         Ok((mean_norm, raw))
+    }
+
+    /// Execute `dense_cross_attn` INTACT-v2 over full `(seq, D)` Global & Wrist tokens, returning
+    /// `(step0_mean_norm, step0_raw_clipped, full_chunk_raw)`.
+    #[allow(clippy::too_many_arguments)]
+    pub fn act_dense(
+        &self,
+        obs_g_tokens: &[f32],
+        obs_w_tokens: &[f32],
+        goal_g_tokens: &[f32],
+        goal_w_tokens: &[f32],
+        n_prefix: usize,
+        prev_action_raw: &[f32],
+        contact_sensor: Option<&[f32]>,
+    ) -> RtResult<DenseActionOut> {
+        let head = self
+            .cross_attn
+            .as_ref()
+            .ok_or_else(|| RtError::invalid("act_dense requires feature_mode=dense_cross_attn"))?;
+        let a = self.config.action_dim;
+        if prev_action_raw.len() != a {
+            return Err(RtError::invalid(format!(
+                "prev_action_raw len {} != action_dim {a}",
+                prev_action_raw.len()
+            )));
+        }
+        let mut prev_norm = vec![0.0_f32; a];
+        for i in 0..a {
+            prev_norm[i] = (prev_action_raw[i] - self.config.act_mean[i]) / self.config.act_std[i];
+        }
+        let prev_emb = self.action_encoder.forward(&prev_norm);
+
+        let chunk_norm = head.forward(
+            obs_g_tokens,
+            obs_w_tokens,
+            goal_g_tokens,
+            goal_w_tokens,
+            n_prefix,
+            &prev_emb,
+            contact_sensor,
+        )?;
+        let lo = self.config.action_clip[0];
+        let hi = self.config.action_clip[1];
+        let k_steps = head.chunk_steps;
+        let mut chunk_raw = Vec::with_capacity(k_steps);
+        for k in 0..k_steps {
+            let mut step = vec![0.0_f32; a];
+            for i in 0..a {
+                step[i] = (chunk_norm[k * a + i] * self.config.act_std[i]
+                    + self.config.act_mean[i])
+                    .clamp(lo, hi);
+            }
+            chunk_raw.push(step);
+        }
+        let step0_norm = chunk_norm[0..a].to_vec();
+        let step0_raw = chunk_raw[0].clone();
+        Ok((step0_norm, step0_raw, chunk_raw))
     }
 }
 

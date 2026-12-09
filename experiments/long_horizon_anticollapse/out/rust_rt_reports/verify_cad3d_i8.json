@@ -1,0 +1,23 @@
+{
+  "arch": "conv_mlp_wm_v1",
+  "cold_load_ms": 0.882,
+  "env": "cad3d",
+  "init_max_abs_err": 0.03374290466308594,
+  "init_min_cos_sim": 0.99999772665516,
+  "model_safetensors_bytes": 504272,
+  "model_safetensors_kb": 492.453,
+  "num_trajs": 8,
+  "parity_passed": true,
+  "precision": "int8_w8_a32",
+  "pytorch_cpu_batch_median_ms": 39.2829,
+  "rollout_all_max_abs_err": 0.19273340702056885,
+  "rollout_all_min_cos_sim": 0.9998760851790126,
+  "rollout_step1_max_abs_err": 0.03536224365234375,
+  "rollout_step32_max_abs_err": 0.19273340702056885,
+  "rollout_step32_min_cos_sim": 0.9998760851790126,
+  "rollout_steps": 32,
+  "rust_cpu_batch_median_ms": 192.196,
+  "rust_per_traj_e2e_ms": 24.024,
+  "speedup_vs_pytorch_cpu_x": 0.204,
+  "wm_params": 471124
+}

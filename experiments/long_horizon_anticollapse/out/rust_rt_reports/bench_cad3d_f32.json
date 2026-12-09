@@ -1,0 +1,18 @@
+{
+  "arch": "conv_mlp_wm_v1",
+  "binary_bytes": 1183392,
+  "binary_mb": 1.183,
+  "cold_load_ms": 1.647,
+  "e2e_1frame_plus_32step_ms": 3.412,
+  "encode_1frame_median_us": 2971.042,
+  "env": "cad3d",
+  "horizon_steps": 32,
+  "imagined_steps_per_sec": 124589.0,
+  "mpc_batch_rollout_median_ms": 16.438,
+  "mpc_candidates": 64,
+  "precision": "fp32",
+  "rollout_1x32_median_us": 441.0,
+  "weights_bytes": 1890936,
+  "weights_kb": 1846.617,
+  "wm_params": 471124
+}

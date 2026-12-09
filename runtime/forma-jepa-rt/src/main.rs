@@ -5,6 +5,7 @@
 //!   - `screen --model <dir> --mesh <path.glb|stl> --forma-jepa <bin> [--scale-mm 62] [--orientation upright_0|all]`
 //!   - `bench --model <dir> [--iters 20] [--warmup 5]`
 
+mod conv_wm;
 mod error;
 mod intact;
 mod ops;
@@ -21,8 +22,10 @@ use std::time::{Instant, SystemTime, UNIX_EPOCH};
 
 use serde::{Deserialize, Serialize};
 
+use crate::conv_wm::{ConvWorldModel, WeightsPrecision};
 use crate::error::{RtError, RtResult};
 use crate::intact::{base64_decode, IntactActor};
+use crate::ops::{f32_to_f16, interleave_rgbd, quantize_f32_rowwise_i8};
 use crate::vit::FormaJepaModel;
 
 /// RAII cleanup guard for temporary scratch directories.
@@ -733,9 +736,13 @@ struct Ref6dSample {
     id: String,
     domain_rand: String,
     prev_action_raw: Vec<f32>,
+    #[serde(default)]
+    contact_sensor: Option<Vec<f32>>,
     cls_obs: Vec<f32>,
     cls_goal: Vec<f32>,
+    #[serde(default)]
     z_obs: Vec<f32>,
+    #[serde(default)]
     z_goal: Vec<f32>,
     action_mean_norm: Vec<f32>,
     action_raw: Vec<f32>,
@@ -771,6 +778,7 @@ struct Verify6dSummary {
 fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
     let mut model_dir: Option<PathBuf> = None;
     let mut out_path: Option<PathBuf> = None;
+    let mut tol: Option<f64> = None;
     let mut i = 0;
     while i < args.len() {
         match args[i].as_str() {
@@ -781,6 +789,14 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
             "--out" => {
                 i += 1;
                 out_path = args.get(i).map(PathBuf::from);
+            }
+            "--tol" => {
+                i += 1;
+                tol = args
+                    .get(i)
+                    .map(|s| s.parse::<f64>())
+                    .transpose()
+                    .map_err(|e| RtError::invalid(format!("invalid --tol: {e}")))?;
             }
             other => return Err(RtError::invalid(format!("unknown verify-6d flag: {other}"))),
         }
@@ -793,6 +809,7 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
     let vit = FormaJepaModel::load_dir(&model_dir)?;
     let actor = IntactActor::load_dir(&model_dir)?;
     let model_load_ms = t_load.elapsed().as_secs_f64() * 1000.0;
+    let tol_val = tol.unwrap_or(if vit.is_int8_quantized { 0.10 } else { 1e-4 });
 
     let ref_json: Ref6dFile =
         serde_json::from_str(&fs::read_to_string(model_dir.join("reference_6dof.json"))?)?;
@@ -802,6 +819,7 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
         return Err(RtError::invalid("reference_6dof img_size mismatch"));
     }
     let dual = actor.config.num_views == 2;
+    let dense_cross = actor.is_dense_cross_attn();
     let spatial = actor.is_spatial();
     let sgrid = actor.config.spatial_grid.max(2);
     let frames_per_pair = if dual { 4 } else { 2 };
@@ -820,6 +838,8 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
     let mut min_cos = 1.0_f64;
     let mut times = Vec::with_capacity(ref_json.samples.len());
     let mut sample_reports = Vec::with_capacity(ref_json.samples.len());
+    let d_vit = vit.config.embed_dim;
+    let n_prefix = vit.config.num_prefix();
 
     for (idx, s) in ref_json.samples.iter().enumerate() {
         let (cls_obs, cls_goal, z_obs, z_goal, act_mean_norm, act_raw, neural_ms) = if dual {
@@ -828,7 +848,29 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
             let goal_g = &raw_bin[(idx * 4 + 2) * fb..(idx * 4 + 3) * fb];
             let goal_w = &raw_bin[(idx * 4 + 3) * fb..(idx * 4 + 4) * fb];
 
-            if spatial {
+            if dense_cross {
+                let (gg_tok, gw_tok) = vit.encode_dual_tokens(goal_g, goal_w)?;
+                let mut cg = Vec::with_capacity(2 * d_vit);
+                cg.extend_from_slice(&gg_tok[0..d_vit]);
+                cg.extend_from_slice(&gw_tok[0..d_vit]);
+
+                let t0 = Instant::now();
+                let (og_tok, ow_tok) = vit.encode_dual_tokens(obs_g, obs_w)?;
+                let (am, ar, _) = actor.act_dense(
+                    &og_tok,
+                    &ow_tok,
+                    &gg_tok,
+                    &gw_tok,
+                    n_prefix,
+                    &s.prev_action_raw,
+                    s.contact_sensor.as_deref(),
+                )?;
+                let ms = t0.elapsed().as_secs_f64() * 1000.0;
+                let mut co = Vec::with_capacity(2 * d_vit);
+                co.extend_from_slice(&og_tok[0..d_vit]);
+                co.extend_from_slice(&ow_tok[0..d_vit]);
+                (co.clone(), cg.clone(), co, cg, am, ar, ms)
+            } else if spatial {
                 let (cg, zg) = vit.encode_dual_spatial_grid(goal_g, goal_w, sgrid)?;
                 let t0 = Instant::now();
                 let (co, zo) = vit.encode_dual_spatial_grid(obs_g, obs_w, sgrid)?;
@@ -867,7 +909,11 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
         times.push(neural_ms);
 
         let cls_err = max_abs_diff(&cls_obs, &s.cls_obs).max(max_abs_diff(&cls_goal, &s.cls_goal));
-        let z_err = max_abs_diff(&z_obs, &s.z_obs).max(max_abs_diff(&z_goal, &s.z_goal));
+        let z_err = if s.z_obs.is_empty() {
+            0.0
+        } else {
+            max_abs_diff(&z_obs, &s.z_obs).max(max_abs_diff(&z_goal, &s.z_goal))
+        };
         let am_err = max_abs_diff(&act_mean_norm, &s.action_mean_norm);
         let ar_err = max_abs_diff(&act_raw, &s.action_raw);
         let acos = cosine_sim(&act_mean_norm, &s.action_mean_norm);
@@ -890,7 +936,11 @@ fn cmd_verify_6d(args: &[String]) -> RtResult<()> {
         });
     }
 
-    let parity_passed = max_cls < 1e-4 && max_z < 1e-4 && max_am < 1e-4 && max_ar < 1e-4;
+    let parity_passed = if vit.is_int8_quantized {
+        max_ar < tol_val && min_cos > 0.98
+    } else {
+        max_cls < tol_val && max_z < tol_val && max_am < tol_val && max_ar < tol_val
+    };
     let summary = Verify6dSummary {
         model_name: ref_json.model_name,
         num_pairs: ref_json.num_pairs,
@@ -939,9 +989,19 @@ struct ServerResetResp {
     goal_rgb_b64: String,
     rgb_b64: String,
     #[serde(default)]
+    goal_depth_b64: Option<String>,
+    #[serde(default)]
+    depth_b64: Option<String>,
+    #[serde(default)]
     goal_wrist_rgb_b64: Option<String>,
     #[serde(default)]
     wrist_rgb_b64: Option<String>,
+    #[serde(default)]
+    goal_wrist_depth_b64: Option<String>,
+    #[serde(default)]
+    wrist_depth_b64: Option<String>,
+    #[serde(default)]
+    contact_sensor: Option<Vec<f64>>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -950,7 +1010,13 @@ struct ServerStepResp {
     barrier_collision: bool,
     rgb_b64: String,
     #[serde(default)]
+    depth_b64: Option<String>,
+    #[serde(default)]
     wrist_rgb_b64: Option<String>,
+    #[serde(default)]
+    wrist_depth_b64: Option<String>,
+    #[serde(default)]
+    contact_sensor: Option<Vec<f64>>,
 }
 
 #[derive(Debug, Serialize)]
@@ -1024,7 +1090,11 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
                 i += 1;
                 filmstrip_dir = args.get(i).map(PathBuf::from);
             }
-            other => return Err(RtError::invalid(format!("unknown control-6d flag: {other}"))),
+            other => {
+                return Err(RtError::invalid(format!(
+                    "unknown control-6d flag: {other}"
+                )))
+            }
         }
         i += 1;
     }
@@ -1078,8 +1148,12 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
     let mut best_filmstrip_score = f64::INFINITY;
     let mut line_buf = String::new();
     let dual = actor.config.num_views == 2;
+    let dense_cross = actor.is_dense_cross_attn();
     let spatial = actor.is_spatial();
     let sgrid = actor.config.spatial_grid.max(2);
+    let use_rgbd = vit.config.in_chans == 4;
+    let use_contact = actor.config.contact_dim > 0;
+    let n_prefix = vit.config.num_prefix();
 
     for task in &tasks {
         let req = serde_json::json!({
@@ -1089,6 +1163,8 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
             "dr_seed": task.dr_seed,
             "size": task.size,
             "wrist": dual,
+            "rgbd": use_rgbd,
+            "contact_sensor": use_contact,
         });
         writeln!(stdin, "{req}")?;
         stdin.flush()?;
@@ -1098,6 +1174,14 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
         let reset_resp: ServerResetResp = serde_json::from_str(&line_buf)?;
         let mut cur_rgb = base64_decode(&reset_resp.rgb_b64)?;
         let goal_rgb = base64_decode(&reset_resp.goal_rgb_b64)?;
+        let mut cur_depth = match &reset_resp.depth_b64 {
+            Some(b64) => Some(base64_decode(b64)?),
+            None => None,
+        };
+        let goal_depth = match &reset_resp.goal_depth_b64 {
+            Some(b64) => Some(base64_decode(b64)?),
+            None => None,
+        };
         let mut cur_wrgb = match &reset_resp.wrist_rgb_b64 {
             Some(b64) => Some(base64_decode(b64)?),
             None => None,
@@ -1106,20 +1190,60 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
             Some(b64) => Some(base64_decode(b64)?),
             None => None,
         };
+        let mut cur_wdepth = match &reset_resp.wrist_depth_b64 {
+            Some(b64) => Some(base64_decode(b64)?),
+            None => None,
+        };
+        let goal_wdepth = match &reset_resp.goal_wrist_depth_b64 {
+            Some(b64) => Some(base64_decode(b64)?),
+            None => None,
+        };
+        let mut cur_contact: Option<Vec<f32>> = reset_resp
+            .contact_sensor
+            .as_ref()
+            .map(|v| v.iter().map(|&x| x as f32).collect());
         let mut cur_state = reset_resp.state;
 
-        let z_goal = if dual {
+        let pack_frame = |rgb: &[u8], depth: Option<&[u8]>| -> RtResult<Vec<u8>> {
+            if use_rgbd {
+                let d = depth.ok_or_else(|| {
+                    RtError::invalid("server-dock6d missing depth_b64 for in_chans=4 model")
+                })?;
+                Ok(interleave_rgbd(rgb, d))
+            } else {
+                Ok(rgb.to_vec())
+            }
+        };
+
+        let goal_g_in = pack_frame(&goal_rgb, goal_depth.as_deref())?;
+        let goal_w_in = if dual {
             let gw = goal_wrgb
                 .as_deref()
                 .ok_or_else(|| RtError::invalid("server-dock6d missing goal_wrist_rgb_b64"))?;
+            Some(pack_frame(gw, goal_wdepth.as_deref())?)
+        } else {
+            None
+        };
+
+        let mut goal_dense_tokens: Option<(Vec<f32>, Vec<f32>)> = None;
+        let z_goal = if dense_cross {
+            let gw_in = goal_w_in
+                .as_deref()
+                .ok_or_else(|| RtError::invalid("dense_cross_attn requires dual view"))?;
+            goal_dense_tokens = Some(vit.encode_dual_tokens(&goal_g_in, gw_in)?);
+            Vec::new()
+        } else if dual {
+            let gw_in = goal_w_in
+                .as_deref()
+                .ok_or_else(|| RtError::invalid("server-dock6d missing goal_wrist_rgb_b64"))?;
             if spatial {
-                vit.encode_dual_spatial_grid(&goal_rgb, gw, sgrid)?.1
+                vit.encode_dual_spatial_grid(&goal_g_in, gw_in, sgrid)?.1
             } else {
-                let (cg_g, cg_w) = vit.encode_dual_cls(&goal_rgb, gw)?;
+                let (cg_g, cg_w) = vit.encode_dual_cls(&goal_g_in, gw_in)?;
                 actor.project_dual(&cg_g, &cg_w)
             }
         } else {
-            let cls_goal = vit.encode_cls(&goal_rgb)?;
+            let cls_goal = vit.encode_cls(&goal_g_in)?;
             actor.project_cls(&cls_goal)
         };
 
@@ -1133,22 +1257,52 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
         for step_idx in 0..task.horizon {
             let t_e2e = Instant::now();
 
-            let t_nn = Instant::now();
-            let z_obs = if dual {
+            let cur_g_in = pack_frame(&cur_rgb, cur_depth.as_deref())?;
+            let cur_w_in = if dual {
                 let cw = cur_wrgb
                     .as_deref()
                     .ok_or_else(|| RtError::invalid("server-dock6d missing wrist_rgb_b64"))?;
-                if spatial {
-                    vit.encode_dual_spatial_grid(&cur_rgb, cw, sgrid)?.1
-                } else {
-                    let (co_g, co_w) = vit.encode_dual_cls(&cur_rgb, cw)?;
-                    actor.project_dual(&co_g, &co_w)
-                }
+                Some(pack_frame(cw, cur_wdepth.as_deref())?)
             } else {
-                let cls_obs = vit.encode_cls(&cur_rgb)?;
-                actor.project_cls(&cls_obs)
+                None
             };
-            let (_, act_raw) = actor.act(&z_obs, &z_goal, &prev_action_raw)?;
+
+            let t_nn = Instant::now();
+            let act_raw = if dense_cross {
+                let cw_in = cur_w_in
+                    .as_deref()
+                    .ok_or_else(|| RtError::invalid("dense_cross_attn requires dual view"))?;
+                let (gg_tok, gw_tok) = goal_dense_tokens
+                    .as_ref()
+                    .ok_or_else(|| RtError::invalid("missing goal_dense_tokens"))?;
+                let (og_tok, ow_tok) = vit.encode_dual_tokens(&cur_g_in, cw_in)?;
+                let (_, ar, _) = actor.act_dense(
+                    &og_tok,
+                    &ow_tok,
+                    gg_tok,
+                    gw_tok,
+                    n_prefix,
+                    &prev_action_raw,
+                    cur_contact.as_deref(),
+                )?;
+                ar
+            } else {
+                let z_obs = if dual {
+                    let cw_in = cur_w_in
+                        .as_deref()
+                        .ok_or_else(|| RtError::invalid("server-dock6d missing wrist_rgb_b64"))?;
+                    if spatial {
+                        vit.encode_dual_spatial_grid(&cur_g_in, cw_in, sgrid)?.1
+                    } else {
+                        let (co_g, co_w) = vit.encode_dual_cls(&cur_g_in, cw_in)?;
+                        actor.project_dual(&co_g, &co_w)
+                    }
+                } else {
+                    let cls_obs = vit.encode_cls(&cur_g_in)?;
+                    actor.project_cls(&cls_obs)
+                };
+                actor.act(&z_obs, &z_goal, &prev_action_raw)?.1
+            };
             let nn_ms = t_nn.elapsed().as_secs_f64() * 1000.0;
             neural_times_ms.push(nn_ms);
 
@@ -1167,10 +1321,22 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
                 bar_cols += 1;
             }
             cur_rgb = base64_decode(&step_resp.rgb_b64)?;
+            cur_depth = match &step_resp.depth_b64 {
+                Some(b64) => Some(base64_decode(b64)?),
+                None => None,
+            };
             cur_wrgb = match &step_resp.wrist_rgb_b64 {
                 Some(b64) => Some(base64_decode(b64)?),
                 None => None,
             };
+            cur_wdepth = match &step_resp.wrist_depth_b64 {
+                Some(b64) => Some(base64_decode(b64)?),
+                None => None,
+            };
+            cur_contact = step_resp
+                .contact_sensor
+                .as_ref()
+                .map(|v| v.iter().map(|&x| x as f32).collect());
             cur_state = step_resp.state;
             prev_action_raw = act_raw;
             total_steps += 1;
@@ -1178,7 +1344,12 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
             e2e_times_ms.push(t_e2e.elapsed().as_secs_f64() * 1000.0);
 
             if filmstrip_dir.is_some() && matches!(step_idx + 1, 5 | 10 | 15 | 20 | 30) {
-                captured.push((step_idx + 1, cur_state.clone(), cur_rgb.clone(), cur_wrgb.clone()));
+                captured.push((
+                    step_idx + 1,
+                    cur_state.clone(),
+                    cur_rgb.clone(),
+                    cur_wrgb.clone(),
+                ));
             }
         }
 
@@ -1217,7 +1388,8 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
     let _ = stdin.flush();
     let _ = child.wait();
 
-    if let (Some(fdir), Some((tid, goal_rgb, goal_wrgb, frames))) = (filmstrip_dir, best_filmstrip) {
+    if let (Some(fdir), Some((tid, goal_rgb, goal_wrgb, frames))) = (filmstrip_dir, best_filmstrip)
+    {
         fs::create_dir_all(&fdir)?;
         fs::write(fdir.join("goal.bin"), &goal_rgb)?;
         if let Some(ref gw) = goal_wrgb {
@@ -1259,7 +1431,11 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
     let keyed_rate = task_reports.iter().filter(|r| r.keyed_seated).count() as f64 / n_f;
     let docked_rate = task_reports.iter().filter(|r| r.docked).count() as f64 / n_f;
     let pos_mean = task_reports.iter().map(|r| r.final_pos_err).sum::<f64>() / n_f;
-    let rot_mean = task_reports.iter().map(|r| r.final_rot_err_deg).sum::<f64>() / n_f;
+    let rot_mean = task_reports
+        .iter()
+        .map(|r| r.final_rot_err_deg)
+        .sum::<f64>()
+        / n_f;
     let clr_mean = task_reports.iter().map(|r| r.final_sock_clr).sum::<f64>() / n_f;
     let bar_step_rate = task_reports
         .iter()
@@ -1315,11 +1491,484 @@ fn cmd_control_6d(args: &[String]) -> RtResult<()> {
     Ok(())
 }
 
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum QuantDtype {
+    I8,
+    F16,
+}
+
+fn quantize_safetensors_file(src: &Path, dst: &Path, dtype: QuantDtype) -> RtResult<(u64, u64)> {
+    let raw_bytes = fs::read(src)?;
+    let in_bytes = raw_bytes.len() as u64;
+    let st = safetensors::SafeTensors::deserialize(&raw_bytes)?;
+
+    // Collect owned byte buffers first so TensorView borrows stay valid during serialization.
+    let mut owned: Vec<(String, safetensors::Dtype, Vec<usize>, Vec<u8>)> = Vec::new();
+    for (name, view) in st.tensors() {
+        let shape = view.shape().to_vec();
+        let is_linear_weight =
+            name.ends_with(".weight") && (shape.len() == 2 || shape.len() == 4) && shape[0] >= 4;
+        if view.dtype() == safetensors::Dtype::F32 && is_linear_weight {
+            let mut vals = Vec::with_capacity(view.data().len() / 4);
+            for chunk in view.data().as_chunks::<4>().0 {
+                vals.push(f32::from_le_bytes([chunk[0], chunk[1], chunk[2], chunk[3]]));
+            }
+            match dtype {
+                QuantDtype::I8 => {
+                    let rows = shape[0];
+                    let cols = vals.len() / rows;
+                    let (qdata, scales) = quantize_f32_rowwise_i8(&vals, rows, cols);
+                    let qbytes: Vec<u8> = qdata.iter().map(|&x| x as u8).collect();
+                    let mut sbytes = Vec::with_capacity(scales.len() * 4);
+                    for s in scales {
+                        sbytes.extend_from_slice(&s.to_le_bytes());
+                    }
+                    owned.push((name.clone(), safetensors::Dtype::I8, shape, qbytes));
+                    owned.push((
+                        format!("{name}.scale"),
+                        safetensors::Dtype::F32,
+                        vec![rows],
+                        sbytes,
+                    ));
+                }
+                QuantDtype::F16 => {
+                    let mut f16_bytes = Vec::with_capacity(vals.len() * 2);
+                    for v in vals {
+                        f16_bytes.extend_from_slice(&f32_to_f16(v).to_le_bytes());
+                    }
+                    owned.push((name, safetensors::Dtype::F16, shape, f16_bytes));
+                }
+            }
+        } else {
+            owned.push((name, view.dtype(), shape, view.data().to_vec()));
+        }
+    }
+
+    let mut map: BTreeMap<String, safetensors::tensor::TensorView<'_>> = BTreeMap::new();
+    for (name, dt, shape, buf) in &owned {
+        let tv = safetensors::tensor::TensorView::new(*dt, shape.clone(), buf)
+            .map_err(|e| RtError::invalid(format!("tensor view build failed for {name}: {e}")))?;
+        map.insert(name.clone(), tv);
+    }
+    safetensors::serialize_to_file(&map, &None, dst)
+        .map_err(|e| RtError::invalid(format!("serialize {}: {e}", dst.display())))?;
+    let out_bytes = fs::metadata(dst)?.len();
+    Ok((in_bytes, out_bytes))
+}
+
+fn cmd_quantize(args: &[String]) -> RtResult<()> {
+    let mut model_dir: Option<PathBuf> = None;
+    let mut out_dir: Option<PathBuf> = None;
+    let mut dtype = QuantDtype::I8;
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--model" => {
+                i += 1;
+                model_dir = args.get(i).map(PathBuf::from);
+            }
+            "--out" => {
+                i += 1;
+                out_dir = args.get(i).map(PathBuf::from);
+            }
+            "--dtype" => {
+                i += 1;
+                let s = args
+                    .get(i)
+                    .ok_or_else(|| RtError::invalid("--dtype requires i8 or f16"))?;
+                dtype = match s.as_str() {
+                    "i8" | "int8" => QuantDtype::I8,
+                    "f16" | "fp16" => QuantDtype::F16,
+                    other => {
+                        return Err(RtError::invalid(format!(
+                            "unsupported --dtype '{other}' (expected i8 or f16)"
+                        )))
+                    }
+                };
+            }
+            other => return Err(RtError::invalid(format!("unknown quantize flag: {other}"))),
+        }
+        i += 1;
+    }
+    let model_dir = model_dir.ok_or_else(|| RtError::invalid("quantize requires --model <dir>"))?;
+    let out_dir = out_dir.ok_or_else(|| RtError::invalid("quantize requires --out <dir>"))?;
+    fs::create_dir_all(&out_dir)?;
+
+    let mut total_in = 0u64;
+    let mut total_out = 0u64;
+    let mut quantized_files = Vec::new();
+
+    for entry in fs::read_dir(&model_dir)? {
+        let entry = entry?;
+        let path = entry.path();
+        if !path.is_file() {
+            continue;
+        }
+        let fname = entry.file_name();
+        let dst = out_dir.join(&fname);
+        let name_str = fname.to_string_lossy();
+        if name_str.ends_with(".safetensors") && name_str != "probes.safetensors" {
+            let (ib, ob) = quantize_safetensors_file(&path, &dst, dtype)?;
+            total_in += ib;
+            total_out += ob;
+            quantized_files.push(serde_json::json!({
+                "file": name_str,
+                "in_mb": round3(ib as f64 / 1e6),
+                "out_mb": round3(ob as f64 / 1e6),
+                "compression_x": round3(ib as f64 / ob.max(1) as f64),
+            }));
+        } else {
+            fs::copy(&path, &dst)?;
+        }
+    }
+
+    let report = serde_json::json!({
+        "dtype": if dtype == QuantDtype::I8 { "i8" } else { "f16" },
+        "in_dir": model_dir.display().to_string(),
+        "out_dir": out_dir.display().to_string(),
+        "total_in_mb": round3(total_in as f64 / 1e6),
+        "total_out_mb": round3(total_out as f64 / 1e6),
+        "compression_x": round3(total_in as f64 / total_out.max(1) as f64),
+        "files": quantized_files,
+    });
+    println!("{}", serde_json::to_string_pretty(&report)?);
+    Ok(())
+}
+
+#[derive(Debug, Deserialize)]
+struct RolloutRefJson {
+    env: String,
+    num_trajs: usize,
+    init_steps: usize,
+    rollout_steps: usize,
+    img_size: usize,
+    action_dim: usize,
+    embed_dim: usize,
+    pytorch_cpu_batch_median_ms: f64,
+    init_embeddings: Vec<Vec<Vec<f32>>>,
+    rollout_embeddings: Vec<Vec<Vec<f32>>>,
+}
+
+fn cmd_verify_rollout(args: &[String]) -> RtResult<()> {
+    let mut model_dir: Option<PathBuf> = None;
+    let mut ref_dir: Option<PathBuf> = None;
+    let mut out_json: Option<PathBuf> = None;
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--model" => {
+                i += 1;
+                model_dir = args.get(i).map(PathBuf::from);
+            }
+            "--ref-dir" => {
+                i += 1;
+                ref_dir = args.get(i).map(PathBuf::from);
+            }
+            "--out" => {
+                i += 1;
+                out_json = args.get(i).map(PathBuf::from);
+            }
+            other => {
+                return Err(RtError::invalid(format!(
+                    "unknown verify-rollout flag: {other}"
+                )))
+            }
+        }
+        i += 1;
+    }
+    let model_dir =
+        model_dir.ok_or_else(|| RtError::invalid("verify-rollout requires --model <dir>"))?;
+    let ref_dir = ref_dir.unwrap_or_else(|| model_dir.clone());
+
+    let t_load = Instant::now();
+    let wm = ConvWorldModel::load(&model_dir)?;
+    let load_ms = t_load.elapsed().as_secs_f64() * 1000.0;
+
+    let ref_text = fs::read_to_string(ref_dir.join("rollout_reference.json"))?;
+    let rref: RolloutRefJson = serde_json::from_str(&ref_text)?;
+
+    let px_bytes = fs::read(ref_dir.join("ref_init_pixels.bin"))?;
+    let frame_bytes = rref.img_size * rref.img_size * 3;
+    let expected_px = rref.num_trajs * rref.init_steps * frame_bytes;
+    if px_bytes.len() != expected_px {
+        return Err(RtError::invalid(format!(
+            "ref_init_pixels.bin len {} != expected {expected_px}",
+            px_bytes.len()
+        )));
+    }
+
+    let act_bytes = fs::read(ref_dir.join("ref_actions_norm.bin"))?;
+    let total_actions = rref.init_steps - 1 + rref.rollout_steps;
+    let expected_act_f32 = rref.num_trajs * total_actions * rref.action_dim;
+    if act_bytes.len() != expected_act_f32 * 4 {
+        return Err(RtError::invalid(format!(
+            "ref_actions_norm.bin byte len {} != expected {}",
+            act_bytes.len(),
+            expected_act_f32 * 4
+        )));
+    }
+    let mut actions_f32 = Vec::with_capacity(expected_act_f32);
+    for chunk in act_bytes.as_chunks::<4>().0 {
+        actions_f32.push(f32::from_le_bytes(*chunk));
+    }
+
+    let d = rref.embed_dim;
+    let mut init_emb = vec![0.0_f32; rref.num_trajs * rref.init_steps * d];
+    let mut roll_out = Vec::new();
+    let mut run_ms = Vec::with_capacity(25);
+
+    for _ in 0..25 {
+        let t0 = Instant::now();
+        for n in 0..rref.num_trajs {
+            for s in 0..rref.init_steps {
+                let f_idx = n * rref.init_steps + s;
+                let rgb = &px_bytes[f_idx * frame_bytes..(f_idx + 1) * frame_bytes];
+                let z = wm.encode_rgb_u8(rgb);
+                init_emb[f_idx * d..(f_idx + 1) * d].copy_from_slice(&z);
+            }
+        }
+        roll_out = wm.rollout_batch(
+            &init_emb,
+            rref.init_steps,
+            &actions_f32,
+            total_actions,
+            rref.num_trajs,
+        );
+        run_ms.push(t0.elapsed().as_secs_f64() * 1000.0);
+    }
+    let rust_batch_median_ms = median_f64(&run_ms[5..]);
+
+    let mut init_max_err = 0.0_f64;
+    let mut init_min_cos = 1.0_f64;
+    for (n, traj_ref) in rref.init_embeddings.iter().enumerate() {
+        for (s, z_ref) in traj_ref.iter().enumerate() {
+            let f_idx = n * rref.init_steps + s;
+            let z_rs = &init_emb[f_idx * d..(f_idx + 1) * d];
+            init_max_err = init_max_err.max(max_abs_diff(z_rs, z_ref));
+            init_min_cos = init_min_cos.min(cosine_sim(z_rs, z_ref));
+        }
+    }
+
+    let mut step1_max_err = 0.0_f64;
+    let mut step32_max_err = 0.0_f64;
+    let mut all_max_err = 0.0_f64;
+    let mut step32_min_cos = 1.0_f64;
+    let mut all_min_cos = 1.0_f64;
+    let k_steps = rref.rollout_steps;
+
+    for (n, traj_ref) in rref.rollout_embeddings.iter().enumerate() {
+        for (k, z_ref) in traj_ref.iter().enumerate() {
+            let off = (n * k_steps + k) * d;
+            let z_rs = &roll_out[off..off + d];
+            let err = max_abs_diff(z_rs, z_ref);
+            let cos = cosine_sim(z_rs, z_ref);
+            all_max_err = all_max_err.max(err);
+            all_min_cos = all_min_cos.min(cos);
+            if k == 0 {
+                step1_max_err = step1_max_err.max(err);
+            }
+            if k + 1 == k_steps {
+                step32_max_err = step32_max_err.max(err);
+                step32_min_cos = step32_min_cos.min(cos);
+            }
+        }
+    }
+
+    let tol_cos = match wm.precision {
+        WeightsPrecision::Fp32 => 0.999_999,
+        WeightsPrecision::Fp16 => 0.999_900,
+        WeightsPrecision::Int8W8A32 => 0.990_000,
+    };
+    let passed = all_min_cos >= tol_cos;
+    let report = serde_json::json!({
+        "arch": wm.config.arch,
+        "env": rref.env,
+        "precision": wm.precision,
+        "wm_params": wm.config.wm_params,
+        "model_safetensors_bytes": wm.model_file_bytes,
+        "model_safetensors_kb": round3(wm.model_file_bytes as f64 / 1024.0),
+        "cold_load_ms": round3(load_ms),
+        "num_trajs": rref.num_trajs,
+        "rollout_steps": k_steps,
+        "init_max_abs_err": init_max_err,
+        "init_min_cos_sim": init_min_cos,
+        "rollout_step1_max_abs_err": step1_max_err,
+        "rollout_step32_max_abs_err": step32_max_err,
+        "rollout_all_max_abs_err": all_max_err,
+        "rollout_step32_min_cos_sim": step32_min_cos,
+        "rollout_all_min_cos_sim": all_min_cos,
+        "rust_cpu_batch_median_ms": round3(rust_batch_median_ms),
+        "rust_per_traj_e2e_ms": round3(rust_batch_median_ms / (rref.num_trajs.max(1) as f64)),
+        "pytorch_cpu_batch_median_ms": rref.pytorch_cpu_batch_median_ms,
+        "speedup_vs_pytorch_cpu_x": round3(rref.pytorch_cpu_batch_median_ms / rust_batch_median_ms.max(1e-6)),
+        "parity_passed": passed,
+    });
+    let pretty = serde_json::to_string_pretty(&report)?;
+    if let Some(p) = out_json {
+        fs::write(p, &pretty)?;
+    }
+    println!("{pretty}");
+    if !passed {
+        return Err(RtError::invalid(format!(
+            "32-step rollout parity check failed: min_cos={all_min_cos} < {tol_cos}"
+        )));
+    }
+    Ok(())
+}
+
+fn cmd_bench_rollout(args: &[String]) -> RtResult<()> {
+    let mut model_dir: Option<PathBuf> = None;
+    let mut horizon = 32usize;
+    let mut candidates = 64usize;
+    let mut iters = 100usize;
+    let mut out_json: Option<PathBuf> = None;
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--model" => {
+                i += 1;
+                model_dir = args.get(i).map(PathBuf::from);
+            }
+            "--horizon" => {
+                i += 1;
+                horizon = args
+                    .get(i)
+                    .ok_or_else(|| RtError::invalid("--horizon needs int"))?
+                    .parse()
+                    .map_err(|e| RtError::invalid(format!("invalid --horizon: {e}")))?;
+            }
+            "--candidates" => {
+                i += 1;
+                candidates = args
+                    .get(i)
+                    .ok_or_else(|| RtError::invalid("--candidates needs int"))?
+                    .parse()
+                    .map_err(|e| RtError::invalid(format!("invalid --candidates: {e}")))?;
+            }
+            "--iters" => {
+                i += 1;
+                iters = args
+                    .get(i)
+                    .ok_or_else(|| RtError::invalid("--iters needs int"))?
+                    .parse()
+                    .map_err(|e| RtError::invalid(format!("invalid --iters: {e}")))?;
+            }
+            "--out" => {
+                i += 1;
+                out_json = args.get(i).map(PathBuf::from);
+            }
+            other => {
+                return Err(RtError::invalid(format!(
+                    "unknown bench-rollout flag: {other}"
+                )))
+            }
+        }
+        i += 1;
+    }
+    let model_dir =
+        model_dir.ok_or_else(|| RtError::invalid("bench-rollout requires --model <dir>"))?;
+
+    let t_load = Instant::now();
+    let wm = ConvWorldModel::load(&model_dir)?;
+    let load_ms = t_load.elapsed().as_secs_f64() * 1000.0;
+
+    let frame_bytes = wm.config.img_size * wm.config.img_size * 3;
+    let dummy_rgb: Vec<u8> = (0..frame_bytes)
+        .map(|idx| ((idx * 37 + 11) % 251) as u8)
+        .collect();
+    let init_steps = wm.config.history_size;
+    let total_actions = init_steps - 1 + horizon;
+    let d = wm.config.embed_dim;
+    let a = wm.config.action_dim;
+
+    // 1. Single-frame ConvEncoder latency
+    let mut enc_us = Vec::with_capacity(iters);
+    let mut z0 = vec![0.0_f32; d];
+    for it in 0..(iters + 10) {
+        let t0 = Instant::now();
+        z0 = wm.encode_rgb_u8(&dummy_rgb);
+        if it >= 10 {
+            enc_us.push(t0.elapsed().as_secs_f64() * 1_000_000.0);
+        }
+    }
+
+    // 2. Single-trajectory 32-step open-loop dynamics rollout latency (from encoded context)
+    let init_single: Vec<f32> = (0..init_steps).flat_map(|_| z0.iter().copied()).collect();
+    let acts_single: Vec<f32> = (0..total_actions * a)
+        .map(|k| (((k * 19 + 5) % 41) as f32 - 20.0) * 0.04)
+        .collect();
+    let mut roll1_us = Vec::with_capacity(iters);
+    for it in 0..(iters + 10) {
+        let t0 = Instant::now();
+        let out = wm.rollout_batch(&init_single, init_steps, &acts_single, total_actions, 1);
+        std::hint::black_box(&out);
+        if it >= 10 {
+            roll1_us.push(t0.elapsed().as_secs_f64() * 1_000_000.0);
+        }
+    }
+
+    // 3. Batched `candidates` x `horizon` MPC / safety-filter rollout latency
+    let init_batch: Vec<f32> = (0..candidates)
+        .flat_map(|_| init_single.iter().copied())
+        .collect();
+    let acts_batch: Vec<f32> = (0..candidates * total_actions * a)
+        .map(|k| (((k * 23 + 7) % 53) as f32 - 26.0) * 0.03)
+        .collect();
+    let mut roll_batch_ms = Vec::with_capacity(iters);
+    for it in 0..(iters + 10) {
+        let t0 = Instant::now();
+        let out = wm.rollout_batch(
+            &init_batch,
+            init_steps,
+            &acts_batch,
+            total_actions,
+            candidates,
+        );
+        std::hint::black_box(&out);
+        if it >= 10 {
+            roll_batch_ms.push(t0.elapsed().as_secs_f64() * 1000.0);
+        }
+    }
+
+    let bin_bytes = env::current_exe()
+        .ok()
+        .and_then(|p| fs::metadata(p).ok())
+        .map_or(0, |m| m.len());
+    let enc_med_us = median_f64(&enc_us);
+    let roll1_med_us = median_f64(&roll1_us);
+    let batch_med_ms = median_f64(&roll_batch_ms);
+
+    let report = serde_json::json!({
+        "arch": wm.config.arch,
+        "env": wm.config.env,
+        "precision": wm.precision,
+        "wm_params": wm.config.wm_params,
+        "binary_bytes": bin_bytes,
+        "binary_mb": round3(bin_bytes as f64 / 1e6),
+        "weights_bytes": wm.model_file_bytes,
+        "weights_kb": round3(wm.model_file_bytes as f64 / 1024.0),
+        "cold_load_ms": round3(load_ms),
+        "horizon_steps": horizon,
+        "mpc_candidates": candidates,
+        "encode_1frame_median_us": round3(enc_med_us),
+        "rollout_1x32_median_us": round3(roll1_med_us),
+        "e2e_1frame_plus_32step_ms": round3((enc_med_us + roll1_med_us) / 1000.0),
+        "mpc_batch_rollout_median_ms": round3(batch_med_ms),
+        "imagined_steps_per_sec": ((candidates * horizon) as f64 / (batch_med_ms / 1000.0).max(1e-9)).round(),
+    });
+    let pretty = serde_json::to_string_pretty(&report)?;
+    if let Some(p) = out_json {
+        fs::write(p, &pretty)?;
+    }
+    println!("{pretty}");
+    Ok(())
+}
+
 fn run() -> RtResult<()> {
     let args: Vec<String> = env::args().collect();
     let Some(cmd) = args.get(1).map(String::as_str) else {
         return Err(RtError::invalid(
-            "usage: forma-jepa-rt <verify|screen|bench|verify-6d|control-6d> [options]",
+            "usage: forma-jepa-rt <verify|screen|bench|verify-6d|control-6d|quantize|verify-rollout|bench-rollout> [options]",
         ));
     };
     match cmd {
@@ -1328,8 +1977,11 @@ fn run() -> RtResult<()> {
         "bench" => cmd_bench(&args[2..]),
         "verify-6d" => cmd_verify_6d(&args[2..]),
         "control-6d" => cmd_control_6d(&args[2..]),
+        "quantize" => cmd_quantize(&args[2..]),
+        "verify-rollout" => cmd_verify_rollout(&args[2..]),
+        "bench-rollout" => cmd_bench_rollout(&args[2..]),
         other => Err(RtError::invalid(format!(
-            "unknown subcommand '{other}' (expected verify, screen, bench, verify-6d, or control-6d)"
+            "unknown subcommand '{other}' (expected verify, screen, bench, verify-6d, control-6d, quantize, verify-rollout, or bench-rollout)"
         ))),
     }
 }

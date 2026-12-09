@@ -10,8 +10,9 @@ use serde::Deserialize;
 
 use crate::error::{RtError, RtResult};
 use crate::ops::{
-    add_bias_rows, extract_normalized_patches, gelu_inplace, gemm_nn_strided, gemm_nt,
-    gemm_nt_strided, layer_norm, softmax_rows_inplace,
+    add_bias_rows, apply_rope_2d_qkv, extract_normalized_patches, extract_normalized_patches_rgbd,
+    gelu_inplace, gemm_nn_strided, gemm_nt_strided, gemm_nt_weight, layer_norm,
+    softmax_rows_inplace, Rope2dTable, WeightMatrix,
 };
 
 /// Raw JSON schema written by CleanJepa `v0.3.1` (`export_world_model_safetensors`) plus
@@ -46,6 +47,14 @@ struct RawConfig {
     imagenet_mean: Option<[f32; 3]>,
     #[serde(default)]
     imagenet_std: Option<[f32; 3]>,
+    #[serde(default)]
+    depth_mean: Option<f32>,
+    #[serde(default)]
+    depth_std: Option<f32>,
+    #[serde(default)]
+    use_rope_2d: Option<bool>,
+    #[serde(default)]
+    rope_theta: Option<f32>,
     #[serde(default)]
     args: Option<RawArgs>,
 }
@@ -83,6 +92,10 @@ pub struct ModelConfig {
     pub layernorm_eps: f32,
     pub imagenet_mean: [f32; 3],
     pub imagenet_std: [f32; 3],
+    pub depth_mean: f32,
+    pub depth_std: f32,
+    pub use_rope_2d: bool,
+    pub rope_theta: f32,
 }
 
 impl ModelConfig {
@@ -122,10 +135,14 @@ impl ModelConfig {
         let layernorm_eps = raw.layernorm_eps.unwrap_or(1e-5);
         let imagenet_mean = raw.imagenet_mean.unwrap_or([0.485, 0.456, 0.406]);
         let imagenet_std = raw.imagenet_std.unwrap_or([0.229, 0.224, 0.225]);
+        let depth_mean = raw.depth_mean.unwrap_or(0.5);
+        let depth_std = raw.depth_std.unwrap_or(0.5);
+        let use_rope_2d = raw.use_rope_2d.unwrap_or(false);
+        let rope_theta = raw.rope_theta.unwrap_or(10_000.0);
 
-        if in_chans != 3 {
+        if in_chans != 3 && in_chans != 4 {
             return Err(RtError::invalid(format!(
-                "unsupported in_chans={in_chans}; expected 3"
+                "unsupported in_chans={in_chans}; expected 3 (RGB) or 4 (RGBD)"
             )));
         }
         if img_size == 0 || patch_size == 0 || img_size % patch_size != 0 {
@@ -136,6 +153,12 @@ impl ModelConfig {
         if embed_dim == 0 || num_heads == 0 || embed_dim % num_heads != 0 {
             return Err(RtError::invalid(format!(
                 "embed_dim ({embed_dim}) must be divisible by num_heads ({num_heads})"
+            )));
+        }
+        if use_rope_2d && !(embed_dim / num_heads).is_multiple_of(4) {
+            return Err(RtError::invalid(format!(
+                "use_rope_2d requires head_dim ({}) divisible by 4",
+                embed_dim / num_heads
             )));
         }
 
@@ -155,6 +178,10 @@ impl ModelConfig {
             layernorm_eps,
             imagenet_mean,
             imagenet_std,
+            depth_mean,
+            depth_std,
+            use_rope_2d,
+            rope_theta,
         })
     }
 
@@ -194,15 +221,15 @@ struct LayerNormWeights {
 #[derive(Debug)]
 struct TransformerBlockWeights {
     norm1: LayerNormWeights,
-    qkv_weight: Box<[f32]>,  // (3 * D, D)
-    qkv_bias: Box<[f32]>,    // (3 * D,)
-    proj_weight: Box<[f32]>, // (D, D)
-    proj_bias: Box<[f32]>,   // (D,)
+    qkv_weight: WeightMatrix,  // (3 * D, D)
+    qkv_bias: Box<[f32]>,      // (3 * D,)
+    proj_weight: WeightMatrix, // (D, D)
+    proj_bias: Box<[f32]>,     // (D,)
     norm2: LayerNormWeights,
-    mlp0_weight: Box<[f32]>, // (H, D)
-    mlp0_bias: Box<[f32]>,   // (H,)
-    mlp3_weight: Box<[f32]>, // (D, H)
-    mlp3_bias: Box<[f32]>,   // (D,)
+    mlp0_weight: WeightMatrix, // (H, D)
+    mlp0_bias: Box<[f32]>,     // (H,)
+    mlp3_weight: WeightMatrix, // (D, H)
+    mlp3_bias: Box<[f32]>,     // (D,)
 }
 
 /// Metadata for standardized linear DFM probes stored in `probes_meta.json`.
@@ -244,16 +271,52 @@ pub struct DfmPrediction {
 #[derive(Debug)]
 pub struct FormaJepaModel {
     pub config: ModelConfig,
-    patch_weight: Box<[f32]>, // (D, 3 * P * P)
-    patch_bias: Box<[f32]>,   // (D,)
+    patch_weight: WeightMatrix, // (D, C * P * P)
+    patch_bias: Box<[f32]>,     // (D,)
     cls_token: Option<Box<[f32]>>,
-    pos_embed: Box<[f32]>, // (seq_len, D)
+    pos_embed: Option<Box<[f32]>>, // (seq_len, D)
+    rope_2d: Option<Rope2dTable>,
     blocks: Vec<TransformerBlockWeights>,
     norm: LayerNormWeights,
     pub probes: Option<LinearProbeBank>,
     pub model_file_bytes: u64,
     pub probes_file_bytes: u64,
     pub encoder_param_count: usize,
+    pub is_int8_quantized: bool,
+}
+
+/// Read a 2D/4D linear weight matrix as `WeightMatrix::F32` (from F32/F16) or `WeightMatrix::I8`
+/// (from I8 + sibling `{name}.scale` F32 vector of length `expected_shape[0]`).
+pub(crate) fn read_weight_matrix(
+    st: &SafeTensors<'_>,
+    name: &str,
+    expected_shape: &[usize],
+) -> RtResult<WeightMatrix> {
+    let view = st
+        .tensor(name)
+        .map_err(|e| RtError::invalid(format!("missing tensor '{name}': {e}")))?;
+    if view.shape() != expected_shape {
+        return Err(RtError::invalid(format!(
+            "tensor '{name}' shape mismatch: got {:?}, expected {:?}",
+            view.shape(),
+            expected_shape
+        )));
+    }
+    if view.dtype() == Dtype::I8 {
+        let out_rows = expected_shape[0];
+        let scale_name = format!("{name}.scale");
+        let scales = read_f32_tensor(st, &scale_name, &[out_rows])?;
+        let data: Vec<i8> = view.data().iter().map(|&b| b as i8).collect();
+        return Ok(WeightMatrix::I8 {
+            data: data.into_boxed_slice(),
+            scales,
+        });
+    }
+    Ok(WeightMatrix::F32(read_f32_tensor(
+        st,
+        name,
+        expected_shape,
+    )?))
 }
 
 pub(crate) fn read_f32_tensor(
@@ -346,21 +409,40 @@ impl FormaJepaModel {
         let d = config.embed_dim;
         let h = config.mlp_hidden;
         let p = config.patch_size;
+        let c = config.in_chans;
         let seq = config.seq_len();
 
-        let patch_weight = read_f32_tensor(&st, "encoder.patch_embed.weight", &[d, 3, p, p])?;
+        let patch_weight = read_weight_matrix(&st, "encoder.patch_embed.weight", &[d, c, p, p])?;
         let patch_bias = read_f32_tensor(&st, "encoder.patch_embed.bias", &[d])?;
         let cls_token = if config.use_cls_token {
             Some(read_f32_tensor(&st, "encoder.cls_token", &[1, 1, d])?)
         } else {
             None
         };
-        let pos_embed = read_f32_tensor(&st, "encoder.pos_embed", &[1, seq, d])?;
+        let pos_embed = if st.tensor("encoder.pos_embed").is_ok() {
+            Some(read_f32_tensor(&st, "encoder.pos_embed", &[1, seq, d])?)
+        } else if config.use_rope_2d {
+            None
+        } else {
+            return Err(RtError::invalid(
+                "missing encoder.pos_embed (required when use_rope_2d=false)",
+            ));
+        };
+        let rope_2d = if config.use_rope_2d {
+            Some(Rope2dTable::new(
+                config.grid_size(),
+                d / config.num_heads,
+                config.rope_theta,
+            ))
+        } else {
+            None
+        };
 
+        let mut is_int8_quantized = patch_weight.is_quantized();
         let mut encoder_param_count = patch_weight.len()
             + patch_bias.len()
-            + pos_embed.len()
-            + cls_token.as_ref().map_or(0, |c| c.len());
+            + pos_embed.as_ref().map_or(0, |pe| pe.len())
+            + cls_token.as_ref().map_or(0, |ct| ct.len());
 
         let mut blocks = Vec::with_capacity(config.depth);
         for i in 0..config.depth {
@@ -369,18 +451,22 @@ impl FormaJepaModel {
                 weight: read_f32_tensor(&st, &format!("{pfx}.norm1.weight"), &[d])?,
                 bias: read_f32_tensor(&st, &format!("{pfx}.norm1.bias"), &[d])?,
             };
-            let qkv_weight = read_f32_tensor(&st, &format!("{pfx}.qkv.weight"), &[3 * d, d])?;
+            let qkv_weight = read_weight_matrix(&st, &format!("{pfx}.qkv.weight"), &[3 * d, d])?;
             let qkv_bias = read_f32_tensor(&st, &format!("{pfx}.qkv.bias"), &[3 * d])?;
-            let proj_weight = read_f32_tensor(&st, &format!("{pfx}.proj.weight"), &[d, d])?;
+            let proj_weight = read_weight_matrix(&st, &format!("{pfx}.proj.weight"), &[d, d])?;
             let proj_bias = read_f32_tensor(&st, &format!("{pfx}.proj.bias"), &[d])?;
             let norm2 = LayerNormWeights {
                 weight: read_f32_tensor(&st, &format!("{pfx}.norm2.weight"), &[d])?,
                 bias: read_f32_tensor(&st, &format!("{pfx}.norm2.bias"), &[d])?,
             };
-            let mlp0_weight = read_f32_tensor(&st, &format!("{pfx}.mlp.0.weight"), &[h, d])?;
+            let mlp0_weight = read_weight_matrix(&st, &format!("{pfx}.mlp.0.weight"), &[h, d])?;
             let mlp0_bias = read_f32_tensor(&st, &format!("{pfx}.mlp.0.bias"), &[h])?;
-            let mlp3_weight = read_f32_tensor(&st, &format!("{pfx}.mlp.3.weight"), &[d, h])?;
+            let mlp3_weight = read_weight_matrix(&st, &format!("{pfx}.mlp.3.weight"), &[d, h])?;
             let mlp3_bias = read_f32_tensor(&st, &format!("{pfx}.mlp.3.bias"), &[d])?;
+            is_int8_quantized |= qkv_weight.is_quantized()
+                || proj_weight.is_quantized()
+                || mlp0_weight.is_quantized()
+                || mlp3_weight.is_quantized();
 
             encoder_param_count += norm1.weight.len()
                 + norm1.bias.len()
@@ -448,26 +534,29 @@ impl FormaJepaModel {
             patch_bias,
             cls_token,
             pos_embed,
+            rope_2d,
             blocks,
             norm,
             probes,
             model_file_bytes,
             probes_file_bytes,
             encoder_param_count,
+            is_int8_quantized,
         })
     }
 
-    /// Encode a single `(H, W, 3)` `u8` RGB frame into all `(seq_len, D)` output tokens.
-    pub fn encode_view_tokens(&self, rgb_hwc_u8: &[u8]) -> RtResult<Vec<f32>> {
+    /// Encode a single `(H, W, C)` `u8` frame (`C = 3` RGB or `C = 4` RGBD) into `(seq_len, D)` tokens.
+    pub fn encode_view_tokens(&self, frame_hwc_u8: &[u8]) -> RtResult<Vec<f32>> {
         let cfg = &self.config;
         let expected_bytes = cfg.frame_bytes();
-        if rgb_hwc_u8.len() != expected_bytes {
+        if frame_hwc_u8.len() != expected_bytes {
             return Err(RtError::invalid(format!(
-                "frame byte len {} != expected {} ({}x{}x3)",
-                rgb_hwc_u8.len(),
+                "frame byte len {} != expected {} ({}x{}x{})",
+                frame_hwc_u8.len(),
                 expected_bytes,
                 cfg.img_size,
-                cfg.img_size
+                cfg.img_size,
+                cfg.in_chans
             )));
         }
 
@@ -478,23 +567,44 @@ impl FormaJepaModel {
         let seq = cfg.seq_len();
         let heads = cfg.num_heads;
         let dim_head = d / heads;
-        let patch_dim = 3 * cfg.patch_size * cfg.patch_size;
+        let patch_dim = cfg.in_chans * cfg.patch_size * cfg.patch_size;
         let attn_scale = 1.0_f32 / (dim_head as f32).sqrt();
 
-        // 1. ImageNet normalization + patch extraction -> (num_patches, 3*P*P)
+        // 1. Normalization + patch extraction -> (num_patches, C*P*P)
         let mut patch_in = vec![0.0_f32; n_patches * patch_dim];
-        extract_normalized_patches(
-            rgb_hwc_u8,
-            cfg.img_size,
-            cfg.patch_size,
-            cfg.imagenet_mean,
-            cfg.imagenet_std,
-            &mut patch_in,
-        );
+        if cfg.in_chans == 4 {
+            extract_normalized_patches_rgbd(
+                frame_hwc_u8,
+                cfg.img_size,
+                cfg.patch_size,
+                [
+                    cfg.imagenet_mean[0],
+                    cfg.imagenet_mean[1],
+                    cfg.imagenet_mean[2],
+                    cfg.depth_mean,
+                ],
+                [
+                    cfg.imagenet_std[0],
+                    cfg.imagenet_std[1],
+                    cfg.imagenet_std[2],
+                    cfg.depth_std,
+                ],
+                &mut patch_in,
+            );
+        } else {
+            extract_normalized_patches(
+                frame_hwc_u8,
+                cfg.img_size,
+                cfg.patch_size,
+                cfg.imagenet_mean,
+                cfg.imagenet_std,
+                &mut patch_in,
+            );
+        }
 
-        // 2. Patch embedding linear projection + CLS token + pos_embed -> x: (seq, D)
+        // 2. Patch embedding linear projection + CLS token + optional pos_embed -> x: (seq, D)
         let mut x = vec![0.0_f32; seq * d];
-        gemm_nt(
+        gemm_nt_weight(
             n_patches,
             d,
             patch_dim,
@@ -505,14 +615,11 @@ impl FormaJepaModel {
         add_bias_rows(&mut x[n_prefix * d..], &self.patch_bias, d);
 
         if let Some(cls) = &self.cls_token {
-            for j in 0..d {
-                x[j] = cls[j] + self.pos_embed[j];
-            }
+            x[0..d].copy_from_slice(cls);
         }
-        for i in 0..n_patches {
-            let row_off = (n_prefix + i) * d;
-            for j in 0..d {
-                x[row_off + j] += self.pos_embed[row_off + j];
+        if let Some(pe) = &self.pos_embed {
+            for (xv, &pv) in x.iter_mut().zip(pe.iter()) {
+                *xv += pv;
             }
         }
 
@@ -536,8 +643,13 @@ impl FormaJepaModel {
             );
 
             // QKV projection: (seq, D) -> (seq, 3*D) where each row is [Q(D), K(D), V(D)]
-            gemm_nt(seq, 3 * d, d, &norm_buf, &blk.qkv_weight, &mut qkv_buf);
+            gemm_nt_weight(seq, 3 * d, d, &norm_buf, &blk.qkv_weight, &mut qkv_buf);
             add_bias_rows(&mut qkv_buf, &blk.qkv_bias, 3 * d);
+
+            // Optional 2D RoPE on patch Q & K (CLS token untouched)
+            if let Some(rope) = &self.rope_2d {
+                apply_rope_2d_qkv(&mut qkv_buf, seq, n_prefix, heads, dim_head, rope);
+            }
 
             // Multi-head scaled dot-product attention
             let qkv_stride = 3 * d;
@@ -572,7 +684,7 @@ impl FormaJepaModel {
             }
 
             // Output projection + residual
-            gemm_nt(seq, d, d, &attn_out, &blk.proj_weight, &mut proj_out);
+            gemm_nt_weight(seq, d, d, &attn_out, &blk.proj_weight, &mut proj_out);
             add_bias_rows(&mut proj_out, &blk.proj_bias, d);
             for (xv, &pv) in x.iter_mut().zip(proj_out.iter()) {
                 *xv += pv;
@@ -587,10 +699,10 @@ impl FormaJepaModel {
                 d,
                 cfg.layernorm_eps,
             );
-            gemm_nt(seq, h, d, &norm_buf, &blk.mlp0_weight, &mut mlp_hid);
+            gemm_nt_weight(seq, h, d, &norm_buf, &blk.mlp0_weight, &mut mlp_hid);
             add_bias_rows(&mut mlp_hid, &blk.mlp0_bias, h);
             gelu_inplace(&mut mlp_hid);
-            gemm_nt(seq, d, h, &mlp_hid, &blk.mlp3_weight, &mut proj_out);
+            gemm_nt_weight(seq, d, h, &mlp_hid, &blk.mlp3_weight, &mut proj_out);
             add_bias_rows(&mut proj_out, &blk.mlp3_bias, d);
             for (xv, &mv) in x.iter_mut().zip(proj_out.iter()) {
                 *xv += mv;
@@ -609,6 +721,19 @@ impl FormaJepaModel {
         Ok(norm_buf)
     }
 
+    /// Encode a dual-view `(global, wrist)` pair in parallel via `rayon::join` into full `(seq, D)` tokens.
+    pub fn encode_dual_tokens(
+        &self,
+        frame_g: &[u8],
+        frame_w: &[u8],
+    ) -> RtResult<(Vec<f32>, Vec<f32>)> {
+        let (rg, rw) = rayon::join(
+            || self.encode_view_tokens(frame_g),
+            || self.encode_view_tokens(frame_w),
+        );
+        Ok((rg?, rw?))
+    }
+
     /// Encode a single `(H, W, 3)` `u8` RGB frame into its `(D,)` CLS token vector.
     pub fn encode_cls(&self, rgb_hwc_u8: &[u8]) -> RtResult<Vec<f32>> {
         if !self.config.use_cls_token {
@@ -619,11 +744,7 @@ impl FormaJepaModel {
     }
 
     /// Encode a dual-view `(global, wrist)` pair in parallel via `rayon::join` into `(cls_g, cls_w)`.
-    pub fn encode_dual_cls(
-        &self,
-        rgb_g: &[u8],
-        rgb_w: &[u8],
-    ) -> RtResult<(Vec<f32>, Vec<f32>)> {
+    pub fn encode_dual_cls(&self, rgb_g: &[u8], rgb_w: &[u8]) -> RtResult<(Vec<f32>, Vec<f32>)> {
         let (rg, rw) = rayon::join(|| self.encode_cls(rgb_g), || self.encode_cls(rgb_w));
         Ok((rg?, rw?))
     }

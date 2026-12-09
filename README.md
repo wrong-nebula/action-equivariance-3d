@@ -30,7 +30,8 @@ Every claim in this repository is judged by **deterministic geometric outside ju
 | **Autonomous CAD Auto-Repair** | Zero-oracle visual CEM repairs **`88.6%` (`31/35`)** of multi-family parts & **`80.0%` (`8/10`)** of handwritten `.forma` scripts | `100%` watertight, **`0.000 mm` drift** across `29` locked `#@pin` mating dimensions |
 | **Search-Free `INTACT` Control** | Pixel-only cross-barrier `dock3d`: **`100.0%` (`30/30`) strict seating**, **`0/720` collisions**, **`7.01 ms/step` CPU** | `38.4×` faster than Hierarchical MPPI (`269.0 ms`); `10/10` pass Sculta rigid-assembly contract |
 | **6-DoF Eye-in-Hand Wrist & Spatial `2×2`** | Wrist macro camera + `2×2` spatial pooling breaks single-view $\mathrm{SO}(3)$ wall (**`-27.2°` Clean to `30.7°`**, **`-33.5°` unseen DR-OOD to `35.9°`**, `p=0.002`) | Spatial `2×2` `INTACT` + DAgger lifts `DINOv2-S 2v` to **`20.0%` strict `<12°` seating / `36.7%` Clean / `20.0%` DR-OOD docked** with **`0.0%` (`0/3,600`) collisions** |
-| **Zero-Python Pure-Rust Runtime (`forma-jepa-rt`)** | **`0.778–0.984 MB`** standalone 5-crate Rust `safetensors` binary (`0` Python, `0` PyTorch) | **`6.71e-7–3.40e-6`** FP32 parity, **`27.4×` faster cold start** (`143.6 ms`), **`6.4×` lower RAM**, **`45.0 Hz`** (`22.2 ms/step`) end-to-end dual-view 6-DoF control |
+| **Zero-Python Pure-Rust Runtime (`forma-jepa-rt`)** | **`0.778–1.183 MB`** standalone 5-crate Rust `safetensors` binary (`0` Python, `0` PyTorch) | **`6.71e-7–3.40e-6`** FP32 parity, **`27.4×` faster cold start** (`143.6 ms`), **`6.4×` lower RAM**, **`45.0 Hz`** (`22.2 ms/step`) end-to-end dual-view 6-DoF control |
+| **Long-Horizon (`-SG`) Anti-Collapse & `<500 KB` Edge Dynamics** | `57`-run L4 GPU 8-arm 32-step showdown (`Slow SVReg` vs `SIGReg + SADL`) + **`492.3 KB` `INT8 W8A32`** attention-free `ConvWorldModel` ([`RESULTS.md`](experiments/long_horizon_anticollapse/RESULTS.md)) | `Slow SVReg (-SG)` lifts flat-L2 metric correlation **`2.57×`** (`ρ: 0.328 → 0.843`); `SIGReg + SADL (-SG)` holds **`0.967`** `min_wall` & **`0.901`** `clr_socket` $R^2(32)$; **`0.37 ms`** per 32-step rollout (**`147,380` steps/s** CPU) |
 
 ![Causal Eye-in-Hand Wrist Camera A/B Proof, Spatial 2x2 INTACT & 45 Hz Zero-Python Pure-Rust Control](paper/figures/fig16_dock6d_wrist_causal_ab.png)
 
@@ -72,9 +73,10 @@ cargo build --release
 ```
 
 Supported subcommands:
-- `verify` / `verify-6d` — Verify exact `fp32` parity (`~1e-6`) against exported PyTorch reference tensors.
+- `verify` / `verify-6d` / `verify-rollout` — Verify exact `fp32` (`< 1e-5`), `fp16`, and `int8_w8_a32` parity across single-frame ViT encoders, dual-view 6-DoF policies, and 32-step autoregressive `ConvWorldModel` rollouts.
+- `quantize` — Offline `FP32 → FP16` (`2.0×`) and row-wise `INT8 W8A32` (`3.75×`, `<500 KB` for `471k` `ConvWorldModel`) `safetensors` weight compressor.
 - `screen` — Zero-Python single-part 4-view `tomo12` DFM screening (`PASS`/`FAIL` JSON in `143.6 ms` cold).
-- `bench` — Steady-state CPU latency & footprint benchmark.
+- `bench` / `bench-rollout` — Steady-state CPU latency & MPC batch rollout throughput benchmarks (`0.37 ms` per 32-step rollout, `147,380` imagined steps/s across 64 candidates).
 - `control-6d` — Live zero-Python dual-view (`rayon::join`) spatial `2×2` `INTACT` 6-DoF closed-loop control against `forma-jepa server-dock6d` (`45.0 Hz` end-to-end on CPU).
 
 ---

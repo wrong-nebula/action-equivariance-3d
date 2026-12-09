@@ -1,0 +1,23 @@
+{
+  "arch": "conv_mlp_wm_v1",
+  "cold_load_ms": 0.774,
+  "env": "dock3d",
+  "init_max_abs_err": 0.040981292724609375,
+  "init_min_cos_sim": 0.9999834823414996,
+  "model_safetensors_bytes": 504144,
+  "model_safetensors_kb": 492.328,
+  "num_trajs": 8,
+  "parity_passed": true,
+  "precision": "int8_w8_a32",
+  "pytorch_cpu_batch_median_ms": 40.2419,
+  "rollout_all_max_abs_err": 0.19219732284545898,
+  "rollout_all_min_cos_sim": 0.9997973078353288,
+  "rollout_step1_max_abs_err": 0.04392433166503906,
+  "rollout_step32_max_abs_err": 0.19219732284545898,
+  "rollout_step32_min_cos_sim": 0.9997973078353288,
+  "rollout_steps": 32,
+  "rust_cpu_batch_median_ms": 57.883,
+  "rust_per_traj_e2e_ms": 7.235,
+  "speedup_vs_pytorch_cpu_x": 0.695,
+  "wm_params": 470996
+}

@@ -12,7 +12,7 @@ use forma_core::boolean::{boolean_op, BoolOp};
 use forma_core::math::Vec3;
 use forma_core::mesh::{Material, PolyMesh};
 use forma_core::primitives::{make_box, make_cylinder};
-use forma_core::render::render_camera_rgb;
+use forma_core::render::{render_camera_rgb, render_camera_rgbd, LightConfig};
 use forma_core::spatial::{classify_contact, clearance, ContactKind};
 use serde::{Deserialize, Serialize};
 use std::f64::consts::PI;
@@ -28,6 +28,7 @@ use std::time::Instant;
 pub const SOCKET_GOAL: [f64; 6] = [0.84, 0.36, 0.30, 0.0, 0.0, 0.0];
 pub const ACTION_DIM: usize = 6;
 pub const STATE_DIM: usize = 18;
+pub const CONTACT_SENSOR_DIM: usize = 6;
 
 const WORK_X: [f64; 2] = [-1.25, 1.25];
 const WORK_Y: [f64; 2] = [-1.15, 1.15];
@@ -447,6 +448,63 @@ struct EpisodeStyle {
     wrist_cam_dir: Vec3,
     gain: f32,
     bias: f32,
+    light: LightConfig,
+}
+
+fn sample_v2_light(mode: DomainRandMode, dr_seed: u64) -> LightConfig {
+    if mode == DomainRandMode::Clean {
+        return LightConfig::default();
+    }
+    let salt = match mode {
+        DomainRandMode::Clean => 0,
+        DomainRandMode::Dr => 0x5632_1168_7449_0001,
+        DomainRandMode::DrOod => 0x5632_00D0_7449_9999,
+    };
+    let mut rng = Rng::new(dr_seed ^ salt);
+    let az = rng.uniform(0.0, 2.0 * PI);
+    let el = rng.uniform(25.0_f64.to_radians(), 78.0_f64.to_radians());
+    let key_dir = Vec3::new(el.cos() * az.cos(), el.cos() * az.sin(), el.sin());
+    let fill_az = az + rng.uniform(2.1, 4.1);
+    let fill_el = rng.uniform(15.0_f64.to_radians(), 55.0_f64.to_radians());
+    let fill_dir = Vec3::new(
+        fill_el.cos() * fill_az.cos(),
+        fill_el.cos() * fill_az.sin(),
+        fill_el.sin(),
+    );
+    let ambient = rng.uniform(0.16, 0.34) as f32;
+    let hemi_weight = rng.uniform(0.10, 0.24) as f32;
+    let key_weight = rng.uniform(0.42, 0.68) as f32;
+    let fill_weight = rng.uniform(0.10, 0.26) as f32;
+    let spec_strength = if rng.uniform(0.0, 1.0) < 0.70 {
+        rng.uniform(0.08, 0.42) as f32
+    } else {
+        0.0
+    };
+    let spec_shininess = rng.uniform(12.0, 48.0) as f32;
+    let draw_edges = rng.uniform(0.0, 1.0) < 0.80;
+    LightConfig {
+        key_dir: Some(key_dir),
+        fill_dir: Some(fill_dir),
+        ambient,
+        hemi_weight,
+        key_weight,
+        fill_weight,
+        spec_strength,
+        spec_shininess,
+        draw_edges,
+    }
+}
+
+fn sample_episode_style_with_lighting(
+    mode: DomainRandMode,
+    dr_seed: u64,
+    v2_lighting: bool,
+) -> EpisodeStyle {
+    let mut style = sample_episode_style(mode, dr_seed);
+    if v2_lighting {
+        style.light = sample_v2_light(mode, dr_seed);
+    }
+    style
 }
 
 fn rotate_cam_dir(base: Vec3, delta_az_deg: f64, delta_el_deg: f64) -> Vec3 {
@@ -467,6 +525,7 @@ fn sample_episode_style(mode: DomainRandMode, dr_seed: u64) -> EpisodeStyle {
             wrist_cam_dir: CANONICAL_WRIST_CAM_DIR,
             gain: 1.0,
             bias: 0.0,
+            light: LightConfig::default(),
         },
         DomainRandMode::Dr => {
             let mut rng = Rng::new(dr_seed ^ 0xD0C6_0001_5EED_CAFE);
@@ -493,6 +552,7 @@ fn sample_episode_style(mode: DomainRandMode, dr_seed: u64) -> EpisodeStyle {
                 wrist_cam_dir: rotate_cam_dir(CANONICAL_WRIST_CAM_DIR, daz, del),
                 gain,
                 bias,
+                light: LightConfig::default(),
             }
         }
         DomainRandMode::DrOod => {
@@ -520,6 +580,7 @@ fn sample_episode_style(mode: DomainRandMode, dr_seed: u64) -> EpisodeStyle {
                 wrist_cam_dir: rotate_cam_dir(CANONICAL_WRIST_CAM_DIR, daz, del),
                 gain,
                 bias,
+                light: LightConfig::default(),
             }
         }
     }
@@ -716,17 +777,77 @@ impl Dock6dAssets {
         (state, sock_kind, obs_kind)
     }
 
-    fn render_with_style_dual(
-        &self,
-        raw_pose: &[f64],
-        style: &EpisodeStyle,
-        size: usize,
-        include_wrist: bool,
-    ) -> Result<(Vec<u8>, Option<Vec<u8>>, [f64; 18]), String> {
+    /// Physical 6-axis wrist proximity & contact-compliance sensor computed from exact BVH.
+    ///
+    /// Returns `[sock_prox, obs_prox, sock_contact_load, compliance_fx, compliance_fy, compliance_tz_yaw]`:
+    /// - `sock_prox`, `obs_prox`: short-range proximity in `[0, 1]` (strictly `0.0` beyond `0.25` units).
+    /// - `sock_contact_load`: contact/jamming force magnitude in `[0, 1]`.
+    /// - `compliance_fx`, `compliance_fy`, `compliance_tz_yaw`: local BVH clearance gradients in `[-1, 1]`
+    ///   that activate ONLY within `0.15` units of the socket rim (zero oracle leakage across the workspace).
+    pub fn eval_wrist_contact_sensor(&self, raw_pose: &[f64], state: &[f64; 18]) -> [f64; 6] {
         let p = clamp_pose(raw_pose);
-        let (state, _, _) = self.eval_state(&p);
-        let pal = &style.palette;
+        let sock_clr = state[12];
+        let obs_clr = state[13];
 
+        let sock_prox = if sock_clr <= 0.0 {
+            1.0
+        } else {
+            (1.0 - sock_clr / 0.25).clamp(0.0, 1.0)
+        };
+        let obs_prox = if obs_clr <= 0.0 {
+            1.0
+        } else {
+            (1.0 - obs_clr / 0.25).clamp(0.0, 1.0)
+        };
+        let sock_contact_load = if sock_clr < 0.0 {
+            (-sock_clr * 18.0).clamp(0.25, 1.0)
+        } else if sock_clr < 0.035 {
+            (0.20 * (1.0 - sock_clr / 0.035)).clamp(0.0, 0.20)
+        } else {
+            0.0
+        };
+
+        let mut comp_fx = 0.0;
+        let mut comp_fy = 0.0;
+        let mut comp_tz = 0.0;
+        if sock_clr < 0.15 {
+            let eps_xy = 0.025;
+            let eps_yaw = 0.09; // ~5 deg
+            let eval_clr = |cand: [f64; 6]| -> f64 {
+                let col = Self::transform_mesh(&self.peg_col_template, &cand);
+                Self::eval_bvh_pair(&col, &self.socket_col, true).0
+            };
+
+            let mut px_p = p;
+            px_p[0] += eps_xy;
+            let mut px_m = p;
+            px_m[0] -= eps_xy;
+            comp_fx = ((eval_clr(px_p) - eval_clr(px_m)) / (2.0 * eps_xy)).clamp(-1.0, 1.0);
+
+            let mut py_p = p;
+            py_p[1] += eps_xy;
+            let mut py_m = p;
+            py_m[1] -= eps_xy;
+            comp_fy = ((eval_clr(py_p) - eval_clr(py_m)) / (2.0 * eps_xy)).clamp(-1.0, 1.0);
+
+            let mut pw_p = p;
+            pw_p[5] = wrap_angle(pw_p[5] + eps_yaw);
+            let mut pw_m = p;
+            pw_m[5] = wrap_angle(pw_m[5] - eps_yaw);
+            comp_tz = ((eval_clr(pw_p) - eval_clr(pw_m)) / (2.0 * eps_yaw) * 2.0).clamp(-1.0, 1.0);
+        }
+
+        [
+            sock_prox,
+            obs_prox,
+            sock_contact_load,
+            comp_fx,
+            comp_fy,
+            comp_tz,
+        ]
+    }
+
+    fn build_scene_mesh(&self, p: &[f64; 6], pal: &Palette) -> PolyMesh {
         let mut scene = self.workbench_base.clone();
         scene.assign_material(mat_rgb("workbench", pal.workbench, 0.10, 0.58), None);
 
@@ -746,7 +867,6 @@ impl Dock6dAssets {
         smark.assign_material(mat_rgb("socket_mark", pal.socket_mark, 0.15, 0.40), None);
         scene.append_mesh(&smark);
 
-        // Ground drop-shadow disc under peg
         let mut sh = self.shadow_disc.clone();
         sh.translate(Vec3::new(p[0], p[1], 0.008));
         let sh_rgb = [
@@ -757,40 +877,109 @@ impl Dock6dAssets {
         sh.assign_material(mat_rgb("shadow", sh_rgb, 0.0, 0.9), None);
         scene.append_mesh(&sh);
 
-        // Transformed asymmetric keyed T-peg
-        let mut shaft = Self::transform_mesh(&self.peg_shaft_vis, &p);
+        let mut shaft = Self::transform_mesh(&self.peg_shaft_vis, p);
         shaft.assign_material(mat_rgb("peg_shaft", pal.peg_shaft, 0.22, 0.35), None);
         scene.append_mesh(&shaft);
 
-        let mut key = Self::transform_mesh(&self.peg_key_vis, &p);
+        let mut key = Self::transform_mesh(&self.peg_key_vis, p);
         key.assign_material(mat_rgb("peg_key", pal.peg_key, 0.25, 0.32), None);
         scene.append_mesh(&key);
 
-        let mut cap = Self::transform_mesh(&self.peg_cap_vis, &p);
+        let mut cap = Self::transform_mesh(&self.peg_cap_vis, p);
         cap.assign_material(mat_rgb("peg_cap", pal.peg_cap, 0.18, 0.36), None);
         scene.append_mesh(&cap);
 
-        let mut lug = Self::transform_mesh(&self.peg_lug_vis, &p);
+        let mut lug = Self::transform_mesh(&self.peg_lug_vis, p);
         lug.assign_material(mat_rgb("peg_lug", pal.peg_lug, 0.18, 0.36), None);
         scene.append_mesh(&lug);
 
-        let mut rgb = render_camera_rgb(&scene, size, style.cam_dir, Vec3::Z, Some(DOCK6D_BOUNDS))?;
+        scene
+    }
+
+    fn render_with_style_dual_rgbd(
+        &self,
+        raw_pose: &[f64],
+        style: &EpisodeStyle,
+        size: usize,
+        include_wrist: bool,
+        include_depth: bool,
+    ) -> Result<RenderedFrame, String> {
+        let p = clamp_pose(raw_pose);
+        let (state, _, _) = self.eval_state(&p);
+        let scene = self.build_scene_mesh(&p, &style.palette);
+
+        let (mut rgb, depth) = if include_depth {
+            let (r, d) = render_camera_rgbd(
+                &scene,
+                size,
+                style.cam_dir,
+                Vec3::Z,
+                Some(DOCK6D_BOUNDS),
+                &style.light,
+            )?;
+            (r, Some(d))
+        } else if style.light.key_dir.is_none()
+            && style.light.fill_dir.is_none()
+            && style.light.spec_strength <= 1e-5
+            && style.light.draw_edges
+            && (style.light.ambient - 0.24).abs() < 1e-5
+        {
+            (
+                render_camera_rgb(&scene, size, style.cam_dir, Vec3::Z, Some(DOCK6D_BOUNDS))?,
+                None,
+            )
+        } else {
+            let (r, _) = render_camera_rgbd(
+                &scene,
+                size,
+                style.cam_dir,
+                Vec3::Z,
+                Some(DOCK6D_BOUNDS),
+                &style.light,
+            )?;
+            (r, None)
+        };
         apply_photometric(&mut rgb, style.gain, style.bias);
 
-        let wrist_rgb = if include_wrist {
-            // Peg-centered eye-in-hand close-up macro view (4.5x finer linear resolution on peg & local socket rim!)
+        let (wrist_rgb, wrist_depth) = if include_wrist {
             let wrist_bounds = (
                 [p[0] - 0.44, p[1] - 0.44, p[2] - 0.36],
                 [p[0] + 0.44, p[1] + 0.44, p[2] + 0.44],
             );
-            let mut wrgb =
-                render_camera_rgb(&scene, size, style.wrist_cam_dir, Vec3::Z, Some(wrist_bounds))?;
+            let (mut wrgb, wd) = if include_depth {
+                let (r, d) = render_camera_rgbd(
+                    &scene,
+                    size,
+                    style.wrist_cam_dir,
+                    Vec3::Z,
+                    Some(wrist_bounds),
+                    &style.light,
+                )?;
+                (r, Some(d))
+            } else {
+                let (r, _) = render_camera_rgbd(
+                    &scene,
+                    size,
+                    style.wrist_cam_dir,
+                    Vec3::Z,
+                    Some(wrist_bounds),
+                    &style.light,
+                )?;
+                (r, None)
+            };
             apply_photometric(&mut wrgb, style.gain, style.bias);
-            Some(wrgb)
+            (Some(wrgb), wd)
         } else {
-            None
+            (None, None)
         };
-        Ok((rgb, wrist_rgb, state))
+
+        Ok(RenderedFrame {
+            rgb,
+            depth,
+            wrist_rgb,
+            wrist_depth,
+            state,
+        })
     }
 
     /// Rigid-body barrier physics step: reject step if candidate pose intersects barrier/pillar.
@@ -857,6 +1046,35 @@ impl Dock6dAssets {
     }
 }
 
+struct RenderedFrame {
+    rgb: Vec<u8>,
+    depth: Option<Vec<u8>>,
+    wrist_rgb: Option<Vec<u8>>,
+    wrist_depth: Option<Vec<u8>>,
+    state: [f64; 18],
+}
+
+pub struct Dock6dGenOptions {
+    pub episodes: usize,
+    pub steps: usize,
+    pub size: usize,
+    pub seed: u64,
+    pub domain_rand: DomainRandMode,
+    pub per_frame_dr: bool,
+    pub paired_clean: bool,
+    pub include_wrist: bool,
+    pub include_rgbd: bool,
+    pub v2_lighting: bool,
+    pub out_dir: PathBuf,
+}
+
+fn write_f32_le<W: Write>(w: &mut W, vals: &[f32]) -> io::Result<()> {
+    for &v in vals {
+        w.write_all(&v.to_le_bytes())?;
+    }
+    Ok(())
+}
+
 // ---------------------------------------------------------------------------
 // Subcommand 1: `generate-dock6d`
 // ---------------------------------------------------------------------------
@@ -871,6 +1089,9 @@ struct Dock6dMeta {
     size: usize,
     action_dim: usize,
     state_dim: usize,
+    contact_sensor_dim: usize,
+    rgbd: bool,
+    v2_lighting: bool,
     state_names: Vec<&'static str>,
     seed: u64,
     threads: usize,
@@ -880,18 +1101,34 @@ struct Dock6dMeta {
     barrier_collision_steps: usize,
 }
 
-#[allow(clippy::too_many_arguments)]
-pub fn generate_dock6d(
-    episodes: usize,
-    steps: usize,
-    size: usize,
-    seed: u64,
-    domain_rand: DomainRandMode,
-    per_frame_dr: bool,
-    paired_clean: bool,
-    include_wrist: bool,
-    out_dir: PathBuf,
-) -> Result<(), String> {
+struct ChunkOut {
+    tid: usize,
+    pixels: Vec<u8>,
+    depth: Vec<u8>,
+    wrist_pixels: Vec<u8>,
+    wrist_depth: Vec<u8>,
+    pixels_clean: Vec<u8>,
+    actions: Vec<f32>,
+    states: Vec<f32>,
+    contact_sensors: Vec<f32>,
+    sock_counts: [usize; 4],
+    bar_cols: usize,
+}
+
+pub fn generate_dock6d(opts: Dock6dGenOptions) -> Result<(), String> {
+    let Dock6dGenOptions {
+        episodes,
+        steps,
+        size,
+        seed,
+        domain_rand,
+        per_frame_dr,
+        paired_clean,
+        include_wrist,
+        include_rgbd,
+        v2_lighting,
+        out_dir,
+    } = opts;
     fs::create_dir_all(&out_dir).map_err(|e| e.to_string())?;
     let threads = std::thread::available_parallelism()
         .map(|n| n.get())
@@ -900,11 +1137,9 @@ pub fn generate_dock6d(
 
     let t0 = Instant::now();
     let per_thread = episodes.div_ceil(threads);
+    let mut chunk_results: Vec<ChunkOut> = Vec::with_capacity(threads);
 
-    type ChunkRes = (usize, Vec<u8>, Vec<u8>, Vec<u8>, Vec<f32>, Vec<f32>, [usize; 4], usize);
-    let mut chunk_results: Vec<ChunkRes> = Vec::with_capacity(threads);
-
-    std::thread::scope(|s| {
+    std::thread::scope(|s| -> Result<(), String> {
         let mut handles = Vec::with_capacity(threads);
         for tid in 0..threads {
             let ep_start = tid * per_thread;
@@ -912,13 +1147,23 @@ pub fn generate_dock6d(
             if ep_start >= ep_end {
                 continue;
             }
-            handles.push(s.spawn(move || -> Result<ChunkRes, String> {
+            handles.push(s.spawn(move || -> Result<ChunkOut, String> {
                 let assets = Dock6dAssets::new();
                 let clean_style = sample_episode_style(DomainRandMode::Clean, 0);
                 let count = ep_end - ep_start;
                 let mut pixels = Vec::with_capacity(count * steps * size * size * 3);
+                let mut depth = if include_rgbd {
+                    Vec::with_capacity(count * steps * size * size)
+                } else {
+                    Vec::new()
+                };
                 let mut wrist_pixels = if include_wrist {
                     Vec::with_capacity(count * steps * size * size * 3)
+                } else {
+                    Vec::new()
+                };
+                let mut wrist_depth = if include_wrist && include_rgbd {
+                    Vec::with_capacity(count * steps * size * size)
                 } else {
                     Vec::new()
                 };
@@ -929,6 +1174,11 @@ pub fn generate_dock6d(
                 };
                 let mut actions = Vec::with_capacity(count * steps * ACTION_DIM);
                 let mut states = Vec::with_capacity(count * steps * STATE_DIM);
+                let mut contact_sensors = if include_rgbd {
+                    Vec::with_capacity(count * steps * CONTACT_SENSOR_DIM)
+                } else {
+                    Vec::new()
+                };
                 let mut sock_counts = [0usize; 4];
                 let mut bar_cols = 0usize;
 
@@ -937,7 +1187,7 @@ pub fn generate_dock6d(
                         .wrapping_mul(1_000_003)
                         .wrapping_add((ep as u64).wrapping_mul(131) + 29);
                     let mut rng = Rng::new(ep_seed);
-                    let style = sample_episode_style(domain_rand, ep_seed);
+                    let style = sample_episode_style_with_lighting(domain_rand, ep_seed, v2_lighting);
                     let mut pose = assets.sample_init(&mut rng);
 
                     let mut drift = [0.0f64; ACTION_DIM];
@@ -952,25 +1202,47 @@ pub fn generate_dock6d(
                             let f_seed = ep_seed
                                 .wrapping_mul(6364136223846793005)
                                 .wrapping_add((step_idx as u64).wrapping_mul(1_000_003) + 97);
-                            sample_episode_style(domain_rand, f_seed)
+                            sample_episode_style_with_lighting(domain_rand, f_seed, v2_lighting)
                         } else {
                             style
                         };
-                        let (rgb, wrgb, st) =
-                            assets.render_with_style_dual(&pose, &frame_style, size, include_wrist)?;
-                        pixels.extend_from_slice(&rgb);
-                        if let Some(ref w) = wrgb {
+                        let frame = assets.render_with_style_dual_rgbd(
+                            &pose,
+                            &frame_style,
+                            size,
+                            include_wrist,
+                            include_rgbd,
+                        )?;
+                        pixels.extend_from_slice(&frame.rgb);
+                        if let Some(ref d) = frame.depth {
+                            depth.extend_from_slice(d);
+                        }
+                        if let Some(ref w) = frame.wrist_rgb {
                             wrist_pixels.extend_from_slice(w);
                         }
-                        if paired_clean {
-                            let (rgb_c, _, _) =
-                                assets.render_with_style_dual(&pose, &clean_style, size, false)?;
-                            pixels_clean.extend_from_slice(&rgb_c);
+                        if let Some(ref wd) = frame.wrist_depth {
+                            wrist_depth.extend_from_slice(wd);
                         }
-                        for &v in &st {
+                        if paired_clean {
+                            let cframe = assets.render_with_style_dual_rgbd(
+                                &pose,
+                                &clean_style,
+                                size,
+                                false,
+                                false,
+                            )?;
+                            pixels_clean.extend_from_slice(&cframe.rgb);
+                        }
+                        for &v in &frame.state {
                             states.push(v as f32);
                         }
-                        let cls = (st[14].round() as usize).min(3);
+                        if include_rgbd {
+                            let cs = assets.eval_wrist_contact_sensor(&pose, &frame.state);
+                            for &v in &cs {
+                                contact_sensors.push(v as f32);
+                            }
+                        }
+                        let cls = (frame.state[14].round() as usize).min(3);
                         sock_counts[cls] += 1;
 
                         let mut act = [0.0f64; ACTION_DIM];
@@ -1017,19 +1289,49 @@ pub fn generate_dock6d(
                         }
                     }
                 }
-                Ok((tid, pixels, wrist_pixels, pixels_clean, actions, states, sock_counts, bar_cols))
+                Ok(ChunkOut {
+                    tid,
+                    pixels,
+                    depth,
+                    wrist_pixels,
+                    wrist_depth,
+                    pixels_clean,
+                    actions,
+                    states,
+                    contact_sensors,
+                    sock_counts,
+                    bar_cols,
+                })
             }));
         }
         for h in handles {
-            chunk_results.push(h.join().unwrap().unwrap());
+            let chunk = h
+                .join()
+                .map_err(|_| "dock6d worker thread panicked".to_string())??;
+            chunk_results.push(chunk);
         }
-    });
-    chunk_results.sort_by_key(|c| c.0);
+        Ok(())
+    })?;
+    chunk_results.sort_by_key(|c| c.tid);
 
     let mut px_f = BufWriter::new(File::create(out_dir.join("pixels.bin")).map_err(|e| e.to_string())?);
+    let mut dp_f = if include_rgbd {
+        Some(BufWriter::new(
+            File::create(out_dir.join("depth.bin")).map_err(|e| e.to_string())?,
+        ))
+    } else {
+        None
+    };
     let mut wpx_f = if include_wrist {
         Some(BufWriter::new(
             File::create(out_dir.join("wrist_pixels.bin")).map_err(|e| e.to_string())?,
+        ))
+    } else {
+        None
+    };
+    let mut wdp_f = if include_wrist && include_rgbd {
+        Some(BufWriter::new(
+            File::create(out_dir.join("wrist_depth.bin")).map_err(|e| e.to_string())?,
         ))
     } else {
         None
@@ -1041,36 +1343,57 @@ pub fn generate_dock6d(
     } else {
         None
     };
+    let mut cs_f = if include_rgbd {
+        Some(BufWriter::new(
+            File::create(out_dir.join("contact_sensor.bin")).map_err(|e| e.to_string())?,
+        ))
+    } else {
+        None
+    };
     let mut ac_f = BufWriter::new(File::create(out_dir.join("actions.bin")).map_err(|e| e.to_string())?);
     let mut st_f = BufWriter::new(File::create(out_dir.join("states.bin")).map_err(|e| e.to_string())?);
 
     let mut sock_counts = [0usize; 4];
     let mut bar_cols = 0usize;
-    for (_, px, wpx, pxc, ac, st, sc, bc) in chunk_results {
-        px_f.write_all(&px).map_err(|e| e.to_string())?;
+    for chunk in chunk_results {
+        px_f.write_all(&chunk.pixels).map_err(|e| e.to_string())?;
+        if let Some(ref mut df) = dp_f {
+            df.write_all(&chunk.depth).map_err(|e| e.to_string())?;
+        }
         if let Some(ref mut wf) = wpx_f {
-            wf.write_all(&wpx).map_err(|e| e.to_string())?;
+            wf.write_all(&chunk.wrist_pixels).map_err(|e| e.to_string())?;
+        }
+        if let Some(ref mut wdf) = wdp_f {
+            wdf.write_all(&chunk.wrist_depth).map_err(|e| e.to_string())?;
         }
         if let Some(ref mut cf) = px_cf {
-            cf.write_all(&pxc).map_err(|e| e.to_string())?;
+            cf.write_all(&chunk.pixels_clean).map_err(|e| e.to_string())?;
         }
-        let ac_bytes: &[u8] =
-            unsafe { std::slice::from_raw_parts(ac.as_ptr() as *const u8, ac.len() * 4) };
-        let st_bytes: &[u8] =
-            unsafe { std::slice::from_raw_parts(st.as_ptr() as *const u8, st.len() * 4) };
-        ac_f.write_all(ac_bytes).map_err(|e| e.to_string())?;
-        st_f.write_all(st_bytes).map_err(|e| e.to_string())?;
+        if let Some(ref mut csf) = cs_f {
+            write_f32_le(csf, &chunk.contact_sensors).map_err(|e| e.to_string())?;
+        }
+        write_f32_le(&mut ac_f, &chunk.actions).map_err(|e| e.to_string())?;
+        write_f32_le(&mut st_f, &chunk.states).map_err(|e| e.to_string())?;
         for k in 0..4 {
-            sock_counts[k] += sc[k];
+            sock_counts[k] += chunk.sock_counts[k];
         }
-        bar_cols += bc;
+        bar_cols += chunk.bar_cols;
     }
     px_f.flush().map_err(|e| e.to_string())?;
+    if let Some(ref mut df) = dp_f {
+        df.flush().map_err(|e| e.to_string())?;
+    }
     if let Some(ref mut wf) = wpx_f {
         wf.flush().map_err(|e| e.to_string())?;
     }
+    if let Some(ref mut wdf) = wdp_f {
+        wdf.flush().map_err(|e| e.to_string())?;
+    }
     if let Some(ref mut cf) = px_cf {
         cf.flush().map_err(|e| e.to_string())?;
+    }
+    if let Some(ref mut csf) = cs_f {
+        csf.flush().map_err(|e| e.to_string())?;
     }
     ac_f.flush().map_err(|e| e.to_string())?;
     st_f.flush().map_err(|e| e.to_string())?;
@@ -1086,6 +1409,9 @@ pub fn generate_dock6d(
         size,
         action_dim: ACTION_DIM,
         state_dim: STATE_DIM,
+        contact_sensor_dim: if include_rgbd { CONTACT_SENSOR_DIM } else { 0 },
+        rgbd: include_rgbd,
+        v2_lighting,
         state_names: vec![
             "x",
             "y",
@@ -1137,6 +1463,12 @@ struct Dock6dServerReq {
     #[serde(default)]
     wrist: bool,
     #[serde(default)]
+    rgbd: bool,
+    #[serde(default)]
+    v2_lighting: bool,
+    #[serde(default)]
+    contact_sensor: bool,
+    #[serde(default)]
     action: Vec<f64>,
 }
 
@@ -1155,9 +1487,19 @@ struct ResetResp {
     goal_rgb_b64: String,
     rgb_b64: String,
     #[serde(skip_serializing_if = "Option::is_none")]
+    goal_depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     goal_wrist_rgb_b64: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     wrist_rgb_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    goal_wrist_depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    wrist_depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    contact_sensor: Option<[f64; 6]>,
 }
 
 #[derive(Serialize)]
@@ -1167,7 +1509,13 @@ struct StepResp {
     barrier_collision: bool,
     rgb_b64: String,
     #[serde(skip_serializing_if = "Option::is_none")]
+    depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     wrist_rgb_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    wrist_depth_b64: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    contact_sensor: Option<[f64; 6]>,
 }
 
 pub fn run_server_dock6d() -> Result<(), String> {
@@ -1180,6 +1528,8 @@ pub fn run_server_dock6d() -> Result<(), String> {
     let mut cur_style = sample_episode_style(DomainRandMode::Clean, 0);
     let mut cur_size: usize = 128;
     let mut cur_wrist: bool = false;
+    let mut cur_rgbd: bool = false;
+    let mut cur_contact_sensor: bool = false;
 
     for line in stdin.lock().lines() {
         let line = line.map_err(|e| e.to_string())?;
@@ -1199,22 +1549,44 @@ pub fn run_server_dock6d() -> Result<(), String> {
                     return Err(format!("reset requires 6-element pose, got {}", req.pose.len()));
                 }
                 let mode = DomainRandMode::parse(&req.domain_rand)?;
-                cur_style = sample_episode_style(mode, req.dr_seed);
+                cur_style = sample_episode_style_with_lighting(mode, req.dr_seed, req.v2_lighting);
                 cur_size = req.size.clamp(32, 512);
                 cur_pose = clamp_pose(&req.pose);
                 cur_wrist = req.wrist;
+                cur_rgbd = req.rgbd;
+                cur_contact_sensor = req.contact_sensor || req.rgbd;
 
-                let (rgb, wrgb, state) =
-                    assets.render_with_style_dual(&cur_pose, &cur_style, cur_size, cur_wrist)?;
-                let (goal_rgb, goal_wrgb, _) =
-                    assets.render_with_style_dual(&SOCKET_GOAL, &cur_style, cur_size, cur_wrist)?;
+                let frame = assets.render_with_style_dual_rgbd(
+                    &cur_pose,
+                    &cur_style,
+                    cur_size,
+                    cur_wrist,
+                    cur_rgbd,
+                )?;
+                let gframe = assets.render_with_style_dual_rgbd(
+                    &SOCKET_GOAL,
+                    &cur_style,
+                    cur_size,
+                    cur_wrist,
+                    cur_rgbd,
+                )?;
+                let cs = if cur_contact_sensor {
+                    Some(assets.eval_wrist_contact_sensor(&cur_pose, &frame.state))
+                } else {
+                    None
+                };
                 let resp = ResetResp {
                     ok: true,
-                    state,
-                    goal_rgb_b64: base64_encode(&goal_rgb),
-                    rgb_b64: base64_encode(&rgb),
-                    goal_wrist_rgb_b64: goal_wrgb.as_deref().map(base64_encode),
-                    wrist_rgb_b64: wrgb.as_deref().map(base64_encode),
+                    state: frame.state,
+                    goal_rgb_b64: base64_encode(&gframe.rgb),
+                    rgb_b64: base64_encode(&frame.rgb),
+                    goal_depth_b64: gframe.depth.as_deref().map(base64_encode),
+                    depth_b64: frame.depth.as_deref().map(base64_encode),
+                    goal_wrist_rgb_b64: gframe.wrist_rgb.as_deref().map(base64_encode),
+                    wrist_rgb_b64: frame.wrist_rgb.as_deref().map(base64_encode),
+                    goal_wrist_depth_b64: gframe.wrist_depth.as_deref().map(base64_encode),
+                    wrist_depth_b64: frame.wrist_depth.as_deref().map(base64_encode),
+                    contact_sensor: cs,
                 };
                 serde_json::to_writer(&mut out, &resp).map_err(|e| e.to_string())?;
                 out.write_all(b"\n").map_err(|e| e.to_string())?;
@@ -1226,14 +1598,27 @@ pub fn run_server_dock6d() -> Result<(), String> {
                 }
                 let (next_pose, barrier_collision) = assets.step(&cur_pose, &req.action);
                 cur_pose = next_pose;
-                let (rgb, wrgb, state) =
-                    assets.render_with_style_dual(&cur_pose, &cur_style, cur_size, cur_wrist)?;
+                let frame = assets.render_with_style_dual_rgbd(
+                    &cur_pose,
+                    &cur_style,
+                    cur_size,
+                    cur_wrist,
+                    cur_rgbd,
+                )?;
+                let cs = if cur_contact_sensor {
+                    Some(assets.eval_wrist_contact_sensor(&cur_pose, &frame.state))
+                } else {
+                    None
+                };
                 let resp = StepResp {
                     ok: true,
-                    state,
+                    state: frame.state,
                     barrier_collision,
-                    rgb_b64: base64_encode(&rgb),
-                    wrist_rgb_b64: wrgb.as_deref().map(base64_encode),
+                    rgb_b64: base64_encode(&frame.rgb),
+                    depth_b64: frame.depth.as_deref().map(base64_encode),
+                    wrist_rgb_b64: frame.wrist_rgb.as_deref().map(base64_encode),
+                    wrist_depth_b64: frame.wrist_depth.as_deref().map(base64_encode),
+                    contact_sensor: cs,
                 };
                 serde_json::to_writer(&mut out, &resp).map_err(|e| e.to_string())?;
                 out.write_all(b"\n").map_err(|e| e.to_string())?;

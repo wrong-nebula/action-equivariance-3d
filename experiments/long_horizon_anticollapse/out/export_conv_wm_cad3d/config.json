@@ -1,0 +1,39 @@
+{
+  "arch": "conv_mlp_wm_v1",
+  "env": "cad3d",
+  "img_size": 64,
+  "in_chans": 3,
+  "grayscale": false,
+  "embed_dim": 128,
+  "history_size": 2,
+  "channels": [
+    32,
+    44,
+    56,
+    48
+  ],
+  "blocks_per_stage": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "action_dim": 4,
+  "action_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "action_std": [
+    0.46,
+    0.46,
+    0.46,
+    0.46
+  ],
+  "predictor_depth": 2,
+  "predictor_mlp_dim": 192,
+  "head_mode": "gated_residual",
+  "use_projector": false,
+  "wm_params": 471124
+}
